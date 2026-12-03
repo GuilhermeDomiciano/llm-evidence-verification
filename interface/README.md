@@ -1,13 +1,13 @@
-# Interface de demonstração
+# Demonstration interface
 
-Interface **intermediária**, feita para demonstrar ao orientador o pipeline que já existe.
-Não é a interface final do artefato e não acrescenta capacidade a ele: tudo o que aparece
-aqui foi produzido pelo artefato em `../artefato` e gravado na trilha de auditoria.
+An **intermediate** interface, built to show the advisor the pipeline that already exists.
+It is not the final interface of the artifact and adds no capability to it. Everything shown
+here was produced by the artifact in `../artefato` and recorded in the audit trail.
 
-A tela lê **somente a trilha**. Nada é recalculado para exibição, e nada aparece que o
-artefato não tenha registrado quando a execução aconteceu.
+The screen reads **only the trail**. Nothing is recomputed for display, and nothing appears
+that the artifact did not record when the run happened.
 
-## Rodar
+## Run
 
 ```bash
 cd interface
@@ -15,7 +15,7 @@ npm install
 npm run dev
 ```
 
-A tela abre numa execução gravada, em `public/runs/`. Para gerar execuções:
+The screen opens on a recorded run, in `public/runs/`. To generate runs:
 
 ```bash
 cd ../artefato
@@ -25,32 +25,32 @@ uv run evidence-governance export-run /tmp/eg/ask-audit.jsonl --run-id derivado 
 uv run evidence-governance export-metrics
 ```
 
-## As duas telas
+## The two screens
 
-**Execução** — as seis etapas do fluxo, na ordem em que aconteceram: corpus e integridade,
-pergunta, evidência recuperada, resposta crua, claims e resposta governada. A espinha à
-esquerda navega e mostra a integridade da trilha. O claim bloqueado aparece redigido na
-resposta governada e abre ao ser acionado, com veredito e motivo — governança que esconde
-sem deixar auditar seria censura.
+**Run** shows the six stages of the flow, in the order they happened: corpus and integrity,
+question, retrieved evidence, raw answer, claims and governed answer. The spine on the left
+is used for navigation and shows the integrity of the trail. The blocked claim appears
+redacted in the governed answer and opens when activated, with its verdict and reason.
+Governance that hides content without letting anyone audit it would be censorship.
 
-**Números medidos** — as tabelas de recuperação e de verificadores, incluindo o que
-reprovou e a ressalva de comparabilidade de D-122. Esses números vêm do conjunto das 60
-perguntas, não da execução exibida: uma execução é um evento, uma medição é um agregado.
+**Measured numbers** shows the retrieval and verifier tables, including the one that failed
+and the comparability caveat from D-122. These numbers come from the set of 60 questions,
+not from the run on screen: a run is an event, a measurement is an aggregate.
 
-## Modo ao vivo
+## Live mode
 
-Executa o pipeline de verdade, com o corpus real, e exige o servidor local:
+Runs the real pipeline, with the real corpus, and requires the local server:
 
 ```bash
 cd ../artefato
 uv run evidence-governance serve
 ```
 
-O servidor escuta **apenas em 127.0.0.1** e recusa qualquer outro endereço em código. Com
-o gerador Ollama a resposta leva dezenas de segundos; o caminho padrão da apresentação é a
-execução gravada.
+The server listens **only on 127.0.0.1** and refuses any other address in code. With the
+Ollama generator the answer takes tens of seconds; the default path for a presentation is
+the recorded run.
 
-## Testes
+## Tests
 
 ```bash
 npm test

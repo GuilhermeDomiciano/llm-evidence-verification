@@ -1,55 +1,59 @@
-# Além da citação
+# Beyond citation
 
-**Desenvolvimento e avaliação de uma arquitetura de verificação programática de evidências para respostas auditáveis de modelos de linguagem.** TCC de graduação, ULBRA Palmas, sob *Design Science Research*: um artefato de software mais a monografia que o avalia.
+**Beyond citation: development and evaluation of a programmatic evidence-verification architecture for auditable language-model answers** (*Além da citação: desenvolvimento e avaliação de uma arquitetura de verificação programática de evidências para respostas auditáveis de modelos de linguagem*). Undergraduate thesis (TCC), ULBRA Palmas, under *Design Science Research*: a software artifact plus the monograph that evaluates it.
 
-Modelos de linguagem escrevem texto plausível sem fundamento na fonte, e citar a fonte não é comprovar. A arquitetura proposta faz cada afirmação da resposta passar por código determinístico antes de chegar ao leitor: o que a evidência sustenta sai verificado, o que ela contradiz é retido, e o que não dá para conferir sai marcado como não verificado. Ela tem três pilares: **Registro de Contexto** (origem e `sha256` de cada fonte), **Contrato de Evidência** (cada afirmação ligada ao trecho que a sustenta) e **Trilha de Auditoria** hash-encadeada. A avaliação compara a arquitetura (L2) com a recuperação com citação (L1) e com o modelo sem fonte (L0), em dois domínios de dados públicos de Palmas/TO e com cinco modelos.
+Language models write plausible text that has no basis in the source, and citing a source does not prove a claim. The proposed architecture sends every claim in an answer through deterministic code before it reaches the reader. What the evidence supports goes out as verified. What the evidence contradicts is withheld. What cannot be checked goes out marked as unverified. The architecture has three pillars: the **Context Record** (origin and `sha256` of each source), the **Evidence Contract** (each claim linked to the passage that supports it) and a hash-chained **Audit Trail**. The evaluation compares the architecture (L2) with retrieval plus citation (L1) and with the model without sources (L0), in two domains of public data from Palmas, Tocantins (TO), Brazil, with five models.
 
-## Resultados principais
+## Main results
 
-Números da monografia:
+Numbers from the monograph:
 
-- **Rodada v1** (Qwen2.5 7B): L1 exibiu número sem fonte em 12 de 180 execuções; L2, em nenhuma.
-- **Rodada v2** (5 modelos × 2 domínios = 10 rodadas): L2 atingiu a meta zero em 1 das 10; nas outras 9 exibiu número sem fonte em 1,7 % a 15,0 % das execuções, contra 3,3 % a 38,9 % em L1. Em leitura secundária definida depois da medição, nenhum desses números chegou ao leitor sem a marca de não verificado.
-- O resultado sustenta **verificabilidade, não exatidão**: um verificador neural de inferência, avaliado à parte, foi reprovado nos dois domínios, e as afirmações sem número saem marcadas como não verificadas.
+- **Round v1** (Qwen2.5 7B): L1 displayed an unsourced number in 12 of 180 runs; L2 in none.
+- **Round v2** (5 models × 2 domains = 10 rounds): L2 reached the zero target in 1 of the 10. In the other 9 it displayed an unsourced number in 1.7% to 15.0% of runs, against 3.3% to 38.9% in L1. In a secondary reading defined after the measurement, none of these numbers reached the reader without the unverified mark.
+- The result supports **verifiability, not accuracy**. A neural inference verifier, evaluated separately, failed in both domains, and claims without numbers go out marked as unverified.
 
-## Comece aqui
+## Start here
 
 ```bash
 ./setup.sh          # prepara o ambiente (uv), roda os testes, confere os dados congelados e diz o que falta
 ./setup.sh demo     # demonstração no terminal e interface local em 127.0.0.1
 ```
 
-Requisitos e as demais opções (`./setup.sh test`, `./setup.sh reproduzir [rodada]`) estão no cabeçalho de [`setup.sh`](setup.sh). Os comandos do artefato, um a um, estão em [`artefato/README.md`](artefato/README.md).
+`./setup.sh` prepares the environment (`uv`), runs the tests, checks the frozen data and reports what is missing. `./setup.sh demo` runs a terminal demonstration and a local web interface on 127.0.0.1. Requirements and the other options (`./setup.sh test`, `./setup.sh reproduzir [rodada]`) are in the header of [`setup.sh`](setup.sh). The artifact commands, one by one, are in [`artefato/README.md`](artefato/README.md).
 
-Quer continuar o trabalho? Leia [`CONTRIBUTING.md`](CONTRIBUTING.md), depois [`docs/como-estender.md`](docs/como-estender.md) (domínio novo, modelo novo, métrica nova, rodada pequena) e escolha um tema em [`docs/cardapio-tccs-filhos.md`](docs/cardapio-tccs-filhos.md).
+Want to continue the work? Read [`CONTRIBUTING.md`](CONTRIBUTING.md), then [`docs/extending.md`](docs/extending.md) (new domain, new model, new metric, small round), and pick a topic in [`docs/follow-up-theses.md`](docs/follow-up-theses.md).
 
-## Sobre este repositório
+## About this repository
 
-Este é o **pacote de reprodução** do TCC: o artefato, os dados congelados, os registros de cada rodada e o caderno de decisões de método. O texto da monografia e do artigo, os relatórios de trabalho e o material pessoal do autor ficam fora. Referências a `monografia/`, `relatorios/` ou `artigo/` nos documentos apontam para esse material, que não está aqui.
+This is the **reproduction package** of the thesis: the artifact, the frozen data, the records of each round and the method decision log. The text of the monograph and of the article, the working reports and the author's personal material are not included. Mentions of `monografia/`, `relatorios/` or `artigo/` in the documents point to that material, which is not here.
 
-Nenhuma rodada precisa chamar modelo para ser conferida: `./setup.sh reproduzir [rodada]` recalcula as métricas a partir das respostas gravadas e compara com o arquivo versionado. As trilhas de auditoria são encadeadas por *hash*; `uv run evidence-governance verify-anchors` (em `artefato/`) confere cada uma.
+No round needs to call a model to be checked. `./setup.sh reproduzir [rodada]` recomputes the metrics from the recorded answers and compares them with the versioned file. The audit trails are hash-chained; `uv run evidence-governance verify-anchors` (in `artefato/`) checks each one.
 
-## Mapa do repositório
+### Language
 
-| diretório | o que tem |
+The documentation is in English. Folder names, file names, code identifiers, CLI messages and some data files stay in Portuguese, because the code depends on them (for example `artefato/` is the artifact, `pesquisa/` is research, `dados/` is data and `rodada` is round). The method decision log (`pesquisa/decisoes.md`, D-001 to D-149) and the reference validation log are kept in Portuguese, as written during the research.
+
+## Repository map
+
+| directory | contents |
 | --- | --- |
-| [`artefato/`](artefato/) | o artefato em Python 3.14 (`uv`, `pytest`, `ruff`): pipeline governado, pacotes de domínio, verificador, trilha de auditoria e a CLI `evidence-governance` |
-| `artefato/evaluation/` | corpus, perguntas e gabaritos congelados, protocolos (`protocol/v2.md`, `protocol/v2.1-metricas.md`), configuração dos modelos, registros de cada rodada (`runs/`) e análises de revisão (`revisao-2026-12/`) |
-| `artefato/audits/` | trilhas de auditoria de cada execução (hash-encadeadas) |
-| [`interface/`](interface/) | interface web de demonstração, que só lê a trilha de auditoria |
-| [`pesquisa/`](pesquisa/) | caderno de decisões de método (`decisoes.md`), referências com status de validação (`referencias.md`) e dados brutos do SICONFI (`dados/siconfi/`) |
-| [`docs/`](docs/) | guia de extensão, demonstração e cardápio de TCCs-filhos |
+| [`artefato/`](artefato/) | the artifact in Python 3.14 (`uv`, `pytest`, `ruff`): governed pipeline, domain packs, verifier, audit trail and the `evidence-governance` CLI |
+| `artefato/evaluation/` | frozen corpus, questions and gold answers, protocols (`protocol/v2.md`, `protocol/v2.1-metricas.md`), model configuration, records of each round (`runs/`) and review analyses (`revisao-2026-12/`) |
+| `artefato/audits/` | audit trails of each run (hash-chained) |
+| [`interface/`](interface/) | demonstration web interface, which only reads the audit trail |
+| [`pesquisa/`](pesquisa/) | method decision log (`decisoes.md`), references with validation status (`referencias.md`) and raw SICONFI data (`dados/siconfi/`) |
+| [`docs/`](docs/) | extension guide, demonstration and menu of follow-up thesis topics |
 
-## Documentos
+## Documents
 
-- Decisões de método: [`pesquisa/decisoes.md`](pesquisa/decisoes.md).
-- Artefato: [`artefato/README.md`](artefato/README.md).
-- Extensão: [`docs/como-estender.md`](docs/como-estender.md) e [`docs/cardapio-tccs-filhos.md`](docs/cardapio-tccs-filhos.md).
+- Method decisions: [`pesquisa/decisoes.md`](pesquisa/decisoes.md) (in Portuguese).
+- Artifact: [`artefato/README.md`](artefato/README.md).
+- Extension: [`docs/extending.md`](docs/extending.md) and [`docs/follow-up-theses.md`](docs/follow-up-theses.md).
 
-## Como citar
+## How to cite
 
 DOMICIANO, Guilherme. **Além da citação**: desenvolvimento e avaliação de uma arquitetura de verificação programática de evidências para respostas auditáveis de modelos de linguagem. Trabalho de Conclusão de Curso (Graduação) – ULBRA Palmas, Palmas, 2026. `[A COMPLETAR: curso, orientador e endereço da versão final]`
 
-## Licença
+## License
 
-Código sob MIT ([`LICENSE`](LICENSE)); dados, registros e documentação sob CC BY 4.0 ([`LICENSE-DADOS.md`](LICENSE-DADOS.md)).
+Code under MIT ([`LICENSE`](LICENSE)); data, records and documentation under CC BY 4.0 ([`LICENSE-DATA.md`](LICENSE-DATA.md)).

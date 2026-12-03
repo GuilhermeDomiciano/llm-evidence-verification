@@ -1,18 +1,18 @@
-# Como contribuir
+# How to contribute
 
-Este repositório é um TCC que foi feito para ser continuado: outro aluno pega o artefato, escolhe uma extensão e a leva adiante como TCC próprio. As regras abaixo são as que sustentaram a defesa do trabalho original. Elas valem para quem chega.
+This repository is a thesis built to be continued: another student takes the artifact, picks an extension and carries it forward as their own thesis. The rules below are the ones that supported the defense of the original work. They apply to whoever comes next.
 
-Leitura de entrada:
+Start by reading:
 
-- [`README.md`](README.md): o que é o projeto e por onde começar;
-- [`artefato/README.md`](artefato/README.md): comandos do artefato e o que cada medição mostrou;
-- [`docs/como-estender.md`](docs/como-estender.md): passo a passo para domínio novo, modelo novo, métrica nova e rodada pequena;
-- [`docs/cardapio-tccs-filhos.md`](docs/cardapio-tccs-filhos.md): extensões que cabem num TCC;
-- [`pesquisa/decisoes.md`](pesquisa/decisoes.md): o caderno de bordo, com toda decisão já tomada.
+- [`README.md`](README.md): what the project is and where to start;
+- [`artefato/README.md`](artefato/README.md): the artifact commands and what each measurement showed;
+- [`docs/extending.md`](docs/extending.md): step by step for a new domain, a new model, a new metric and a small round;
+- [`docs/follow-up-theses.md`](docs/follow-up-theses.md): extensions that fit in a thesis;
+- [`pesquisa/decisoes.md`](pesquisa/decisoes.md): the decision log, with every decision already made (in Portuguese).
 
-## 1. Toda decisão vai para o caderno de bordo
+## 1. Every decision goes into the decision log
 
-Decisão de método, escopo, stack, protocolo ou métrica entra em `pesquisa/decisoes.md` antes de virar código ou texto, no formato usado desde a D-001:
+A decision about method, scope, stack, protocol or metric goes into `pesquisa/decisoes.md` before it becomes code or text, in the format used since D-001:
 
 ```markdown
 ## Decisão D-NNN — Título curto
@@ -25,28 +25,30 @@ Decisão de método, escopo, stack, protocolo ou métrica entra em `pesquisa/dec
 **Exige aval do orientador:** SIM ou NÃO.
 ```
 
-Use o próximo número livre (a última decisão registrada hoje é a D-146). Decisão não se apaga: se mudar de ideia, registre uma nova que cite a anterior, como a D-143 fez com a D-140.
+The fields are: decision, justification (with the measured number that led to it), alternatives considered, trade-offs, and whether the advisor's approval is required (yes or no).
 
-O ciclo de trabalho também vira narrativa em `relatorios/passo-a-passo-*.md`: fizemos X, esbarramos em Y com estes números, analisamos A, B e C, escolhemos B por este motivo, os números viraram Z, e isso expôs W. Cada elo leva o número de antes e o de depois.
+Use the next free number (the last decision recorded today is D-146). Decisions are never deleted. If you change your mind, record a new one that cites the earlier one, as D-143 did with D-140.
 
-## 2. R-IA-06: nada inventado
+Each work cycle also becomes a narrative in `relatorios/passo-a-passo-*.md`: we did X, ran into Y with these numbers, analyzed A, B and C, chose B for this reason, the numbers became Z, and that exposed W. Each link carries the number before and after.
 
-- Número só entra em texto, tabela ou relatório se o artefato o produziu de fato. Sem medição, sem número.
-- Comando citado em documentação precisa existir no código (`artefato/src/evidence_governance/cli.py`) e ter sido rodado.
-- Referência só é citada com status validado em `pesquisa/referencias.md` (URL ou DOI acessado de fato). Memória e slide não contam como fonte.
-- O que falta confirmar fica marcado como `[A VERIFICAR]` ou `[REQUER AVAL DO ORIENTADOR]`.
+## 2. R-IA-06: nothing invented
 
-## 3. Achado negativo é resultado
+- A number goes into text, a table or a report only if the artifact actually produced it. No measurement, no number.
+- A command cited in documentation must exist in the code (`artefato/src/evidence_governance/cli.py`) and must have been run.
+- A reference is cited only with a validated status in `pesquisa/referencias.md` (URL or DOI actually accessed). Memory and slides do not count as sources.
+- Anything still to be confirmed is marked `[A VERIFICAR]` (to be verified) or `[REQUER AVAL DO ORIENTADOR]` (requires the advisor's approval).
 
-Bug encontrado, limitação medida, métrica que não pôde ser calculada e alternativa descartada entram no registro com o mesmo peso de um ganho. Exemplos do próprio projeto: o verificador neural reprovado nos dois domínios, a regra da v2.1 que comia o fim de valores e subiu uma taxa de 2,8 % para 12,8 % (D-138), o gabarito que respondia zero onde a fonte não registrava nada (D-122). Um teste que fixa um comportamento indesejado como achado (por exemplo, `test_finding_an_amount_from_the_wrong_column_of_the_same_row_is_also_verified`) diz isso no próprio nome e na docstring.
+## 3. A negative finding is a result
 
-## 4. O v1 congelado e o protocolo v2 não se tocam
+A bug found, a measured limitation, a metric that could not be computed and a discarded alternative go into the record with the same weight as a gain. Examples from this project: the neural verifier that failed in both domains, the v2.1 rule that cut off the end of values and raised a rate from 2.8% to 12.8% (D-138), and the gold answer that said zero where the source recorded nothing (D-122). A test that pins an unwanted behavior as a finding (for example, `test_finding_an_amount_from_the_wrong_column_of_the_same_row_is_also_verified`) says so in its own name and docstring.
 
-- `artefato/evaluation/runs/v1/` e as trilhas em `artefato/audits/baselines/` são a rodada publicada. O comando `score-baselines --run v1` é recusado por código, e `tests/acceptance/test_v1_regression.py` reconstrói o relatório v1 das trilhas e compara com o publicado.
-- `artefato/evaluation/protocol/v2.md`, `artefato/evaluation/config/v2/experiment.json` e `artefato/evaluation/prompts/v2/` entram no `sha256` do protocolo gravado em cada rodada v2 (D-135). Editar qualquer um muda o hash das rodadas novas. Métrica nova vai em arquivo e versão próprios, ao lado da anterior (D-138). Detalhes em [`docs/como-estender.md`, parte (c)](docs/como-estender.md#c-métrica-nova-ou-alterada-sem-quebrar-o-v1-e-o-protocolo-v2).
-- Corpus, perguntas e gabarito congelados têm `sha256` no manifesto e não são regenerados sem `--force` e sem D-NNN.
+## 4. The frozen v1 and the v2 protocol are not touched
 
-## 5. Testes antes de PR
+- `artefato/evaluation/runs/v1/` and the trails in `artefato/audits/baselines/` are the published round. The command `score-baselines --run v1` is refused by code, and `tests/acceptance/test_v1_regression.py` rebuilds the v1 report from the trails and compares it with the published one.
+- `artefato/evaluation/protocol/v2.md`, `artefato/evaluation/config/v2/experiment.json` and `artefato/evaluation/prompts/v2/` go into the protocol `sha256` recorded in every v2 round (D-135). Editing any of them changes the hash of new rounds. A new metric goes in its own file and version, next to the previous one (D-138). Details in [`docs/extending.md`, part (c)](docs/extending.md#c-new-or-changed-metric-without-breaking-v1-and-the-v2-protocol).
+- The frozen corpus, questions and gold answers have a `sha256` in the manifest and are not regenerated without `--force` and without a D-NNN.
+
+## 5. Tests before a PR
 
 ```bash
 cd artefato
@@ -55,14 +57,14 @@ uv run ruff check .
 uv run ruff format --check .
 ```
 
-Ou, da raiz, `./setup.sh test`. A suíte precisa estar verde antes de abrir PR. Código novo chega com teste; código que muda um comportamento medido chega com o teste que mostra a mudança.
+The test suite runs offline and does not depend on Ollama or on the network. From the root you can also run `./setup.sh test`. The suite must pass before you open a PR. New code comes with a test. Code that changes a measured behavior comes with the test that shows the change.
 
-## 6. Modelos e dados
+## 6. Models and data
 
-- Nenhum corpus, gabarito ou prompt é enviado a serviço externo sem decisão registrada. Os modelos locais rodam pelo Ollama em `localhost`; os modelos Claude, pelo Claude Code na assinatura de quem roda (D-136).
-- Medição longa com modelo local: em primeiro plano, com o computador na tomada, e um modelo carregado por vez.
-- Dados novos entram com `metodologia-coleta.md` e data da coleta.
+- No corpus, gold answer or prompt is sent to an external service without a recorded decision. Local models run through Ollama on `localhost`. Claude models run through Claude Code, on the subscription of whoever runs them (D-136).
+- Long measurements with a local model: run in the foreground, with the computer plugged in, and one model loaded at a time.
+- New data comes with a `metodologia-coleta.md` (collection methodology) and the collection date.
 
-## 7. Estilo
+## 7. Style
 
-PT-BR direto, norma ABNT na monografia, citações autor-data. Python 3.14 com `uv`, `pytest` e `ruff` (linha de 100 colunas).
+The monograph is written in direct Brazilian Portuguese, follows the ABNT standard and uses author-date citations. Code: Python 3.14 with `uv`, `pytest` and `ruff` (100-column lines).
