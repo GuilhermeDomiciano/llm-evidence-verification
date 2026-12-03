@@ -1383,3 +1383,23 @@ As planilhas `real-avaliador-2.xlsx` (26 e 35 frases, vazias) ficam no repositó
 **Trade-offs:** o pacote público não tem o histórico de *commits*, então a ordem das decisões só pode ser conferida pelo caderno, com datas. As trilhas mantêm caminhos locais (`/Users/user/...`), porque editá-las quebraria o encadeamento por *hash*. Com o gabarito público, a conferência externa da D-150 depende de o conferente seguir a regra de não consultar o material. O pacote precisa ser sincronizado à mão com o repositório de trabalho.
 
 **Exige aval do orientador:** NÃO (publicação de dados públicos agregados e de código do próprio autor). Recomenda-se informar o orientador.
+
+---
+
+## Decisão D-152 — Aval escrito do orientador às decisões D-133 a D-151
+
+**Data:** 03/12/2026 · **Origem:** resposta escrita do orientador, Prof. Fabiano Fagundes, ao resumo `relatorios/aval-orientador-decisoes-d133-d151.md`. O texto integral está em `pesquisa/avais/2026-12-03-orientador-d133-d151.md`.
+
+**Registro:** o orientador aprovou integralmente, sem ressalvas, as decisões D-133 a D-150 submetidas ao aval. Declarou-se ciente da revogação da D-140 e do registro da D-151. Respostas às três perguntas:
+1. **Formato:** a entrega é o artigo no modelo da ULBRA, com a monografia completa como material suplementar. Não há limite de páginas bem definido, mas o ideal é que o artigo não passe de aproximadamente 50 páginas. Isso substitui a premissa de 12 a 24 páginas da D-145.
+2. **Segundo avaliador:** fica aprovada a avaliação às cegas por pessoa próxima ao autor, desde que a relação pessoal e as limitações desse procedimento sejam explicitadas no trabalho. A D-143 continua valendo até a pessoa aceitar e rotular. Se rotular, o kappa interavaliador entra com essa declaração.
+3. **Ampliação de escopo:** o orientador concorda com a ampliação a partir de 26/11 (segundo domínio e cinco modelos).
+
+**Observação do orientador:** manter a transparência metodológica, a documentação das decisões e a apresentação clara das limitações e dos resultados, distinguindo as análises previstas das posteriores.
+
+**Consequência no texto:**
+- Saíram as marcas `[REQUER AVAL DO ORIENTADOR]` e as notas à orientação ligadas a D-133 a D-151: 2 no artigo e 13 parágrafos na monografia.
+- O Apêndice A passou a registrar a aprovação.
+- Ficaram 3 marcas, que dependem de decisões anteriores (D-120, D-121, D-122, D-130 e D-131) e não foram submetidas neste aval: seções 3.9, 4.11 e 5.9.
+
+**Exige aval do orientador:** NÃO (é o registro do próprio aval).
