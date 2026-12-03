@@ -1351,3 +1351,28 @@ As planilhas `real-avaliador-2.xlsx` (26 e 35 frases, vazias) ficam no repositó
 **Trade-offs:** a concordância exata do conferente com o gabarito tende a ser baixa por construção. O teste informativo é a concordância com o valor do TabNet de 03/12, que o `comparar` imprime à parte. A tolerância de 2 % é *post hoc*. Um só conferente, sem kappa.
 
 **Exige aval do orientador:** SIM [REQUER AVAL DO ORIENTADOR]: forma de declarar a cobertura do corpus e uso de conferente externo com amostra de 10 perguntas.
+
+---
+
+## Decisão D-151 — Pacote de reprodução público, separado do repositório de trabalho
+
+**Data:** 03/12/2026 · **Origem:** pedido do autor ("sim vamos deixar publico, mas o repo atual tem mt coisa pessoal minha... criando outro repo so pra isso"; "faz em ingles por padrao"; "troque o nome do repositorio pra em ingles").
+
+**Decisão:** criar um repositório público separado, `GuilhermeDomiciano/llm-evidence-verification`, como pacote de reprodução.
+- **Conteúdo:** `artefato/` (código, testes, corpus, gabaritos, registros, trilhas), `interface/`, `setup.sh`, os guias de `docs/`, e de `pesquisa/` só o caderno de decisões, o registro de referências e os dados brutos do SICONFI.
+- **Fora:** o texto da monografia e do artigo, os relatórios, as versões, a configuração das ferramentas de IA, a memória e os rascunhos.
+- **Histórico:** o pacote começa sem histórico git.
+- **Licenças:** MIT no código e CC BY 4.0 nos dados e na documentação.
+- **Idioma:** a documentação está em inglês. O caderno de decisões e as referências ficam em português.
+- **Anonimização:** no caderno público, saíram as menções à relação pessoal com o avaliador 2.
+
+**Números:** na cópia limpa, `./setup.sh` deu 17 ok, os 461 testes passaram e `reproduzir` bateu 92 de 92 valores (v1) e 104 de 104 (`v2-siconfi-qwen7b-d148`).
+
+**Alternativas:**
+- (a) Tornar público o repositório de trabalho. Descartada, porque expõe material pessoal e o histórico.
+- (b) Reescrever o histórico do repositório de trabalho. Descartada, porque é arriscada e irreversível.
+- (c) Não publicar. Descartada, porque a reprodutibilidade declarada ficaria só no discurso.
+
+**Trade-offs:** o pacote público não tem o histórico de *commits*, então a ordem das decisões só pode ser conferida pelo caderno, com datas. As trilhas mantêm caminhos locais (`/Users/user/...`), porque editá-las quebraria o encadeamento por *hash*. Com o gabarito público, a conferência externa da D-150 depende de o conferente seguir a regra de não consultar o material. O pacote precisa ser sincronizado à mão com o repositório de trabalho.
+
+**Exige aval do orientador:** NÃO (publicação de dados públicos agregados e de código do próprio autor). Recomenda-se informar o orientador.
