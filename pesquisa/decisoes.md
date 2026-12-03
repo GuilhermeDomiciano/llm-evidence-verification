@@ -1403,3 +1403,28 @@ As planilhas `real-avaliador-2.xlsx` (26 e 35 frases, vazias) ficam no repositó
 - Ficaram 3 marcas, que dependem de decisões anteriores (D-120, D-121, D-122, D-130 e D-131) e não foram submetidas neste aval: seções 3.9, 4.11 e 5.9.
 
 **Exige aval do orientador:** NÃO (é o registro do próprio aval).
+
+**Exige aval do orientador:** NÃO (é o registro do próprio aval).
+
+---
+
+## Decisão D-153 — Aval do orientador às decisões D-120 a D-131 da rodada v1
+
+**Data:** 03/12/2026 · **Origem:** resposta do orientador, Prof. Fabiano Fagundes, ao resumo `relatorios/aval-orientador-decisoes-v1.md`, comunicada pelo autor ("Ele aprovou"). A nota está em `pesquisa/avais/2026-12-03-orientador-d120-d131.md`.
+
+**Registro:** o orientador aprovou as cinco decisões da primeira rodada que o caderno marcava como dependentes de aval e que ficaram fora da D-152:
+- **D-120:** nenhum dos três verificadores candidatos atingiu o critério.
+- **D-121:** aprovação do verificador em nível de arquitetura, e não de componente, com a ressalva de que a seleção e a aprovação usaram os mesmos 60 pares.
+- **D-122:** mudança do gabarito congelado (AGE-009 passa a "não há registro").
+- **D-130:** retirada da métrica de recusa apropriada, com leitura caso a caso por um só leitor.
+- **D-131:** "número sem fonte exibido" como nome e leitura da métrica principal.
+
+Aprovou também as duas escolhas do texto que dependem delas: a verificação de pertinência fora do escopo (seção 4.11) e L1 como limite superior favorável à recuperação com citação (seção 5.9).
+
+**Consequência no texto:**
+- Saíram as 3 marcas `[REQUER AVAL DO ORIENTADOR]` que restavam na monografia (seções 3.9, 4.11 e 5.9). O artigo já não tinha nenhuma.
+- O Apêndice A passou a registrar a aprovação das cinco decisões, e nenhuma decisão que pede aval ficou pendente.
+
+**Limitação do registro:** o texto da resposta do orientador não foi arquivado, ao contrário da D-152. Se houver resposta escrita, ela entra na nota de `pesquisa/avais/`.
+
+**Exige aval do orientador:** NÃO (é o registro do próprio aval).
