@@ -1404,8 +1404,6 @@ As planilhas `real-avaliador-2.xlsx` (26 e 35 frases, vazias) ficam no repositó
 
 **Exige aval do orientador:** NÃO (é o registro do próprio aval).
 
-**Exige aval do orientador:** NÃO (é o registro do próprio aval).
-
 ---
 
 ## Decisão D-153 — Aval do orientador às decisões D-120 a D-131 da rodada v1
