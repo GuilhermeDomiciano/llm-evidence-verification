@@ -1,0 +1,32 @@
+{
+  "corpus_id": "internacoes-palmas-to-v1",
+  "provenance": "Artigo anterior do autor; o TCC reutiliza somente corpus agregado, não resultados analíticos.",
+  "reporting_gap_rule": "Setembro de 2018 a setembro de 2019 não sustenta afirmações epidemiológicas de tendência, aumento, queda, mínimo, máximo ou causalidade.",
+  "scope": "SIH/SUS, Capítulo XV CID-10, residentes de Palmas/TO, competência de processamento, 2008-2025, 78.403 internações.",
+  "sources": [
+    {
+      "bytes": 196,
+      "sha256": "d06fc544538f10ad161e967bbb3d1cd576e179f2a15e9e431c16b7d58cca123f",
+      "snapshot_path": "internacoes_anual.csv",
+      "source_path": "/Users/user/Documents/artigos/internacoes-palmas-to/dados/internacoes_anual.csv"
+    },
+    {
+      "bytes": 38927,
+      "sha256": "8c70d54fed34899c3a876c26ad3ca5db0d3a085cab4383958f178f59cb732ac8",
+      "snapshot_path": "internacoes_mensal_faixa.csv",
+      "source_path": "/Users/user/Documents/artigos/internacoes-palmas-to/dados/internacoes_mensal_faixa.csv"
+    },
+    {
+      "bytes": 8022,
+      "sha256": "54011fc612322c4f9509a7d3ceb20c4ea3f6cf6764c79e8b99dd57207d5bf1f1",
+      "snapshot_path": "metodologia-coleta.md",
+      "source_path": "/Users/user/Documents/artigos/internacoes-palmas-to/metodologia-coleta.md"
+    },
+    {
+      "bytes": 1821,
+      "sha256": "4ac4864bbc3b3b8dd0b0ef9a7d2a57d7f6fee7096167a9bc186d7dec7741e362",
+      "snapshot_path": "resumo_extracao.txt",
+      "source_path": "/Users/user/Documents/artigos/internacoes-palmas-to/dados/resumo_extracao.txt"
+    }
+  ]
+}

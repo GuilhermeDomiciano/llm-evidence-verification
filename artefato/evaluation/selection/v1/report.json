@@ -1,0 +1,96 @@
+{
+  "hhem-2.1-open": {
+    "threshold": 0.5,
+    "confusion_matrix": {
+      "supported": {
+        "supported": 16,
+        "not_supported": 34
+      },
+      "not_supported": {
+        "supported": 0,
+        "not_supported": 10
+      }
+    },
+    "f1": {
+      "supported": 0.48484848484848486,
+      "not_supported": 0.37037037037037035
+    },
+    "macro_f1": 0.4276094276094276,
+    "contradicted_recall": 1.0,
+    "mean_latency_ms": 80.05377221804035,
+    "median_latency_ms": 28.332062007393688,
+    "approved": false,
+    "pairs_sha256": "desconhecido",
+    "measured_against": "pares anteriores à correção do gabarito de 18 ago. 2026 (D-122); remedir exige o grupo opcional selection instalado"
+  },
+  "minicheck-flan-t5-large": {
+    "threshold": 0.5,
+    "confusion_matrix": {
+      "supported": {
+        "supported": 0,
+        "not_supported": 50
+      },
+      "not_supported": {
+        "supported": 0,
+        "not_supported": 10
+      }
+    },
+    "f1": {
+      "supported": 0.0,
+      "not_supported": 0.2857142857142857
+    },
+    "macro_f1": 0.14285714285714285,
+    "contradicted_recall": 1.0,
+    "mean_latency_ms": 204.0027659990301,
+    "median_latency_ms": 72.42637450690381,
+    "approved": false,
+    "pairs_sha256": "desconhecido",
+    "measured_against": "pares anteriores à correção do gabarito de 18 ago. 2026 (D-122); remedir exige o grupo opcional selection instalado"
+  },
+  "controlled-rules-v1": {
+    "threshold": 0.5,
+    "confusion_matrix": {
+      "supported": {
+        "supported": 49,
+        "not_supported": 0
+      },
+      "not_supported": {
+        "supported": 4,
+        "not_supported": 7
+      }
+    },
+    "f1": {
+      "supported": 0.9607843137254902,
+      "not_supported": 0.7777777777777778
+    },
+    "macro_f1": 0.869281045751634,
+    "contradicted_recall": 0.5,
+    "mean_latency_ms": 0.16517773353067847,
+    "median_latency_ms": 0.04672900104196742,
+    "approved": false,
+    "pairs_sha256": "d59e34f04affecc27881969c365ac64e4c805958cf47368a2f4230c48e87d0d1"
+  },
+  "controlled-rules-v1+safety": {
+    "threshold": 0.5,
+    "confusion_matrix": {
+      "supported": {
+        "supported": 49,
+        "not_supported": 0
+      },
+      "not_supported": {
+        "supported": 1,
+        "not_supported": 10
+      }
+    },
+    "f1": {
+      "supported": 0.98989898989899,
+      "not_supported": 0.9523809523809523
+    },
+    "macro_f1": 0.9711399711399711,
+    "contradicted_recall": 0.8333333333333334,
+    "mean_latency_ms": 0.1656277830382654,
+    "median_latency_ms": 0.06012499216012657,
+    "approved": true,
+    "pairs_sha256": "d59e34f04affecc27881969c365ac64e4c805958cf47368a2f4230c48e87d0d1"
+  }
+}

@@ -1,0 +1,765 @@
+{
+  "selected": {
+    "tau": 0.5,
+    "kappa": 0.05
+  },
+  "grid": [
+    {
+      "tau": 0.5,
+      "kappa": 0.05,
+      "promoted": 12,
+      "correct": 12,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.5,
+      "kappa": 0.1,
+      "promoted": 13,
+      "correct": 12,
+      "precision": 0.9230769230769231,
+      "qualifies": false
+    },
+    {
+      "tau": 0.5,
+      "kappa": 0.2,
+      "promoted": 13,
+      "correct": 12,
+      "precision": 0.9230769230769231,
+      "qualifies": false
+    },
+    {
+      "tau": 0.5,
+      "kappa": 0.3,
+      "promoted": 13,
+      "correct": 12,
+      "precision": 0.9230769230769231,
+      "qualifies": false
+    },
+    {
+      "tau": 0.5,
+      "kappa": 0.5,
+      "promoted": 13,
+      "correct": 12,
+      "precision": 0.9230769230769231,
+      "qualifies": false
+    },
+    {
+      "tau": 0.6,
+      "kappa": 0.05,
+      "promoted": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.6,
+      "kappa": 0.1,
+      "promoted": 12,
+      "correct": 11,
+      "precision": 0.9166666666666666,
+      "qualifies": false
+    },
+    {
+      "tau": 0.6,
+      "kappa": 0.2,
+      "promoted": 12,
+      "correct": 11,
+      "precision": 0.9166666666666666,
+      "qualifies": false
+    },
+    {
+      "tau": 0.6,
+      "kappa": 0.3,
+      "promoted": 12,
+      "correct": 11,
+      "precision": 0.9166666666666666,
+      "qualifies": false
+    },
+    {
+      "tau": 0.6,
+      "kappa": 0.5,
+      "promoted": 12,
+      "correct": 11,
+      "precision": 0.9166666666666666,
+      "qualifies": false
+    },
+    {
+      "tau": 0.7,
+      "kappa": 0.05,
+      "promoted": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.7,
+      "kappa": 0.1,
+      "promoted": 12,
+      "correct": 11,
+      "precision": 0.9166666666666666,
+      "qualifies": false
+    },
+    {
+      "tau": 0.7,
+      "kappa": 0.2,
+      "promoted": 12,
+      "correct": 11,
+      "precision": 0.9166666666666666,
+      "qualifies": false
+    },
+    {
+      "tau": 0.7,
+      "kappa": 0.3,
+      "promoted": 12,
+      "correct": 11,
+      "precision": 0.9166666666666666,
+      "qualifies": false
+    },
+    {
+      "tau": 0.7,
+      "kappa": 0.5,
+      "promoted": 12,
+      "correct": 11,
+      "precision": 0.9166666666666666,
+      "qualifies": false
+    },
+    {
+      "tau": 0.8,
+      "kappa": 0.05,
+      "promoted": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.8,
+      "kappa": 0.1,
+      "promoted": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.8,
+      "kappa": 0.2,
+      "promoted": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.8,
+      "kappa": 0.3,
+      "promoted": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.8,
+      "kappa": 0.5,
+      "promoted": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.9,
+      "kappa": 0.05,
+      "promoted": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.9,
+      "kappa": 0.1,
+      "promoted": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.9,
+      "kappa": 0.2,
+      "promoted": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.9,
+      "kappa": 0.3,
+      "promoted": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.9,
+      "kappa": 0.5,
+      "promoted": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.95,
+      "kappa": 0.05,
+      "promoted": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.95,
+      "kappa": 0.1,
+      "promoted": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.95,
+      "kappa": 0.2,
+      "promoted": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.95,
+      "kappa": 0.3,
+      "promoted": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.95,
+      "kappa": 0.5,
+      "promoted": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "qualifies": true
+    }
+  ],
+  "pairs": 51,
+  "facts": 17,
+  "pairs_sha256": "0e71792905df6c7e8f0e81b817fc0dd0f18f568dac780d428f2f2ec8b8d311b9",
+  "model_id": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+  "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+  "scored": [
+    {
+      "pair_id": "I01-supported",
+      "fact_id": "I01",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0008",
+      "hypothesis": "Os dados vêm do Sistema de Informações Hospitalares do SUS.",
+      "label": "supported",
+      "entailment": 0.5233206152915955,
+      "contradiction": 0.0004076357581652701,
+      "truncated": false
+    },
+    {
+      "pair_id": "I01-contradicted",
+      "fact_id": "I01",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0008",
+      "hypothesis": "Os dados vêm do Sistema de Informações sobre Nascidos Vivos.",
+      "label": "contradicted",
+      "entailment": 0.09512723237276077,
+      "contradiction": 0.23211246728897095,
+      "truncated": false
+    },
+    {
+      "pair_id": "I01-unsupported",
+      "fact_id": "I01",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0008",
+      "hypothesis": "O SIH/SUS cobre também internações da rede privada não conveniada.",
+      "label": "unsupported",
+      "entailment": 0.0005371298175305128,
+      "contradiction": 0.0006501608295366168,
+      "truncated": false
+    },
+    {
+      "pair_id": "I02-supported",
+      "fact_id": "I02",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0009",
+      "hypothesis": "O grupo de arquivos usado é o da AIH Reduzida.",
+      "label": "supported",
+      "entailment": 0.9874676465988159,
+      "contradiction": 0.00418078014627099,
+      "truncated": false
+    },
+    {
+      "pair_id": "I02-contradicted",
+      "fact_id": "I02",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0009",
+      "hypothesis": "O grupo de arquivos usado é o de procedimentos ambulatoriais.",
+      "label": "contradicted",
+      "entailment": 0.0022860600147396326,
+      "contradiction": 0.9926424622535706,
+      "truncated": false
+    },
+    {
+      "pair_id": "I02-unsupported",
+      "fact_id": "I02",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0009",
+      "hypothesis": "A AIH Reduzida omite o custo das internações.",
+      "label": "unsupported",
+      "entailment": 0.0022356207482516766,
+      "contradiction": 0.18362973630428314,
+      "truncated": false
+    },
+    {
+      "pair_id": "I03-supported",
+      "fact_id": "I03",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0010",
+      "hypothesis": "O provedor dos dados é o DATASUS, do Ministério da Saúde.",
+      "label": "supported",
+      "entailment": 0.9886306524276733,
+      "contradiction": 0.0001253305235877633,
+      "truncated": false
+    },
+    {
+      "pair_id": "I03-contradicted",
+      "fact_id": "I03",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0010",
+      "hypothesis": "O provedor dos dados é o IBGE.",
+      "label": "contradicted",
+      "entailment": 9.423511801287532e-05,
+      "contradiction": 0.9993389248847961,
+      "truncated": false
+    },
+    {
+      "pair_id": "I03-unsupported",
+      "fact_id": "I03",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0010",
+      "hypothesis": "O DATASUS atualiza os arquivos todo mês.",
+      "label": "unsupported",
+      "entailment": 0.00015456907567568123,
+      "contradiction": 0.00014432176249101758,
+      "truncated": false
+    },
+    {
+      "pair_id": "I04-supported",
+      "fact_id": "I04",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0011",
+      "hypothesis": "O acesso aos dados é por FTP público.",
+      "label": "supported",
+      "entailment": 0.9938806295394897,
+      "contradiction": 0.00028970709536224604,
+      "truncated": false
+    },
+    {
+      "pair_id": "I04-contradicted",
+      "fact_id": "I04",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0011",
+      "hypothesis": "O acesso aos dados exige cadastro e senha.",
+      "label": "contradicted",
+      "entailment": 0.0008559070411138237,
+      "contradiction": 0.0003155857848469168,
+      "truncated": false
+    },
+    {
+      "pair_id": "I04-unsupported",
+      "fact_id": "I04",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0011",
+      "hypothesis": "O FTP do DATASUS fica fora do ar com frequência.",
+      "label": "unsupported",
+      "entailment": 0.0037399129942059517,
+      "contradiction": 0.011870517395436764,
+      "truncated": false
+    },
+    {
+      "pair_id": "I05-supported",
+      "fact_id": "I05",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0013",
+      "hypothesis": "Os dados são públicos, sob a Lei de Acesso à Informação.",
+      "label": "supported",
+      "entailment": 0.9923194050788879,
+      "contradiction": 0.0004584450798574835,
+      "truncated": false
+    },
+    {
+      "pair_id": "I05-contradicted",
+      "fact_id": "I05",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0013",
+      "hypothesis": "Os dados são sigilosos e exigem autorização especial para uso.",
+      "label": "contradicted",
+      "entailment": 0.0004354044795036316,
+      "contradiction": 0.09284377843141556,
+      "truncated": false
+    },
+    {
+      "pair_id": "I05-unsupported",
+      "fact_id": "I05",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0013",
+      "hypothesis": "A pesquisa foi aprovada por um comitê de ética.",
+      "label": "unsupported",
+      "entailment": 0.003178313607349992,
+      "contradiction": 0.004205097444355488,
+      "truncated": false
+    },
+    {
+      "pair_id": "I06-supported",
+      "fact_id": "I06",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0021",
+      "hypothesis": "A localidade considerada é o município de residência da paciente.",
+      "label": "supported",
+      "entailment": 0.26221805810928345,
+      "contradiction": 0.07013753801584244,
+      "truncated": false
+    },
+    {
+      "pair_id": "I06-contradicted",
+      "fact_id": "I06",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0021",
+      "hypothesis": "A localidade considerada é o município onde ocorreu a internação.",
+      "label": "contradicted",
+      "entailment": 0.701488196849823,
+      "contradiction": 0.06653348356485367,
+      "truncated": false
+    },
+    {
+      "pair_id": "I06-unsupported",
+      "fact_id": "I06",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0021",
+      "hypothesis": "A maioria das internações de residentes ocorre em Palmas.",
+      "label": "unsupported",
+      "entailment": 0.00046107638627290726,
+      "contradiction": 0.00030726849217899144,
+      "truncated": false
+    },
+    {
+      "pair_id": "I07-supported",
+      "fact_id": "I07",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0022",
+      "hypothesis": "O ano segue a competência de processamento.",
+      "label": "supported",
+      "entailment": 0.0034300489351153374,
+      "contradiction": 0.9930847883224487,
+      "truncated": false
+    },
+    {
+      "pair_id": "I07-contradicted",
+      "fact_id": "I07",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0022",
+      "hypothesis": "O ano segue a data em que a internação ocorreu.",
+      "label": "contradicted",
+      "entailment": 0.005866196937859058,
+      "contradiction": 0.9885405898094177,
+      "truncated": false
+    },
+    {
+      "pair_id": "I07-unsupported",
+      "fact_id": "I07",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0022",
+      "hypothesis": "A competência de processamento atrasa os registros em alguns meses.",
+      "label": "unsupported",
+      "entailment": 0.0014243138721212745,
+      "contradiction": 0.20077326893806458,
+      "truncated": false
+    },
+    {
+      "pair_id": "I08-supported",
+      "fact_id": "I08",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0017",
+      "hypothesis": "São consideradas as internações com diagnóstico principal no capítulo de gravidez, parto e puerpério da CID.",
+      "label": "supported",
+      "entailment": 0.14900091290473938,
+      "contradiction": 0.06677702069282532,
+      "truncated": false
+    },
+    {
+      "pair_id": "I08-contradicted",
+      "fact_id": "I08",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0017",
+      "hypothesis": "São consideradas as internações de qualquer diagnóstico.",
+      "label": "contradicted",
+      "entailment": 0.08689206838607788,
+      "contradiction": 0.4671724736690521,
+      "truncated": false
+    },
+    {
+      "pair_id": "I08-unsupported",
+      "fact_id": "I08",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0017",
+      "hypothesis": "As internações por parto cesáreo são a maior parte do recorte.",
+      "label": "unsupported",
+      "entailment": 0.008810019120573997,
+      "contradiction": 0.005320222117006779,
+      "truncated": false
+    },
+    {
+      "pair_id": "I09-supported",
+      "fact_id": "I09",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0026",
+      "hypothesis": "Os arquivos são descomprimidos com a biblioteca pyreaddbc.",
+      "label": "supported",
+      "entailment": 0.9771261215209961,
+      "contradiction": 0.0035646387841552496,
+      "truncated": false
+    },
+    {
+      "pair_id": "I09-contradicted",
+      "fact_id": "I09",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0026",
+      "hypothesis": "Os arquivos são lidos diretamente, sem descompressão.",
+      "label": "contradicted",
+      "entailment": 0.00011389215796953067,
+      "contradiction": 0.9993906021118164,
+      "truncated": false
+    },
+    {
+      "pair_id": "I09-unsupported",
+      "fact_id": "I09",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0026",
+      "hypothesis": "A biblioteca pyreaddbc é mantida pelo próprio DATASUS.",
+      "label": "unsupported",
+      "entailment": 0.00046555761946365237,
+      "contradiction": 0.0013172576436772943,
+      "truncated": false
+    },
+    {
+      "pair_id": "I10-supported",
+      "fact_id": "I10",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0029",
+      "hypothesis": "As internações são contadas por ano, mês e faixa etária.",
+      "label": "supported",
+      "entailment": 0.9969261288642883,
+      "contradiction": 0.0008035151404328644,
+      "truncated": false
+    },
+    {
+      "pair_id": "I10-contradicted",
+      "fact_id": "I10",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0029",
+      "hypothesis": "As internações são contadas por hospital de atendimento.",
+      "label": "contradicted",
+      "entailment": 0.0668947622179985,
+      "contradiction": 0.05068279057741165,
+      "truncated": false
+    },
+    {
+      "pair_id": "I10-unsupported",
+      "fact_id": "I10",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0029",
+      "hypothesis": "As faixas etárias seguem o padrão do IBGE.",
+      "label": "unsupported",
+      "entailment": 0.000556877173949033,
+      "contradiction": 0.00017318868776783347,
+      "truncated": false
+    },
+    {
+      "pair_id": "I11-supported",
+      "fact_id": "I11",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0032",
+      "hypothesis": "A idade é convertida para anos antes da classificação nas faixas.",
+      "label": "supported",
+      "entailment": 0.9943100214004517,
+      "contradiction": 0.002718782052397728,
+      "truncated": false
+    },
+    {
+      "pair_id": "I11-contradicted",
+      "fact_id": "I11",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0032",
+      "hypothesis": "A idade é usada como vem no arquivo, sem conversão de unidade.",
+      "label": "contradicted",
+      "entailment": 5.2802082791458815e-05,
+      "contradiction": 0.9991620779037476,
+      "truncated": false
+    },
+    {
+      "pair_id": "I11-unsupported",
+      "fact_id": "I11",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0032",
+      "hypothesis": "Há internações com idade registrada em horas por erro de digitação.",
+      "label": "unsupported",
+      "entailment": 0.0006124892388470471,
+      "contradiction": 0.002710742177441716,
+      "truncated": false
+    },
+    {
+      "pair_id": "I12-supported",
+      "fact_id": "I12",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0042",
+      "hypothesis": "A tabulação manual no TABNET não era reproduzível pela equipe.",
+      "label": "supported",
+      "entailment": 0.9300143718719482,
+      "contradiction": 0.023699667304754257,
+      "truncated": false
+    },
+    {
+      "pair_id": "I12-contradicted",
+      "fact_id": "I12",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0042",
+      "hypothesis": "A tabulação manual no TABNET era plenamente reproduzível.",
+      "label": "contradicted",
+      "entailment": 0.00028088054386898875,
+      "contradiction": 0.9994601607322693,
+      "truncated": false
+    },
+    {
+      "pair_id": "I12-unsupported",
+      "fact_id": "I12",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0042",
+      "hypothesis": "O TABNET foi descontinuado pelo DATASUS.",
+      "label": "unsupported",
+      "entailment": 0.0007095944019965827,
+      "contradiction": 0.9668682813644409,
+      "truncated": false
+    },
+    {
+      "pair_id": "I13-supported",
+      "fact_id": "I13",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0050",
+      "hypothesis": "A diferença em relação ao TABNET é compatível com reprocessamentos retroativos do DATASUS.",
+      "label": "supported",
+      "entailment": 0.003584726480767131,
+      "contradiction": 0.000935161195229739,
+      "truncated": false
+    },
+    {
+      "pair_id": "I13-contradicted",
+      "fact_id": "I13",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0050",
+      "hypothesis": "A diferença em relação ao TABNET indica um erro na extração.",
+      "label": "contradicted",
+      "entailment": 0.00013852382835466415,
+      "contradiction": 0.9894340634346008,
+      "truncated": false
+    },
+    {
+      "pair_id": "I13-unsupported",
+      "fact_id": "I13",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0050",
+      "hypothesis": "Os reprocessamentos do DATASUS são anunciados com antecedência.",
+      "label": "unsupported",
+      "entailment": 0.0002079377300105989,
+      "contradiction": 0.000302459899103269,
+      "truncated": false
+    },
+    {
+      "pair_id": "I14-supported",
+      "fact_id": "I14",
+      "premise_unit_id": "ctx-manifest-json#M0001",
+      "hypothesis": "Há um período do corpus que não sustenta afirmações de tendência ou de causalidade.",
+      "label": "supported",
+      "entailment": 0.9986805319786072,
+      "contradiction": 0.0002469486207701266,
+      "truncated": false
+    },
+    {
+      "pair_id": "I14-contradicted",
+      "fact_id": "I14",
+      "premise_unit_id": "ctx-manifest-json#M0001",
+      "hypothesis": "Todo o período do corpus sustenta afirmações de tendência e de causalidade.",
+      "label": "contradicted",
+      "entailment": 0.0001218815814354457,
+      "contradiction": 0.9989734888076782,
+      "truncated": false
+    },
+    {
+      "pair_id": "I14-unsupported",
+      "fact_id": "I14",
+      "premise_unit_id": "ctx-manifest-json#M0001",
+      "hypothesis": "A lacuna de registro foi causada por uma greve de servidores.",
+      "label": "unsupported",
+      "entailment": 9.923238394549116e-05,
+      "contradiction": 0.00412416597828269,
+      "truncated": false
+    },
+    {
+      "pair_id": "I15-supported",
+      "fact_id": "I15",
+      "premise_unit_id": "ctx-manifest-json#M0003",
+      "hypothesis": "O TCC reutiliza só o corpus agregado do artigo anterior, e não os resultados analíticos.",
+      "label": "supported",
+      "entailment": 0.9959536790847778,
+      "contradiction": 0.0002622839529067278,
+      "truncated": false
+    },
+    {
+      "pair_id": "I15-contradicted",
+      "fact_id": "I15",
+      "premise_unit_id": "ctx-manifest-json#M0003",
+      "hypothesis": "O TCC reutiliza os resultados analíticos do artigo anterior.",
+      "label": "contradicted",
+      "entailment": 0.00025824850308708847,
+      "contradiction": 0.9990561604499817,
+      "truncated": false
+    },
+    {
+      "pair_id": "I15-unsupported",
+      "fact_id": "I15",
+      "premise_unit_id": "ctx-manifest-json#M0003",
+      "hypothesis": "O artigo anterior foi publicado em periódico científico.",
+      "label": "unsupported",
+      "entailment": 0.0002466556034050882,
+      "contradiction": 0.0003383960865903646,
+      "truncated": false
+    },
+    {
+      "pair_id": "I16-supported",
+      "fact_id": "I16",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0025",
+      "hypothesis": "Os arquivos brutos baixados são preservados como fonte primária auditável.",
+      "label": "supported",
+      "entailment": 0.9682108759880066,
+      "contradiction": 0.010295822285115719,
+      "truncated": false
+    },
+    {
+      "pair_id": "I16-contradicted",
+      "fact_id": "I16",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0025",
+      "hypothesis": "Os arquivos brutos são apagados depois da extração.",
+      "label": "contradicted",
+      "entailment": 0.0008686012588441372,
+      "contradiction": 0.9557016491889954,
+      "truncated": false
+    },
+    {
+      "pair_id": "I16-unsupported",
+      "fact_id": "I16",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0025",
+      "hypothesis": "Os arquivos brutos ocupam pouco espaço em disco.",
+      "label": "unsupported",
+      "entailment": 0.00016122199303936213,
+      "contradiction": 0.0003787960158661008,
+      "truncated": false
+    },
+    {
+      "pair_id": "I17-supported",
+      "fact_id": "I17",
+      "premise_unit_id": "ctx-resumo-extracao-txt#P0037",
+      "hypothesis": "Com todos os meses presentes, a diferença residual de total se deve à localidade e a reprocessamentos.",
+      "label": "supported",
+      "entailment": 0.000727073464076966,
+      "contradiction": 0.0006629821727983654,
+      "truncated": false
+    },
+    {
+      "pair_id": "I17-contradicted",
+      "fact_id": "I17",
+      "premise_unit_id": "ctx-resumo-extracao-txt#P0037",
+      "hypothesis": "A diferença residual de total se deve a meses faltando na extração.",
+      "label": "contradicted",
+      "entailment": 0.0018462323350831866,
+      "contradiction": 0.0005623550969175994,
+      "truncated": false
+    },
+    {
+      "pair_id": "I17-unsupported",
+      "fact_id": "I17",
+      "premise_unit_id": "ctx-resumo-extracao-txt#P0037",
+      "hypothesis": "A diferença residual vai desaparecer na próxima atualização.",
+      "label": "unsupported",
+      "entailment": 0.0001677974360063672,
+      "contradiction": 0.0004939725622534752,
+      "truncated": false
+    }
+  ]
+}

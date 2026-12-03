@@ -1,0 +1,21 @@
+{
+  "corpus_id": "siconfi-despesa-funcao-palmas-v1",
+  "domain": "siconfi",
+  "provenance": "API de dados abertos do SICONFI (Tesouro Nacional), coletada em 2026-11-27 pelo comando collect-siconfi.",
+  "reporting_gap_rule": "Valores do RREO podem ser retificados pela prefeitura; o corpus vale para a data de coleta e não sustenta afirmação sobre exercício fora de 2017-2025.",
+  "scope": "RREO Anexo 02, bimestre 6, Palmas/TO (IBGE 1721000), despesas exceto intraorçamentárias, nível de função, exercícios 2017-2025.",
+  "sources": [
+    {
+      "bytes": 13093,
+      "sha256": "cdb11f5539c6828b4c29e64dce90a0f23ed33cae8d2ee5ff451ab02b24293a4b",
+      "snapshot_path": "despesa_funcao_anual.csv",
+      "source_path": "../pesquisa/dados/siconfi/despesa_funcao_anual.csv"
+    },
+    {
+      "bytes": 2836,
+      "sha256": "a6df0efe48437fba5c8c88d3ddaf9d6e3e6ecd21456aa8a20deede1e314d31bf",
+      "snapshot_path": "metodologia-coleta.md",
+      "source_path": "../pesquisa/dados/siconfi/metodologia-coleta.md"
+    }
+  ]
+}

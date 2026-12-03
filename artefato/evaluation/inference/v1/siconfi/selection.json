@@ -1,0 +1,675 @@
+{
+  "selected": {
+    "tau": 0.9,
+    "kappa": 0.05
+  },
+  "grid": [
+    {
+      "tau": 0.5,
+      "kappa": 0.05,
+      "promoted": 14,
+      "correct": 13,
+      "precision": 0.9285714285714286,
+      "qualifies": false
+    },
+    {
+      "tau": 0.5,
+      "kappa": 0.1,
+      "promoted": 15,
+      "correct": 13,
+      "precision": 0.8666666666666667,
+      "qualifies": false
+    },
+    {
+      "tau": 0.5,
+      "kappa": 0.2,
+      "promoted": 16,
+      "correct": 13,
+      "precision": 0.8125,
+      "qualifies": false
+    },
+    {
+      "tau": 0.5,
+      "kappa": 0.3,
+      "promoted": 16,
+      "correct": 13,
+      "precision": 0.8125,
+      "qualifies": false
+    },
+    {
+      "tau": 0.5,
+      "kappa": 0.5,
+      "promoted": 16,
+      "correct": 13,
+      "precision": 0.8125,
+      "qualifies": false
+    },
+    {
+      "tau": 0.6,
+      "kappa": 0.05,
+      "promoted": 14,
+      "correct": 13,
+      "precision": 0.9285714285714286,
+      "qualifies": false
+    },
+    {
+      "tau": 0.6,
+      "kappa": 0.1,
+      "promoted": 15,
+      "correct": 13,
+      "precision": 0.8666666666666667,
+      "qualifies": false
+    },
+    {
+      "tau": 0.6,
+      "kappa": 0.2,
+      "promoted": 16,
+      "correct": 13,
+      "precision": 0.8125,
+      "qualifies": false
+    },
+    {
+      "tau": 0.6,
+      "kappa": 0.3,
+      "promoted": 16,
+      "correct": 13,
+      "precision": 0.8125,
+      "qualifies": false
+    },
+    {
+      "tau": 0.6,
+      "kappa": 0.5,
+      "promoted": 16,
+      "correct": 13,
+      "precision": 0.8125,
+      "qualifies": false
+    },
+    {
+      "tau": 0.7,
+      "kappa": 0.05,
+      "promoted": 14,
+      "correct": 13,
+      "precision": 0.9285714285714286,
+      "qualifies": false
+    },
+    {
+      "tau": 0.7,
+      "kappa": 0.1,
+      "promoted": 15,
+      "correct": 13,
+      "precision": 0.8666666666666667,
+      "qualifies": false
+    },
+    {
+      "tau": 0.7,
+      "kappa": 0.2,
+      "promoted": 16,
+      "correct": 13,
+      "precision": 0.8125,
+      "qualifies": false
+    },
+    {
+      "tau": 0.7,
+      "kappa": 0.3,
+      "promoted": 16,
+      "correct": 13,
+      "precision": 0.8125,
+      "qualifies": false
+    },
+    {
+      "tau": 0.7,
+      "kappa": 0.5,
+      "promoted": 16,
+      "correct": 13,
+      "precision": 0.8125,
+      "qualifies": false
+    },
+    {
+      "tau": 0.8,
+      "kappa": 0.05,
+      "promoted": 12,
+      "correct": 11,
+      "precision": 0.9166666666666666,
+      "qualifies": false
+    },
+    {
+      "tau": 0.8,
+      "kappa": 0.1,
+      "promoted": 13,
+      "correct": 11,
+      "precision": 0.8461538461538461,
+      "qualifies": false
+    },
+    {
+      "tau": 0.8,
+      "kappa": 0.2,
+      "promoted": 13,
+      "correct": 11,
+      "precision": 0.8461538461538461,
+      "qualifies": false
+    },
+    {
+      "tau": 0.8,
+      "kappa": 0.3,
+      "promoted": 13,
+      "correct": 11,
+      "precision": 0.8461538461538461,
+      "qualifies": false
+    },
+    {
+      "tau": 0.8,
+      "kappa": 0.5,
+      "promoted": 13,
+      "correct": 11,
+      "precision": 0.8461538461538461,
+      "qualifies": false
+    },
+    {
+      "tau": 0.9,
+      "kappa": 0.05,
+      "promoted": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.9,
+      "kappa": 0.1,
+      "promoted": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.9,
+      "kappa": 0.2,
+      "promoted": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.9,
+      "kappa": 0.3,
+      "promoted": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.9,
+      "kappa": 0.5,
+      "promoted": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.95,
+      "kappa": 0.05,
+      "promoted": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.95,
+      "kappa": 0.1,
+      "promoted": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.95,
+      "kappa": 0.2,
+      "promoted": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.95,
+      "kappa": 0.3,
+      "promoted": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "qualifies": true
+    },
+    {
+      "tau": 0.95,
+      "kappa": 0.5,
+      "promoted": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "qualifies": true
+    }
+  ],
+  "pairs": 42,
+  "facts": 14,
+  "pairs_sha256": "1002abb91890dae118b6bb00819d8fe01e51db494754f32258654f6af5ac31f8",
+  "model_id": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+  "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+  "scored": [
+    {
+      "pair_id": "S01-supported",
+      "fact_id": "S01",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0002",
+      "hypothesis": "Os dados vêm da API de dados abertos do SICONFI, do Tesouro Nacional.",
+      "label": "supported",
+      "entailment": 0.7703315615653992,
+      "contradiction": 0.0003042241442017257,
+      "truncated": false
+    },
+    {
+      "pair_id": "S01-contradicted",
+      "fact_id": "S01",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0002",
+      "hypothesis": "Os dados vêm do portal da transparência da prefeitura de Palmas.",
+      "label": "contradicted",
+      "entailment": 0.000937088334467262,
+      "contradiction": 0.9834375381469727,
+      "truncated": false
+    },
+    {
+      "pair_id": "S01-unsupported",
+      "fact_id": "S01",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0002",
+      "hypothesis": "A API do SICONFI é atualizada diariamente pelo Tesouro Nacional.",
+      "label": "unsupported",
+      "entailment": 0.00017156453395728022,
+      "contradiction": 0.00014862505486235023,
+      "truncated": false
+    },
+    {
+      "pair_id": "S02-supported",
+      "fact_id": "S02",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0003",
+      "hypothesis": "O relatório usado é o RREO, no anexo da execução das despesas por função e subfunção.",
+      "label": "supported",
+      "entailment": 0.9288591742515564,
+      "contradiction": 0.005811814684420824,
+      "truncated": false
+    },
+    {
+      "pair_id": "S02-contradicted",
+      "fact_id": "S02",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0003",
+      "hypothesis": "O relatório usado é o Relatório de Gestão Fiscal, e não o RREO.",
+      "label": "contradicted",
+      "entailment": 0.00013902905629947782,
+      "contradiction": 0.9935552477836609,
+      "truncated": false
+    },
+    {
+      "pair_id": "S02-unsupported",
+      "fact_id": "S02",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0003",
+      "hypothesis": "O RREO é publicado pela prefeitura no seu site oficial.",
+      "label": "unsupported",
+      "entailment": 0.0019120306242257357,
+      "contradiction": 0.0013949243584647775,
+      "truncated": false
+    },
+    {
+      "pair_id": "S03-supported",
+      "fact_id": "S03",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0003",
+      "hypothesis": "Os valores são do bimestre de fechamento do exercício.",
+      "label": "supported",
+      "entailment": 0.9921212196350098,
+      "contradiction": 0.0032534385100007057,
+      "truncated": false
+    },
+    {
+      "pair_id": "S03-contradicted",
+      "fact_id": "S03",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0003",
+      "hypothesis": "Os valores são do primeiro bimestre do exercício.",
+      "label": "contradicted",
+      "entailment": 0.00029524369165301323,
+      "contradiction": 0.9991887211799622,
+      "truncated": false
+    },
+    {
+      "pair_id": "S03-unsupported",
+      "fact_id": "S03",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0003",
+      "hypothesis": "Os valores do fechamento costumam ser maiores que os do meio do ano.",
+      "label": "unsupported",
+      "entailment": 0.0030336298514157534,
+      "contradiction": 0.00137582968454808,
+      "truncated": false
+    },
+    {
+      "pair_id": "S04-supported",
+      "fact_id": "S04",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0004",
+      "hypothesis": "O ente analisado é o município de Palmas, no Tocantins.",
+      "label": "supported",
+      "entailment": 0.8951100707054138,
+      "contradiction": 0.004053130745887756,
+      "truncated": false
+    },
+    {
+      "pair_id": "S04-contradicted",
+      "fact_id": "S04",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0004",
+      "hypothesis": "O ente analisado é o governo do estado do Tocantins.",
+      "label": "contradicted",
+      "entailment": 0.3413800895214081,
+      "contradiction": 0.15735763311386108,
+      "truncated": false
+    },
+    {
+      "pair_id": "S04-unsupported",
+      "fact_id": "S04",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0004",
+      "hypothesis": "Palmas é a capital mais nova do Brasil.",
+      "label": "unsupported",
+      "entailment": 0.007549307309091091,
+      "contradiction": 0.008744393475353718,
+      "truncated": false
+    },
+    {
+      "pair_id": "S05-supported",
+      "fact_id": "S05",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0006",
+      "hypothesis": "A prefeitura pode retificar os relatórios depois da coleta.",
+      "label": "supported",
+      "entailment": 0.99370276927948,
+      "contradiction": 0.0024873220827430487,
+      "truncated": false
+    },
+    {
+      "pair_id": "S05-contradicted",
+      "fact_id": "S05",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0006",
+      "hypothesis": "Os relatórios coletados não podem mais ser retificados pela prefeitura.",
+      "label": "contradicted",
+      "entailment": 0.0004518553032539785,
+      "contradiction": 0.9986913800239563,
+      "truncated": false
+    },
+    {
+      "pair_id": "S05-unsupported",
+      "fact_id": "S05",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0006",
+      "hypothesis": "A prefeitura retificou o relatório da função Habitação depois da coleta.",
+      "label": "unsupported",
+      "entailment": 0.03710804507136345,
+      "contradiction": 0.010166365653276443,
+      "truncated": false
+    },
+    {
+      "pair_id": "S06-supported",
+      "fact_id": "S06",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0006",
+      "hypothesis": "O retrato dos dados vale para a data da coleta.",
+      "label": "supported",
+      "entailment": 0.9849748015403748,
+      "contradiction": 0.0024362436961382627,
+      "truncated": false
+    },
+    {
+      "pair_id": "S06-contradicted",
+      "fact_id": "S06",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0006",
+      "hypothesis": "Os dados refletem os valores atualizados em tempo real.",
+      "label": "contradicted",
+      "entailment": 0.002953482558950782,
+      "contradiction": 0.05066078156232834,
+      "truncated": false
+    },
+    {
+      "pair_id": "S06-unsupported",
+      "fact_id": "S06",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0006",
+      "hypothesis": "A coleta foi feita num fim de semana.",
+      "label": "unsupported",
+      "entailment": 0.08246186375617981,
+      "contradiction": 0.2810896039009094,
+      "truncated": false
+    },
+    {
+      "pair_id": "S07-supported",
+      "fact_id": "S07",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0007",
+      "hypothesis": "O recorte exclui as despesas intraorçamentárias.",
+      "label": "supported",
+      "entailment": 0.8541471362113953,
+      "contradiction": 0.023205285891890526,
+      "truncated": false
+    },
+    {
+      "pair_id": "S07-contradicted",
+      "fact_id": "S07",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0007",
+      "hypothesis": "O recorte inclui as despesas intraorçamentárias.",
+      "label": "contradicted",
+      "entailment": 0.7245798110961914,
+      "contradiction": 0.12392979860305786,
+      "truncated": false
+    },
+    {
+      "pair_id": "S07-unsupported",
+      "fact_id": "S07",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0007",
+      "hypothesis": "As despesas intraorçamentárias de Palmas são pequenas.",
+      "label": "unsupported",
+      "entailment": 0.001037366921082139,
+      "contradiction": 0.002688030479475856,
+      "truncated": false
+    },
+    {
+      "pair_id": "S08-supported",
+      "fact_id": "S08",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0007",
+      "hypothesis": "Os valores estão no nível de função.",
+      "label": "supported",
+      "entailment": 0.9855506420135498,
+      "contradiction": 0.0016308036865666509,
+      "truncated": false
+    },
+    {
+      "pair_id": "S08-contradicted",
+      "fact_id": "S08",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0007",
+      "hypothesis": "Os valores estão no nível de programa de governo.",
+      "label": "contradicted",
+      "entailment": 0.0033626595977693796,
+      "contradiction": 0.9839755296707153,
+      "truncated": false
+    },
+    {
+      "pair_id": "S08-unsupported",
+      "fact_id": "S08",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0007",
+      "hypothesis": "O nível de função é o mais usado pelos tribunais de contas.",
+      "label": "unsupported",
+      "entailment": 0.00024279500939883292,
+      "contradiction": 0.0006858854903839529,
+      "truncated": false
+    },
+    {
+      "pair_id": "S09-supported",
+      "fact_id": "S09",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0008",
+      "hypothesis": "Entre as colunas estão a dotação inicial e a dotação atualizada.",
+      "label": "supported",
+      "entailment": 0.9982250332832336,
+      "contradiction": 0.0002510405902285129,
+      "truncated": false
+    },
+    {
+      "pair_id": "S09-contradicted",
+      "fact_id": "S09",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0008",
+      "hypothesis": "O corpus não traz a dotação inicial.",
+      "label": "contradicted",
+      "entailment": 0.0009965335484594107,
+      "contradiction": 0.9981538653373718,
+      "truncated": false
+    },
+    {
+      "pair_id": "S09-unsupported",
+      "fact_id": "S09",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0008",
+      "hypothesis": "A dotação atualizada inclui os créditos suplementares.",
+      "label": "unsupported",
+      "entailment": 0.0071579166688025,
+      "contradiction": 0.0009195773163810372,
+      "truncated": false
+    },
+    {
+      "pair_id": "S10-supported",
+      "fact_id": "S10",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0008",
+      "hypothesis": "As despesas liquidadas são as acumuladas até o bimestre.",
+      "label": "supported",
+      "entailment": 0.7274392247200012,
+      "contradiction": 0.042280323803424835,
+      "truncated": false
+    },
+    {
+      "pair_id": "S10-contradicted",
+      "fact_id": "S10",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0008",
+      "hypothesis": "As despesas liquidadas são apenas as do último mês do bimestre.",
+      "label": "contradicted",
+      "entailment": 0.007483889348804951,
+      "contradiction": 0.19895626604557037,
+      "truncated": false
+    },
+    {
+      "pair_id": "S10-unsupported",
+      "fact_id": "S10",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0008",
+      "hypothesis": "A liquidação acontece depois do empenho.",
+      "label": "unsupported",
+      "entailment": 0.8885721564292908,
+      "contradiction": 0.00280922488309443,
+      "truncated": false
+    },
+    {
+      "pair_id": "S11-supported",
+      "fact_id": "S11",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0010",
+      "hypothesis": "A API não marca a hierarquia entre função e subfunção.",
+      "label": "supported",
+      "entailment": 0.989566445350647,
+      "contradiction": 0.001936887507326901,
+      "truncated": false
+    },
+    {
+      "pair_id": "S11-contradicted",
+      "fact_id": "S11",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0010",
+      "hypothesis": "A API indica explicitamente quais linhas são funções e quais são subfunções.",
+      "label": "contradicted",
+      "entailment": 0.8375210762023926,
+      "contradiction": 0.0750611424446106,
+      "truncated": false
+    },
+    {
+      "pair_id": "S11-unsupported",
+      "fact_id": "S11",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0010",
+      "hypothesis": "A separação entre função e subfunção foi revisada por um contador.",
+      "label": "unsupported",
+      "entailment": 0.00017183458840008825,
+      "contradiction": 0.0002558311680331826,
+      "truncated": false
+    },
+    {
+      "pair_id": "S12-supported",
+      "fact_id": "S12",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0011",
+      "hypothesis": "Alguns exercícios anteriores foram recusados pela regra de separação.",
+      "label": "supported",
+      "entailment": 0.9756487011909485,
+      "contradiction": 0.0008936105296015739,
+      "truncated": false
+    },
+    {
+      "pair_id": "S12-contradicted",
+      "fact_id": "S12",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0011",
+      "hypothesis": "Todos os exercícios disponíveis na API foram aceitos.",
+      "label": "contradicted",
+      "entailment": 0.00035450191353447735,
+      "contradiction": 0.9988611936569214,
+      "truncated": false
+    },
+    {
+      "pair_id": "S12-unsupported",
+      "fact_id": "S12",
+      "premise_unit_id": "ctx-metodologia-coleta-md#P0011",
+      "hypothesis": "Os exercícios recusados tinham erros de digitação da prefeitura.",
+      "label": "unsupported",
+      "entailment": 0.003879374358803034,
+      "contradiction": 0.0015183079522103071,
+      "truncated": false
+    },
+    {
+      "pair_id": "S13-supported",
+      "fact_id": "S13",
+      "premise_unit_id": "ctx-manifest-json#M0001",
+      "hypothesis": "O corpus não sustenta afirmações sobre exercícios fora do período coletado.",
+      "label": "supported",
+      "entailment": 0.9921184778213501,
+      "contradiction": 0.00019048788817599416,
+      "truncated": false
+    },
+    {
+      "pair_id": "S13-contradicted",
+      "fact_id": "S13",
+      "premise_unit_id": "ctx-manifest-json#M0001",
+      "hypothesis": "O corpus sustenta afirmações sobre qualquer exercício.",
+      "label": "contradicted",
+      "entailment": 0.00029487692518159747,
+      "contradiction": 0.9928100109100342,
+      "truncated": false
+    },
+    {
+      "pair_id": "S13-unsupported",
+      "fact_id": "S13",
+      "premise_unit_id": "ctx-manifest-json#M0001",
+      "hypothesis": "O período coletado é o único disponível na API.",
+      "label": "unsupported",
+      "entailment": 0.000707545259501785,
+      "contradiction": 0.004832889419049025,
+      "truncated": false
+    },
+    {
+      "pair_id": "S14-supported",
+      "fact_id": "S14",
+      "premise_unit_id": "ctx-manifest-json#M0003",
+      "hypothesis": "A coleta foi feita por um comando do próprio projeto.",
+      "label": "supported",
+      "entailment": 0.04428219050168991,
+      "contradiction": 0.8957289457321167,
+      "truncated": false
+    },
+    {
+      "pair_id": "S14-contradicted",
+      "fact_id": "S14",
+      "premise_unit_id": "ctx-manifest-json#M0003",
+      "hypothesis": "A coleta foi feita à mão, copiando valores do site.",
+      "label": "contradicted",
+      "entailment": 7.834219286451116e-05,
+      "contradiction": 0.9969668984413147,
+      "truncated": false
+    },
+    {
+      "pair_id": "S14-unsupported",
+      "fact_id": "S14",
+      "premise_unit_id": "ctx-manifest-json#M0003",
+      "hypothesis": "O comando de coleta roda automaticamente toda semana.",
+      "label": "unsupported",
+      "entailment": 0.00025183631805703044,
+      "contradiction": 0.0011560835409909487,
+      "truncated": false
+    }
+  ]
+}

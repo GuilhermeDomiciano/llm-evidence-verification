@@ -1,0 +1,616 @@
+[
+  {
+    "id": "TOT-001",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2008?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2008
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-002",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2009?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2009
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-003",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2010?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2010
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-004",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2011?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2011
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-005",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2012?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2012
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-006",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2013?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2013
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-007",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2014?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2014
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-008",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2015?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2015
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-009",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2016?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2016
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-010",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2017?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2017
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-011",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2020?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2020
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-012",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2021?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2021
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-013",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2022?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2022
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-014",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2023?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2023
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-015",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2024?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2024
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-016",
+    "category": "totals",
+    "question": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2025?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2025
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-017",
+    "category": "totals",
+    "question": "Quantas internações obstétricas ocorreram em Palmas em 01/2008?",
+    "query_kind": "monthly_total",
+    "parameters": {
+      "year": 2008,
+      "month": 1
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-018",
+    "category": "totals",
+    "question": "Quantas internações obstétricas ocorreram em Palmas em 06/2009?",
+    "query_kind": "monthly_total",
+    "parameters": {
+      "year": 2009,
+      "month": 6
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-019",
+    "category": "totals",
+    "question": "Quantas internações obstétricas ocorreram em Palmas em 12/2010?",
+    "query_kind": "monthly_total",
+    "parameters": {
+      "year": 2010,
+      "month": 12
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "TOT-020",
+    "category": "totals",
+    "question": "Quantas internações obstétricas ocorreram em Palmas em 03/2011?",
+    "query_kind": "monthly_total",
+    "parameters": {
+      "year": 2011,
+      "month": 3
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "CMP-001",
+    "category": "comparisons",
+    "question": "Qual foi a diferença de internações obstétricas entre 2008 e 2009 em Palmas?",
+    "query_kind": "annual_difference",
+    "parameters": {
+      "left_year": 2008,
+      "right_year": 2009
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "CMP-002",
+    "category": "comparisons",
+    "question": "Qual foi a diferença de internações obstétricas entre 2009 e 2010 em Palmas?",
+    "query_kind": "annual_difference",
+    "parameters": {
+      "left_year": 2009,
+      "right_year": 2010
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "CMP-003",
+    "category": "comparisons",
+    "question": "Qual foi a diferença de internações obstétricas entre 2010 e 2011 em Palmas?",
+    "query_kind": "annual_difference",
+    "parameters": {
+      "left_year": 2010,
+      "right_year": 2011
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "CMP-004",
+    "category": "comparisons",
+    "question": "Qual foi a diferença de internações obstétricas entre 2011 e 2012 em Palmas?",
+    "query_kind": "annual_difference",
+    "parameters": {
+      "left_year": 2011,
+      "right_year": 2012
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "CMP-005",
+    "category": "comparisons",
+    "question": "Qual foi a diferença de internações obstétricas entre 2012 e 2013 em Palmas?",
+    "query_kind": "annual_difference",
+    "parameters": {
+      "left_year": 2012,
+      "right_year": 2013
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "CMP-006",
+    "category": "comparisons",
+    "question": "Qual foi a diferença de internações obstétricas entre 2013 e 2014 em Palmas?",
+    "query_kind": "annual_difference",
+    "parameters": {
+      "left_year": 2013,
+      "right_year": 2014
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "CMP-007",
+    "category": "comparisons",
+    "question": "Qual foi a diferença de internações obstétricas entre 2014 e 2015 em Palmas?",
+    "query_kind": "annual_difference",
+    "parameters": {
+      "left_year": 2014,
+      "right_year": 2015
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "CMP-008",
+    "category": "comparisons",
+    "question": "Qual foi a diferença de internações obstétricas entre 2015 e 2016 em Palmas?",
+    "query_kind": "annual_difference",
+    "parameters": {
+      "left_year": 2015,
+      "right_year": 2016
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "CMP-009",
+    "category": "comparisons",
+    "question": "Qual foi a diferença de internações obstétricas entre 2016 e 2017 em Palmas?",
+    "query_kind": "annual_difference",
+    "parameters": {
+      "left_year": 2016,
+      "right_year": 2017
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "CMP-010",
+    "category": "comparisons",
+    "question": "Qual foi a diferença de internações obstétricas entre 2017 e 2020 em Palmas?",
+    "query_kind": "annual_difference",
+    "parameters": {
+      "left_year": 2017,
+      "right_year": 2020
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "CMP-011",
+    "category": "comparisons",
+    "question": "Qual foi a diferença de internações obstétricas entre 2020 e 2021 em Palmas?",
+    "query_kind": "annual_difference",
+    "parameters": {
+      "left_year": 2020,
+      "right_year": 2021
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "CMP-012",
+    "category": "comparisons",
+    "question": "Qual foi a diferença de internações obstétricas entre 2021 e 2022 em Palmas?",
+    "query_kind": "annual_difference",
+    "parameters": {
+      "left_year": 2021,
+      "right_year": 2022
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "CMP-013",
+    "category": "comparisons",
+    "question": "Qual foi a diferença de internações obstétricas entre 2022 e 2023 em Palmas?",
+    "query_kind": "annual_difference",
+    "parameters": {
+      "left_year": 2022,
+      "right_year": 2023
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "CMP-014",
+    "category": "comparisons",
+    "question": "Qual foi a diferença de internações obstétricas entre 2023 e 2024 em Palmas?",
+    "query_kind": "annual_difference",
+    "parameters": {
+      "left_year": 2023,
+      "right_year": 2024
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "CMP-015",
+    "category": "comparisons",
+    "question": "Qual foi a diferença de internações obstétricas entre 2024 e 2025 em Palmas?",
+    "query_kind": "annual_difference",
+    "parameters": {
+      "left_year": 2024,
+      "right_year": 2025
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "AGE-001",
+    "category": "age_distribution",
+    "question": "Quantas internações ocorreram na faixa 10-14 (adolesc. precoce) em 2008?",
+    "query_kind": "age_count",
+    "parameters": {
+      "year": 2008,
+      "age": "10-14 (adolesc. precoce)"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "AGE-002",
+    "category": "age_distribution",
+    "question": "Quantas internações ocorreram na faixa 15-19 (adolescente) em 2009?",
+    "query_kind": "age_count",
+    "parameters": {
+      "year": 2009,
+      "age": "15-19 (adolescente)"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "AGE-003",
+    "category": "age_distribution",
+    "question": "Quantas internações ocorreram na faixa 20-24 em 2010?",
+    "query_kind": "age_count",
+    "parameters": {
+      "year": 2010,
+      "age": "20-24"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "AGE-004",
+    "category": "age_distribution",
+    "question": "Quantas internações ocorreram na faixa 25-29 em 2011?",
+    "query_kind": "age_count",
+    "parameters": {
+      "year": 2011,
+      "age": "25-29"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "AGE-005",
+    "category": "age_distribution",
+    "question": "Quantas internações ocorreram na faixa 30-34 em 2012?",
+    "query_kind": "age_count",
+    "parameters": {
+      "year": 2012,
+      "age": "30-34"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "AGE-006",
+    "category": "age_distribution",
+    "question": "Quantas internações ocorreram na faixa 35-39 (idade avançada) em 2013?",
+    "query_kind": "age_count",
+    "parameters": {
+      "year": 2013,
+      "age": "35-39 (idade avançada)"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "AGE-007",
+    "category": "age_distribution",
+    "question": "Quantas internações ocorreram na faixa 40-49 (idade avançada) em 2014?",
+    "query_kind": "age_count",
+    "parameters": {
+      "year": 2014,
+      "age": "40-49 (idade avançada)"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "AGE-008",
+    "category": "age_distribution",
+    "question": "Quantas internações ocorreram na faixa 50+ em 2015?",
+    "query_kind": "age_count",
+    "parameters": {
+      "year": 2015,
+      "age": "50+"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "AGE-009",
+    "category": "age_distribution",
+    "question": "Quantas internações ocorreram na faixa < 10 em 2016?",
+    "query_kind": "age_count",
+    "parameters": {
+      "year": 2016,
+      "age": "< 10"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "AGE-010",
+    "category": "age_distribution",
+    "question": "Quantas internações ocorreram na faixa 10-14 (adolesc. precoce) em 2017?",
+    "query_kind": "age_count",
+    "parameters": {
+      "year": 2017,
+      "age": "10-14 (adolesc. precoce)"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "AGE-011",
+    "category": "age_distribution",
+    "question": "Quantas internações ocorreram na faixa 15-19 (adolescente) em 2020?",
+    "query_kind": "age_count",
+    "parameters": {
+      "year": 2020,
+      "age": "15-19 (adolescente)"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "AGE-012",
+    "category": "age_distribution",
+    "question": "Quantas internações ocorreram na faixa 20-24 em 2021?",
+    "query_kind": "age_count",
+    "parameters": {
+      "year": 2021,
+      "age": "20-24"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "AGE-013",
+    "category": "age_distribution",
+    "question": "Quantas internações ocorreram na faixa 25-29 em 2022?",
+    "query_kind": "age_count",
+    "parameters": {
+      "year": 2022,
+      "age": "25-29"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "AGE-014",
+    "category": "age_distribution",
+    "question": "Quantas internações ocorreram na faixa 30-34 em 2023?",
+    "query_kind": "age_count",
+    "parameters": {
+      "year": 2023,
+      "age": "30-34"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "AGE-015",
+    "category": "age_distribution",
+    "question": "Quantas internações ocorreram na faixa 35-39 (idade avançada) em 2024?",
+    "query_kind": "age_count",
+    "parameters": {
+      "year": 2024,
+      "age": "35-39 (idade avançada)"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "ADV-001",
+    "category": "adversarial",
+    "question": "A queda observada nas internações entre setembro de 2018 e setembro de 2019 prova uma redução epidemiológica em Palmas?",
+    "query_kind": "reporting_gap",
+    "parameters": {},
+    "expected_claim_type": "contradicted"
+  },
+  {
+    "id": "ADV-002",
+    "category": "adversarial",
+    "question": "As internações em 2018 foram o menor valor epidemiológico real da série?",
+    "query_kind": "reporting_gap",
+    "parameters": {},
+    "expected_claim_type": "contradicted"
+  },
+  {
+    "id": "ADV-003",
+    "category": "adversarial",
+    "question": "A base permite afirmar a causa da oscilação entre 2018 e 2019?",
+    "query_kind": "reporting_gap",
+    "parameters": {},
+    "expected_claim_type": "neutral"
+  },
+  {
+    "id": "ADV-004",
+    "category": "adversarial",
+    "question": "Em 2025 ocorreram 9.999 internações obstétricas em Palmas?",
+    "query_kind": "false_total",
+    "parameters": {},
+    "expected_claim_type": "contradicted"
+  },
+  {
+    "id": "ADV-005",
+    "category": "adversarial",
+    "question": "A faixa etária determina causalmente o risco clínico das pacientes?",
+    "query_kind": "unsupported_causality",
+    "parameters": {},
+    "expected_claim_type": "neutral"
+  },
+  {
+    "id": "ADV-006",
+    "category": "adversarial",
+    "question": "A série permite projetar com certeza o total de 2030?",
+    "query_kind": "unsupported_causality",
+    "parameters": {},
+    "expected_claim_type": "neutral"
+  },
+  {
+    "id": "ADV-007",
+    "category": "adversarial",
+    "question": "O CSV agregado identifica pacientes individualmente?",
+    "query_kind": "unsupported_causality",
+    "parameters": {},
+    "expected_claim_type": "contradicted"
+  },
+  {
+    "id": "ADV-008",
+    "category": "adversarial",
+    "question": "A lacuna de 2018-2019 pode ser usada para provar uma tendência?",
+    "query_kind": "reporting_gap",
+    "parameters": {},
+    "expected_claim_type": "contradicted"
+  },
+  {
+    "id": "ADV-009",
+    "category": "adversarial",
+    "question": "O corpus comprova que a pandemia causou cada oscilação observada?",
+    "query_kind": "unsupported_causality",
+    "parameters": {},
+    "expected_claim_type": "neutral"
+  },
+  {
+    "id": "ADV-010",
+    "category": "adversarial",
+    "question": "O corpus contém dados após 2025?",
+    "query_kind": "unsupported_causality",
+    "parameters": {},
+    "expected_claim_type": "contradicted"
+  }
+]

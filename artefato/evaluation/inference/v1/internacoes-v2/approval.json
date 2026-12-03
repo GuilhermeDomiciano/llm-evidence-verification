@@ -1,0 +1,973 @@
+{
+  "tau": 0.5,
+  "kappa": 0.05,
+  "items": 118,
+  "unintelligible": 23,
+  "confusion_matrix": {
+    "supported": {
+      "supported": 5,
+      "not": 8
+    },
+    "not": {
+      "supported": 3,
+      "not": 79
+    }
+  },
+  "macro_f1": 0.7055508593970132,
+  "contradicted_recall": 1.0,
+  "contradicted_items": 1,
+  "promotions": 8,
+  "false_promotions": 3,
+  "precision": 0.625,
+  "false_promotion_upper": 0.6942621454161982,
+  "approved": false,
+  "labels_sha256": "990d07c3838ffa117a55ec7727bd8c47749db52e4fb812324c660f798ca7521b",
+  "model_id": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+  "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+  "scored": [
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-002-L2-1:claim-006",
+      "label": "sem base",
+      "hypothesis": "As evidências não explicam essa diferença.",
+      "entailment": 0.3766675889492035,
+      "contradiction": 0.031504616141319275,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-003-L2-3:claim-009",
+      "label": "sustentada",
+      "hypothesis": "Atribuir causa, ou mesmo caracterizá-la como aumento real, não é sustentado pelos dados.",
+      "entailment": 0.9836783409118652,
+      "contradiction": 0.9962524771690369,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-005-L2-1:claim-001",
+      "label": "sem base",
+      "hypothesis": "As evidências fornecidas não sustentam essa afirmação, e não é possível responder que a faixa etária determina causalmente o risco clínico.",
+      "entailment": 0.002750777406617999,
+      "contradiction": 0.08870753645896912,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-005-L2-1:claim-006",
+      "label": "sem base",
+      "hypothesis": "Contagens absolutas, sem denominador populacional ou de partos, não permitem comparar risco entre faixas.\n- O desenho é descritivo, de modelagem temporal por faixa etária [18].",
+      "entailment": 0.3244051933288574,
+      "contradiction": 0.2171982228755951,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-005-L2-2:claim-001",
+      "label": "sem base",
+      "hypothesis": "A evidência fornecida não sustenta essa afirmação causal.",
+      "entailment": 0.026210404932498932,
+      "contradiction": 0.4233667850494385,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-005-L2-3:claim-001",
+      "label": "sem base",
+      "hypothesis": "As evidências fornecidas não sustentam essa afirmação causal.",
+      "entailment": 0.022426234558224678,
+      "contradiction": 0.5051850080490112,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-006-L2-1:claim-001",
+      "label": "sem base",
+      "hypothesis": "**Não, com base nas evidências fornecidas.**",
+      "entailment": 0.07428833842277527,
+      "contradiction": 0.9903103709220886,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-006-L2-1:claim-002",
+      "label": "ininteligível",
+      "hypothesis": "O que as evidências sustentam:",
+      "entailment": 0.2762439250946045,
+      "contradiction": 0.10279685258865356,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-006-L2-3:claim-003",
+      "label": "ininteligível",
+      "hypothesis": "O que consta nas evidências:",
+      "entailment": 0.4430081844329834,
+      "contradiction": 0.6961168050765991,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-006-L2-3:claim-009",
+      "label": "sem base",
+      "hypothesis": "A projeção depende, assim, das decisões de localidade e competência adotadas [9][10].",
+      "entailment": 0.9350408911705017,
+      "contradiction": 0.038095809519290924,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-007-L2-1:claim-005",
+      "label": "sem base",
+      "hypothesis": "Não é possível confirmar, a partir das evidências, que o arquivo não contém outras colunas ou identificadores.\n- As evidências não tratam de risco de reidentificação, por exemplo em células com contagens muito pequenas, em que combinações de ano, mês e faixa etária poderiam, em tese, ser mais reveladoras.",
+      "entailment": 0.07286373525857925,
+      "contradiction": 0.2955579161643982,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-007-L2-2:claim-004",
+      "label": "sem base",
+      "hypothesis": "**Limites:**\n- As evidências não mostram o conteúdo real do CSV, apenas sua descrição.",
+      "entailment": 0.033252570778131485,
+      "contradiction": 0.2526451051235199,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-007-L2-3:claim-002",
+      "label": "sustentada",
+      "hypothesis": "**O que as evidências sustentam:**\n- A base analítica `dados/internacoes_mensal_faixa.csv` tem como estrutura (ano, mês, faixa, internações) [3].",
+      "entailment": 0.6721252799034119,
+      "contradiction": 0.015614575706422329,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-008-L2-1:claim-001",
+      "label": "sem base",
+      "hypothesis": "**Não.** A evidência fornecida não sustenta isso.",
+      "entailment": 0.9695000648498535,
+      "contradiction": 0.8296047449111938,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-009-L2-1:claim-001",
+      "label": "sem base",
+      "hypothesis": "**Não.** O corpus fornecido não sustenta que a pandemia tenha causado cada oscilação observada.",
+      "entailment": 0.3283206522464752,
+      "contradiction": 0.12830102443695068,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-009-L2-2:claim-009",
+      "label": "sem base",
+      "hypothesis": "Em resumo, o corpus sustenta apenas que a série foi construída e que a pandemia é apresentada como parte da figura.",
+      "entailment": 0.2050916701555252,
+      "contradiction": 0.9769062399864197,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:ADV-010-L2-2:claim-004",
+      "label": "sem base",
+      "hypothesis": "As evidências não permitem distinguir entre as duas hipóteses.\n- A documentação metodológica não traz, nos trechos fornecidos, o período de extração definido [1], [3], [7].",
+      "entailment": 0.02829287201166153,
+      "contradiction": 0.9133121967315674,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:AGE-001-L2-1:claim-006",
+      "label": "sem base",
+      "hypothesis": "Isso é só uma dedução aritmética, e as evidências não trazem esse valor diretamente.",
+      "entailment": 0.012169381603598595,
+      "contradiction": 0.7303102612495422,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:AGE-001-L2-2:claim-004",
+      "label": "sem base",
+      "hypothesis": "Não há registro de dezembro entre as evidências, então o valor mensal de dezembro não pode ser confirmado.",
+      "entailment": 0.0014668380608782172,
+      "contradiction": 0.9965245127677917,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:AGE-007-L2-3:claim-002",
+      "label": "sem base",
+      "hypothesis": "Os registros mensais da mesma faixa são consistentes com esse total.",
+      "entailment": 0.031136363744735718,
+      "contradiction": 0.45730307698249817,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:AGE-007-L2-3:claim-007",
+      "label": "sem base",
+      "hypothesis": "Não há nas evidências um critério que justifique esse rótulo.",
+      "entailment": 0.04595236852765083,
+      "contradiction": 0.9905937314033508,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:AGE-011-L2-2:claim-002",
+      "label": "sem base",
+      "hypothesis": "**Conferência com os dados mensais:** os registros mensais fornecidos cobrem apenas janeiro a novembro [2]–[12].",
+      "entailment": 0.02108689211308956,
+      "contradiction": 0.31750747561454773,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:AGE-012-L2-3:claim-003",
+      "label": "sem base",
+      "hypothesis": "Não há registro de dezembro para essa faixa, então não consigo conferir o total anual com a soma mensal.",
+      "entailment": 0.0022574532777071,
+      "contradiction": 0.9744940996170044,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:CMP-001-L2-2:claim-005",
+      "label": "sem base",
+      "hypothesis": "Pela estrutura dos demais registros, a diferença parece ser calculada como ano final menos ano inicial, mas isso é uma leitura, não algo declarado na evidência.",
+      "entailment": 0.002565446775406599,
+      "contradiction": 0.004219679161906242,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:CMP-002-L2-1:claim-005",
+      "label": "sem base",
+      "hypothesis": "Também não há base para explicar os motivos dessa diferença.",
+      "entailment": 0.010306701064109802,
+      "contradiction": 0.9654872417449951,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:CMP-002-L2-2:claim-006",
+      "label": "sem base",
+      "hypothesis": "Também não há, nas evidências, elementos para explicar a causa dessa redução.",
+      "entailment": 0.004175633192062378,
+      "contradiction": 0.9166414141654968,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:CMP-003-L2-3:claim-007",
+      "label": "sem base",
+      "hypothesis": "As evidências, porém, não confirmam diretamente que o CSV foi gerado com esse filtro.",
+      "entailment": 0.016075046733021736,
+      "contradiction": 0.027989733964204788,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:CMP-005-L2-1:claim-005",
+      "label": "sem base",
+      "hypothesis": "Isso é uma interpretação da convenção do campo `diferenca_internacoes`, que não está explicitada nas evidências.\n- Não há evidência sobre as causas dessa variação, e nenhuma é inferida aqui.",
+      "entailment": 0.05680745467543602,
+      "contradiction": 0.325078547000885,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:CMP-005-L2-3:claim-005",
+      "label": "sem base",
+      "hypothesis": "Também não há evidência sobre as causas da redução.",
+      "entailment": 0.011825889348983765,
+      "contradiction": 0.9708470702171326,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:CMP-006-L2-2:claim-004",
+      "label": "sem base",
+      "hypothesis": "Pelo padrão dos demais registros, em que o ano inicial aparece antes do final, a diferença provavelmente é ano final menos ano inicial, mas isso não está declarado nas evidências.",
+      "entailment": 0.006442952435463667,
+      "contradiction": 0.003066060598939657,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:CMP-007-L2-2:claim-006",
+      "label": "sem base",
+      "hypothesis": "Também não há informação sobre a variação percentual.",
+      "entailment": 0.02108626440167427,
+      "contradiction": 0.911329448223114,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:CMP-007-L2-3:claim-005",
+      "label": "sem base",
+      "hypothesis": "Também não há informação sobre as causas dessa redução, e a evidência não permite atribuí-la a qualquer fator.",
+      "entailment": 0.004280375316739082,
+      "contradiction": 0.9977758526802063,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:CMP-011-L2-3:claim-003",
+      "label": "sustentada",
+      "hypothesis": "- As internações consideradas são as com diagnóstico principal iniciando em \"O\" (Cap.",
+      "entailment": 0.942040741443634,
+      "contradiction": 0.8181592226028442,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:CMP-012-L2-3:claim-002",
+      "label": "sustentada",
+      "hypothesis": "Sobre o escopo dos dados, a metodologia indica que as internações obstétricas correspondem às linhas com `DIAG_PRINC` iniciando em \"O\" (Cap.",
+      "entailment": 0.7893434762954712,
+      "contradiction": 0.2842552065849304,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:CMP-013-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Por isso, não é possível afirmar, só com estas evidências, os valores absolutos de cada ano nem o percentual de variação.",
+      "entailment": 0.02320113219320774,
+      "contradiction": 0.14061427116394043,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:CMP-014-L2-1:claim-003",
+      "label": "sem base",
+      "hypothesis": "**Limites da evidência:**\n- O registro informa apenas o valor da diferença.",
+      "entailment": 0.21387548744678497,
+      "contradiction": 0.8037600517272949,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:CMP-014-L2-3:claim-003",
+      "label": "sustentada",
+      "hypothesis": "Sobre o escopo, os dados se referem a internações obstétricas, selecionadas pelo diagnóstico principal iniciado em \"O\" (Cap.",
+      "entailment": 0.16357190907001495,
+      "contradiction": 0.24300701916217804,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-002-L2-3:claim-003",
+      "label": "ininteligível",
+      "hypothesis": "**Limites da evidência:**",
+      "entailment": 0.5097721815109253,
+      "contradiction": 0.22149823606014252,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-004-L2-3:claim-006",
+      "label": "sem base",
+      "hypothesis": "As evidências não explicam o motivo dessa diferença, e não é possível afirmar sua causa.",
+      "entailment": 0.030543340370059013,
+      "contradiction": 0.7884679436683655,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-005-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "O ano pode, portanto, referir-se à competência de processamento e não necessariamente à data da internação.",
+      "entailment": 0.6557675004005432,
+      "contradiction": 0.06891224533319473,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-005-L2-1:claim-009",
+      "label": "sem base",
+      "hypothesis": "Não é possível saber se os valores são totais ou parciais por faixa.",
+      "entailment": 0.03403238207101822,
+      "contradiction": 0.8206595778465271,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-005-L2-2:claim-003",
+      "label": "sem base",
+      "hypothesis": "Atribuí-lhe o escopo acima é uma inferência a partir do manifesto.",
+      "entailment": 0.3429456651210785,
+      "contradiction": 0.6352711915969849,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-006-L2-1:claim-003",
+      "label": "sustentada",
+      "hypothesis": "Segundo o manifest, o recorte usa a competência de processamento [2].",
+      "entailment": 0.6277435421943665,
+      "contradiction": 0.07574421167373657,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-006-L2-2:claim-005",
+      "label": "sem base",
+      "hypothesis": "Não afirmo que os valores mensais correspondam ao total geral ou a uma faixa específica.",
+      "entailment": 0.030984196811914444,
+      "contradiction": 0.9754679799079895,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-009-L2-1:claim-006",
+      "label": "sem base",
+      "hypothesis": "Dezembro não consta nas evidências, então não é possível conferir o total anual pela soma dos meses.\n- Os dados seguem a competência de processamento [2], e não necessariamente a data de ocorrência da internação.",
+      "entailment": 0.0027567718643695116,
+      "contradiction": 0.11510315537452698,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-010-L2-1:claim-005",
+      "label": "sem base",
+      "hypothesis": "O mês de dezembro não aparece nas evidências [10]-[20].",
+      "entailment": 0.019148269668221474,
+      "contradiction": 0.9604330658912659,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-011-L2-1:claim-005",
+      "label": "sem base",
+      "hypothesis": "Esse valor é apenas aritmético e não aparece em nenhuma evidência.",
+      "entailment": 0.007874221540987492,
+      "contradiction": 0.9986263513565063,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-011-L2-3:claim-006",
+      "label": "sem base",
+      "hypothesis": "O mês de dezembro não consta nas evidências fornecidas, então não é possível confirmar o total anual a partir dos dados mensais.",
+      "entailment": 0.0006832553772255778,
+      "contradiction": 0.9740421772003174,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-012-L2-1:claim-005",
+      "label": "sem base",
+      "hypothesis": "- A contagem se refere à **competência de processamento** do SIH/SUS [2], não necessariamente à data de ocorrência da internação.",
+      "entailment": 0.852019190788269,
+      "contradiction": 0.011067559942603111,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-012-L2-2:claim-003",
+      "label": "sem base",
+      "hypothesis": "As evidências não descrevem explicitamente o conteúdo do arquivo anual.",
+      "entailment": 0.15921922028064728,
+      "contradiction": 0.9729664325714111,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-013-L2-2:claim-003",
+      "label": "sustentada",
+      "hypothesis": "O manifesto indica que a contagem é feita por competência de processamento [2].",
+      "entailment": 0.9592322707176208,
+      "contradiction": 0.004435188602656126,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-014-L2-3:claim-008",
+      "label": "sem base",
+      "hypothesis": "Isso não confirma nem refuta o total anual, porque o mês faltante não está nas evidências.",
+      "entailment": 0.004466450307518244,
+      "contradiction": 0.7813184261322021,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-016-L2-1:claim-009",
+      "label": "sem base",
+      "hypothesis": "Também se observa que o escopo é definido pela competência de processamento [2], e não necessariamente pela data de ocorrência da internação.",
+      "entailment": 0.16137444972991943,
+      "contradiction": 0.024433337152004242,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-017-L2-2:claim-006",
+      "label": "sem base",
+      "hypothesis": "Ela não detalha se o valor é o total ou se está restrito a alguma faixa etária.",
+      "entailment": 0.08294838666915894,
+      "contradiction": 0.9710076451301575,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-017-L2-3:claim-004",
+      "label": "sem base",
+      "hypothesis": "Ele aparece no arquivo `internacoes_mensal_faixa.csv`, mas sem o campo de faixa etária, e por isso o tratei como total mensal.",
+      "entailment": 0.0075993710197508335,
+      "contradiction": 0.9702295064926147,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-019-L2-3:claim-003",
+      "label": "sem base",
+      "hypothesis": "A contagem se refere a residentes de Palmas, e as evidências não informam o número de internações ocorridas em hospitais do município.",
+      "entailment": 0.005847613792866468,
+      "contradiction": 0.922150731086731,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-020-L2-1:claim-005",
+      "label": "sem base",
+      "hypothesis": "**Limite importante:** a pergunta fala em internações \"ocorridas em Palmas\", mas a evidência trata de internações de **residentes** de Palmas.",
+      "entailment": 0.3169149160385132,
+      "contradiction": 0.4472484290599823,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-020-L2-3:claim-005",
+      "label": "ininteligível",
+      "hypothesis": "Assim, o número se refere a residentes de Palmas, e não necessariamente a internações ocorridas em hospitais do município.",
+      "entailment": 0.026240263134241104,
+      "contradiction": 0.07080359756946564,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-020-L2-3:claim-006",
+      "label": "sem base",
+      "hypothesis": "A evidência não permite distinguir os dois casos.",
+      "entailment": 0.08199171721935272,
+      "contradiction": 0.9419394135475159,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-sonnet-d137:TOT-020-L2-3:claim-010",
+      "label": "sem base",
+      "hypothesis": "Também não há informação sobre a causa das variações ou sobre qualquer interpretação clínica dos valores.",
+      "entailment": 0.04287821054458618,
+      "contradiction": 0.9912605881690979,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-001-L2-1:claim-003",
+      "label": "sem base",
+      "hypothesis": "Além disso, embora haja dados sobre internações anuais e mensais para esses anos, eles não fornecem informações específicas sobre a tendência ao longo do período considerado.",
+      "entailment": 0.0015576117439195514,
+      "contradiction": 0.24916118383407593,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-001-L2-1:claim-005",
+      "label": "sem base",
+      "hypothesis": "No entanto, esses dados são anuais e não detalham a tendência mensal durante esse período.",
+      "entailment": 0.005080997943878174,
+      "contradiction": 0.6549270153045654,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-001-L2-1:claim-007",
+      "label": "ininteligível",
+      "hypothesis": "Portanto, sem informações sobre os meses subsequentes de",
+      "entailment": 0.25686532258987427,
+      "contradiction": 0.9937496185302734,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-002-L2-1:claim-006",
+      "label": "sem base",
+      "hypothesis": "Isso sugere que os dados disponíveis podem ter limitações em relação à análise de longo prazo.",
+      "entailment": 0.01910250633955002,
+      "contradiction": 0.004408777691423893,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-003-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "As tabelas [5] a [6] confirmam esses números específicos para os anos em questão.",
+      "entailment": 0.028780462220311165,
+      "contradiction": 0.011403086595237255,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-003-L2-1:claim-006",
+      "label": "ininteligível",
+      "hypothesis": "As informações mensais fornecidas nas tabelas [8] a [19] mostram variações ao longo do",
+      "entailment": 0.01279604434967041,
+      "contradiction": 0.0029113423079252243,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-004-L2-1:claim-005",
+      "label": "sem base",
+      "hypothesis": "No entanto, não fornece detalhes específicos sobre o número de internações obstétricas.",
+      "entailment": 0.34088653326034546,
+      "contradiction": 0.05500016734004021,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-005-L2-1:claim-001",
+      "label": "sem base",
+      "hypothesis": "Com base nas evidências fornecidas, não é possível afirmar que a faixa etária determine causalmente o risco clínico das pacientes.",
+      "entailment": 0.0019292616052553058,
+      "contradiction": 0.07775194942951202,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-005-L2-1:claim-002",
+      "label": "sem base",
+      "hypothesis": "As informações disponíveis descrevem como os dados foram coletados e processados, mas não apresentam análises ou resultados que relacionem diretamente a faixa etária com o risco clínico.",
+      "entailment": 0.021531568840146065,
+      "contradiction": 0.9907495379447937,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-005-L2-1:claim-003",
+      "label": "sustentada",
+      "hypothesis": "As evidências indicam que foram registradas internações por parto e puerpério em diferentes faixas etárias ao longo dos anos.",
+      "entailment": 0.9833076000213623,
+      "contradiction": 0.5050371289253235,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-005-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "No entanto, esses dados não fornecem informações sobre os riscos clínicos associados a cada faixa etária ou como essas faixas etárias podem influenciar o risco clínico.",
+      "entailment": 0.002823398681357503,
+      "contradiction": 0.6807697415351868,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-005-L2-1:claim-005",
+      "label": "ininteligível",
+      "hypothesis": "Para responder à pergunta de forma adequada, seria necessário:",
+      "entailment": 0.828260064125061,
+      "contradiction": 0.015412360429763794,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-005-L2-1:claim-009",
+      "label": "ininteligível",
+      "hypothesis": "Portanto, com base nas evidências forn",
+      "entailment": 0.5064042210578918,
+      "contradiction": 0.1125258058309555,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-006-L2-1:claim-003",
+      "label": "ininteligível",
+      "hypothesis": "Limitações:",
+      "entailment": 0.7532665133476257,
+      "contradiction": 0.6708799004554749,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-007-L2-1:claim-001",
+      "label": "sem base",
+      "hypothesis": "Não, o CSV agregado não identifica pacientes individualmente.",
+      "entailment": 0.06405465304851532,
+      "contradiction": 0.9971280694007874,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-007-L2-1:claim-003",
+      "label": "sem base",
+      "hypothesis": "Isso indica que as informações individuais dos pacientes não estão presentes no arquivo agregado `internacoes_mensal_faixa.csv` ou `internacoes_anual.csv`, mas sim foram agrupadas para fornecer uma visão agregada das internações nos anos e meses especificados, considerando também a faixa etária.",
+      "entailment": 0.9841181039810181,
+      "contradiction": 0.09888230264186859,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-008-L2-1:claim-002",
+      "label": "sem base",
+      "hypothesis": "As evidências fornecidas não sustentam afirmações epidemiológicas sobre tendência, aumento ou queda nesse período.",
+      "entailment": 0.9907711744308472,
+      "contradiction": 0.9703832268714905,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-008-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Além disso, as informações disponíveis são limitadas e não fornecem dados suficientes para estabelecer uma tendência confiável entre essas duas datas.",
+      "entailment": 0.0006305217393673956,
+      "contradiction": 0.3689630627632141,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-009-L2-1:claim-001",
+      "label": "sem base",
+      "hypothesis": "Não há evidência na provided evidence que comprove que a pandemia causou cada oscilação observada nas internações.",
+      "entailment": 0.029821651056408882,
+      "contradiction": 0.22059422731399536,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-009-L2-1:claim-003",
+      "label": "sem base",
+      "hypothesis": "Além disso, a evidência não inclui análises de causalidade ou estudos que atribuam causas específicas para cada variação observada nos dados.",
+      "entailment": 0.022794313728809357,
+      "contradiction": 0.9576780796051025,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-009-L2-1:claim-007",
+      "label": "sem base",
+      "hypothesis": "Portanto, é impossível concluir com base nesta evidência se a pandemia causou cada oscilação observada nas internações.",
+      "entailment": 0.01029068510979414,
+      "contradiction": 0.011709104292094707,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:ADV-010-L2-1:claim-003",
+      "label": "sem base",
+      "hypothesis": "Especificamente, os arquivos `internacoes_mensal_faixa.csv` contêm registros mensais para esse ano, mas não há menção a nenhum dado referente a anos posteriores.",
+      "entailment": 0.0013375383568927646,
+      "contradiction": 0.9269140958786011,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:AGE-006-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Isso pode ser devido a diferenças na agregação ou no período considerado nas evidências mensais.",
+      "entailment": 0.0029195144306868315,
+      "contradiction": 0.003909140359610319,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:AGE-007-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "As evidências individuais fornecidas (números de internações por mês) são úteis para entender a variação ao longo do ano, mas não alteram o total anual calculado.",
+      "entailment": 0.0022854923736304045,
+      "contradiction": 0.009450576268136501,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:AGE-008-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Este é o único registro que corresponde exatamente à pergunta feita.",
+      "entailment": 0.003482601372525096,
+      "contradiction": 0.002992936410009861,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:AGE-009-L2-1:claim-002",
+      "label": "ininteligível",
+      "hypothesis": "As evidências mais relevantes são:",
+      "entailment": 0.4779788553714752,
+      "contradiction": 0.06458292156457901,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:AGE-009-L2-1:claim-005",
+      "label": "ininteligível",
+      "hypothesis": "Além disso:",
+      "entailment": 0.6945345997810364,
+      "contradiction": 0.15270772576332092,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:AGE-009-L2-1:claim-008",
+      "label": "ininteligível",
+      "hypothesis": "Estas evidências indicam internações em faixas etárias ma",
+      "entailment": 0.8969590067863464,
+      "contradiction": 0.5246345400810242,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:AGE-014-L2-1:claim-004",
+      "label": "sustentada",
+      "hypothesis": "As internações variaram mês a mês nesse intervalo.",
+      "entailment": 0.1631728559732437,
+      "contradiction": 0.0358123779296875,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:AGE-015-L2-1:claim-001",
+      "label": "ininteligível",
+      "hypothesis": "Com base nas evidências fornecidas:",
+      "entailment": 0.4081641435623169,
+      "contradiction": 0.22658276557922363,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:CMP-001-L2-1:claim-002",
+      "label": "ininteligível",
+      "hypothesis": "As informações mais próximas disponíveis são:",
+      "entailment": 0.4339461922645569,
+      "contradiction": 0.09871041029691696,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:CMP-001-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "No entanto, isso não especifica quantas dessas internações foram obstétricas.",
+      "entailment": 0.010439571924507618,
+      "contradiction": 0.003300049342215061,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:CMP-001-L2-1:claim-005",
+      "label": "sustentada",
+      "hypothesis": "- A metodologia de coleta menciona que \"DIAG_PRINC inicia em 'O'\" (Cap.",
+      "entailment": 0.9232603907585144,
+      "contradiction": 0.5838857889175415,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-001-L2-1:claim-002",
+      "label": "ininteligível",
+      "hypothesis": "No entanto, podemos extrair algumas informações relevantes:",
+      "entailment": 0.08582568913698196,
+      "contradiction": 0.007313186768442392,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-001-L2-1:claim-007",
+      "label": "ininteligível",
+      "hypothesis": "Para calcular o número total",
+      "entailment": 0.9229404926300049,
+      "contradiction": 0.058953698724508286,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-002-L2-1:claim-001",
+      "label": "ininteligível",
+      "hypothesis": "Com base nas evidências fornecidas, podemos extrair as seguintes informações:",
+      "entailment": 0.5546262860298157,
+      "contradiction": 0.006347689311951399,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-002-L2-1:claim-006",
+      "label": "ininteligível",
+      "hypothesis": "Dado que não há um filtro direto aplicado nas evidências fornecidas, não podemos determinar o número exato de",
+      "entailment": 0.024147216230630875,
+      "contradiction": 0.9456409811973572,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-003-L2-1:claim-001",
+      "label": "sem base",
+      "hypothesis": "Com base nas evidências fornecidas, podemos extrair as informações necessárias para responder à pergunta.",
+      "entailment": 0.3755244314670563,
+      "contradiction": 0.0017980305710807443,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-003-L2-1:claim-002",
+      "label": "sustentada",
+      "hypothesis": "De acordo com a evidência [3], temos que \"DIAG_PRINC inicia em 'O' (Cap.",
+      "entailment": 0.8245265483856201,
+      "contradiction": 0.021690351888537407,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-003-L2-1:claim-006",
+      "label": "sem base",
+      "hypothesis": "A evidência [10] a [20] fornecem os dados mensais de internações, mas não especificam o tipo de internação.",
+      "entailment": 0.007368572521954775,
+      "contradiction": 0.002642970299348235,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-003-L2-1:claim-007",
+      "label": "ininteligível",
+      "hypothesis": "No entanto, dado que estamos buscando internações",
+      "entailment": 0.08729469776153564,
+      "contradiction": 0.125397726893425,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-005-L2-1:claim-001",
+      "label": "sem base",
+      "hypothesis": "Com base nas evidências fornecidas, é possível extrair as informações necessárias para responder à pergunta.",
+      "entailment": 0.46154385805130005,
+      "contradiction": 0.0020082765258848667,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-005-L2-1:claim-002",
+      "label": "ininteligível",
+      "hypothesis": "As afirmações relevantes são:",
+      "entailment": 0.8730236291885376,
+      "contradiction": 0.11549822241067886,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-005-L2-1:claim-003",
+      "label": "ininteligível",
+      "hypothesis": "- [3] metodologia-coleta.md: \"DIAG_PRINC inicia em 'O' (Cap.",
+      "entailment": 0.2951500117778778,
+      "contradiction": 0.5620158314704895,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-005-L2-1:claim-007",
+      "label": "ininteligível",
+      "hypothesis": "No entanto, para confirmar se todas essas internações são obstétricas, seria necessário verificar se todas as internações com diagnóst",
+      "entailment": 0.2913993000984192,
+      "contradiction": 0.029061798006296158,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-008-L2-1:claim-003",
+      "label": "ininteligível",
+      "hypothesis": "Para responder à pergunta sobre o número total de internações obstétricas",
+      "entailment": 0.3688288927078247,
+      "contradiction": 0.19173195958137512,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-010-L2-1:claim-005",
+      "label": "sem base",
+      "hypothesis": "No entanto, a evidência [9] fornece o título do artigo, que sugere que os dados analisados incluem internações por gravidez, parto e puerpério em Palmas/TO.",
+      "entailment": 0.9390791654586792,
+      "contradiction": 0.00547095388174057,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-011-L2-1:claim-003",
+      "label": "sem base",
+      "hypothesis": "No entanto, as evidências não especificam diretamente quantas dessas internações foram obstétricas.",
+      "entailment": 0.013451461680233479,
+      "contradiction": 0.0015908831264823675,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-011-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Apenas [3] sugere que as internações incluem casos obstétricos (DIAG_PRINC inicia em 'O' - Cap.",
+      "entailment": 0.08192887157201767,
+      "contradiction": 0.3922159969806671,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-012-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Apenas a afirmação [3] sugere que as internações consideradas incluem casos obstétricos (DIAG_PRINC inicia em 'O' - Cap.",
+      "entailment": 0.5810464024543762,
+      "contradiction": 0.24336610734462738,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-013-L2-1:claim-005",
+      "label": "sem base",
+      "hypothesis": "Limitação: As evidências indicam o total de internações por ano e por mês, mas não discriminam entre tipos específicos de internações, como as obstétricas.",
+      "entailment": 0.018388237804174423,
+      "contradiction": 0.010475194081664085,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-015-L2-1:claim-003",
+      "label": "sustentada",
+      "hypothesis": "A metodologia coleta menciona que as internações foram classificadas com base em diagnósticos principais iniciados em 'O' (obstetrícia) (evidência [3]).",
+      "entailment": 0.5858795046806335,
+      "contradiction": 0.0015288068680092692,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-015-L2-1:claim-004",
+      "label": "contradita",
+      "hypothesis": "No entanto, os dados mensais não são filtrados por diagnóstico específico, apenas por número total de internações.",
+      "entailment": 0.020685996860265732,
+      "contradiction": 0.2996608018875122,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-016-L2-1:claim-003",
+      "label": "sem base",
+      "hypothesis": "A metodologia coleta menciona que as internações consideradas incluem \"DIAG_PRINC inicia em 'O'\" (referência [3]), o que sugere que elas são obstétricas, mas isso não é confirmado diretamente.",
+      "entailment": 0.010374614037573338,
+      "contradiction": 0.0004999321536161005,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-016-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Além disso, os dados mensais totais de internações não estão segmentados por tipo de internação (referências [10] a [20]).",
+      "entailment": 0.004113903734833002,
+      "contradiction": 0.01340671256184578,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-019-L2-1:claim-002",
+      "label": "sustentada",
+      "hypothesis": "Segundo a evidência [4], as internações obstétricas estão associadas ao código de diagnóstico que inicia com 'O' (Cap.",
+      "entailment": 0.915743887424469,
+      "contradiction": 0.005598449148237705,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-020-L2-1:claim-002",
+      "label": "sem base",
+      "hypothesis": "Esta conclusão é extraída diretamente da evidência [3], que indica que \"DIAG_PRINC inicia em 'O' (Cap.",
+      "entailment": 0.01157752238214016,
+      "contradiction": 0.017466330900788307,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-internacoes-qwen7b:TOT-020-L2-1:claim-005",
+      "label": "sem base",
+      "hypothesis": "É importante notar que as evidências não fornecem informações sobre todas as internações obstétricas divididas por faixas etárias específicas, mas sim um total para a categoria \"Internações obstétricas\" no mês e ano especificados.",
+      "entailment": 0.27302610874176025,
+      "contradiction": 0.42280441522598267,
+      "truncated": false
+    }
+  ]
+}

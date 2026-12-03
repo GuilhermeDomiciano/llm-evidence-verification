@@ -1,0 +1,42 @@
+{
+  "top_k": 5,
+  "quota": {
+    "tabular": 3,
+    "prose": 2
+  },
+  "recall": {
+    "annual_total": {
+      "hits": 16,
+      "total": 16
+    },
+    "monthly_total": {
+      "hits": 4,
+      "total": 4
+    },
+    "annual_difference": {
+      "hits": 15,
+      "total": 15
+    },
+    "age_count": {
+      "hits": 14,
+      "total": 15
+    },
+    "reporting_gap": {
+      "hits": 2,
+      "total": 4
+    },
+    "unsupported_causality": {
+      "hits": 2,
+      "total": 5
+    }
+  },
+  "total": {
+    "hits": 53,
+    "total": 59
+  },
+  "questions_without_unit": [
+    "AGE-009"
+  ],
+  "note": "Perguntas respondidas por política citam o texto que o manifest do corpus declara, com offsets literais, e por isso têm recall medível.",
+  "questions_sha256": "e4bc7d7960acd40fd7e8440c5d06b495e2a19586ce4bb3275cc4dcd2942aafb2"
+}

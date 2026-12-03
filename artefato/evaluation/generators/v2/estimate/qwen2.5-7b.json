@@ -1,0 +1,104 @@
+{
+  "model_id": "qwen2.5-7b",
+  "created_at": "2026-11-27T07:32:24+00:00",
+  "top_k": 20,
+  "repetitions": 3,
+  "domains": {
+    "internacoes-v2": {
+      "calls": {
+        "L0": 180,
+        "L1": 180,
+        "L2": 180,
+        "total": 540,
+        "without_evidence": []
+      },
+      "pilot": [
+        {
+          "question_id": "TOT-001",
+          "answer": "Com base nas evidências fornecidas, não é possível determinar exatamente o número total de internações obstétricas de residentes de Palmas em 2008. No entanto, podemos extrair algumas informações relevantes:\n\n1. **Internações Obstétricas**: A metodologia-coleta.md indica que as internações obstétricas estão associadas a diagnósticos principais iniciados com 'O' (Capítulo XV CID-10).\n\n2. **Residentes de Palmas**: As evidências indicam que os dados são referentes a residentes de Palmas, conforme mencionado em metodologia-coleta.md.\n\n3. **Dados Anuais e Mensais**: Os arquivos internacoes_anual.csv e internacoes_mensal_faixa.csv fornecem detalhes sobre o número de internações por ano e mês.\n\n4. **Ano 2008**:\n   - O arquivo internacoes_anual.csv registra 4130 internações em 2008.\n   - Os arquivos internacoes_mensal_faixa.csv mostram o número de internações mensais para cada mês do ano 2008.\n\nPara calcular o número",
+          "call": {
+            "backend": "ollama",
+            "model": "qwen2.5:7b",
+            "eval_count": 256,
+            "prompt_eval_count": 836
+          }
+        },
+        {
+          "question_id": "CMP-011",
+          "answer": "A diferença de internações obstétricas entre 2020 e 2021 em Palmas, conforme evidenciado no arquivo `internacoes_anual.csv`, foi de -566. Isso indica uma redução de 566 internações obstétricas na comparação desses dois anos.",
+          "call": {
+            "backend": "ollama",
+            "model": "qwen2.5:7b",
+            "eval_count": 70,
+            "prompt_eval_count": 925
+          }
+        }
+      ],
+      "estimate": {
+        "pilot_size": 2,
+        "calls": 540,
+        "per_call": {
+          "input_tokens": 880.5,
+          "output_tokens": 163.0,
+          "cost_usd_equivalent": 0.0
+        },
+        "total": {
+          "input_tokens": 475470.0,
+          "output_tokens": 88020.0,
+          "cost_usd_equivalent": 0.0
+        }
+      }
+    },
+    "siconfi": {
+      "calls": {
+        "L0": 180,
+        "L1": 180,
+        "L2": 180,
+        "total": 540,
+        "without_evidence": []
+      },
+      "pilot": [
+        {
+          "question_id": "FIN-TOT-001",
+          "answer": "De acordo com a evidência fornecida no arquivo `despesa_funcao_anual.csv`, o valor liquidado para a função Habitação no exercício de 2022 foi de R$ 38,897.835,55.",
+          "call": {
+            "backend": "ollama",
+            "model": "qwen2.5:7b",
+            "eval_count": 59,
+            "prompt_eval_count": 1296
+          }
+        },
+        {
+          "question_id": "FIN-CMP-011",
+          "answer": "A diferença da despesa liquidada na função Habitação entre 2022 e 2023 em Palmas/TO foi de -30879306,85. Isso significa que a despesa liquidada em 2023 foi menor em relação ao mesmo valor em 2022.",
+          "call": {
+            "backend": "ollama",
+            "model": "qwen2.5:7b",
+            "eval_count": 76,
+            "prompt_eval_count": 1208
+          }
+        }
+      ],
+      "estimate": {
+        "pilot_size": 2,
+        "calls": 540,
+        "per_call": {
+          "input_tokens": 1252.0,
+          "output_tokens": 67.5,
+          "cost_usd_equivalent": 0.0
+        },
+        "total": {
+          "input_tokens": 676080.0,
+          "output_tokens": 36450.0,
+          "cost_usd_equivalent": 0.0
+        }
+      }
+    }
+  },
+  "total_calls": 1080,
+  "total": {
+    "input_tokens": 1151550.0,
+    "output_tokens": 124470.0,
+    "cost_usd_equivalent": 0.0
+  }
+}

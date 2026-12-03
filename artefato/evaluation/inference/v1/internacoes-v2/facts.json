@@ -1,0 +1,155 @@
+[
+  {
+    "id": "I01",
+    "unit_id": "ctx-metodologia-coleta-md#P0008",
+    "supported": "Os dados vêm do Sistema de Informações Hospitalares do SUS.",
+    "contradicted": "Os dados vêm do Sistema de Informações sobre Nascidos Vivos.",
+    "unsupported": "O SIH/SUS cobre também internações da rede privada não conveniada.",
+    "author_approved": true,
+    "note": "sistema; contradita troca o sistema"
+  },
+  {
+    "id": "I02",
+    "unit_id": "ctx-metodologia-coleta-md#P0009",
+    "supported": "O grupo de arquivos usado é o da AIH Reduzida.",
+    "contradicted": "O grupo de arquivos usado é o de procedimentos ambulatoriais.",
+    "unsupported": "A AIH Reduzida omite o custo das internações.",
+    "author_approved": true,
+    "note": "grupo; contradita troca o grupo"
+  },
+  {
+    "id": "I03",
+    "unit_id": "ctx-metodologia-coleta-md#P0010",
+    "supported": "O provedor dos dados é o DATASUS, do Ministério da Saúde.",
+    "contradicted": "O provedor dos dados é o IBGE.",
+    "unsupported": "O DATASUS atualiza os arquivos todo mês.",
+    "author_approved": true,
+    "note": "provedor; contradita troca o provedor"
+  },
+  {
+    "id": "I04",
+    "unit_id": "ctx-metodologia-coleta-md#P0011",
+    "supported": "O acesso aos dados é por FTP público.",
+    "contradicted": "O acesso aos dados exige cadastro e senha.",
+    "unsupported": "O FTP do DATASUS fica fora do ar com frequência.",
+    "author_approved": true,
+    "note": "acesso; contradita exige credencial"
+  },
+  {
+    "id": "I05",
+    "unit_id": "ctx-metodologia-coleta-md#P0013",
+    "supported": "Os dados são públicos, sob a Lei de Acesso à Informação.",
+    "contradicted": "Os dados são sigilosos e exigem autorização especial para uso.",
+    "unsupported": "A pesquisa foi aprovada por um comitê de ética.",
+    "author_approved": true,
+    "note": "base legal; contradita torna sigiloso"
+  },
+  {
+    "id": "I06",
+    "unit_id": "ctx-metodologia-coleta-md#P0021",
+    "supported": "A localidade considerada é o município de residência da paciente.",
+    "contradicted": "A localidade considerada é o município onde ocorreu a internação.",
+    "unsupported": "A maioria das internações de residentes ocorre em Palmas.",
+    "author_approved": true,
+    "note": "localidade; contradita troca residência por internação"
+  },
+  {
+    "id": "I07",
+    "unit_id": "ctx-metodologia-coleta-md#P0022",
+    "supported": "O ano segue a competência de processamento.",
+    "contradicted": "O ano segue a data em que a internação ocorreu.",
+    "unsupported": "A competência de processamento atrasa os registros em alguns meses.",
+    "author_approved": true,
+    "note": "competência; contradita troca processamento por ocorrência"
+  },
+  {
+    "id": "I08",
+    "unit_id": "ctx-metodologia-coleta-md#P0017",
+    "supported": "São consideradas as internações com diagnóstico principal no capítulo de gravidez, parto e puerpério da CID.",
+    "contradicted": "São consideradas as internações de qualquer diagnóstico.",
+    "unsupported": "As internações por parto cesáreo são a maior parte do recorte.",
+    "author_approved": true,
+    "note": "diagnóstico; contradita remove o filtro"
+  },
+  {
+    "id": "I09",
+    "unit_id": "ctx-metodologia-coleta-md#P0026",
+    "supported": "Os arquivos são descomprimidos com a biblioteca pyreaddbc.",
+    "contradicted": "Os arquivos são lidos diretamente, sem descompressão.",
+    "unsupported": "A biblioteca pyreaddbc é mantida pelo próprio DATASUS.",
+    "author_approved": true,
+    "note": "descompressão; contradita nega a etapa"
+  },
+  {
+    "id": "I10",
+    "unit_id": "ctx-metodologia-coleta-md#P0029",
+    "supported": "As internações são contadas por ano, mês e faixa etária.",
+    "contradicted": "As internações são contadas por hospital de atendimento.",
+    "unsupported": "As faixas etárias seguem o padrão do IBGE.",
+    "author_approved": true,
+    "note": "agregação; contradita troca a chave"
+  },
+  {
+    "id": "I11",
+    "unit_id": "ctx-metodologia-coleta-md#P0032",
+    "supported": "A idade é convertida para anos antes da classificação nas faixas.",
+    "contradicted": "A idade é usada como vem no arquivo, sem conversão de unidade.",
+    "unsupported": "Há internações com idade registrada em horas por erro de digitação.",
+    "author_approved": true,
+    "note": "conversão de idade; contradita nega a conversão"
+  },
+  {
+    "id": "I12",
+    "unit_id": "ctx-metodologia-coleta-md#P0042",
+    "supported": "A tabulação manual no TABNET não era reproduzível pela equipe.",
+    "contradicted": "A tabulação manual no TABNET era plenamente reproduzível.",
+    "unsupported": "O TABNET foi descontinuado pelo DATASUS.",
+    "author_approved": true,
+    "note": "reprodutibilidade; contradita inverte"
+  },
+  {
+    "id": "I13",
+    "unit_id": "ctx-metodologia-coleta-md#P0050",
+    "supported": "A diferença em relação ao TABNET é compatível com reprocessamentos retroativos do DATASUS.",
+    "contradicted": "A diferença em relação ao TABNET indica um erro na extração.",
+    "unsupported": "Os reprocessamentos do DATASUS são anunciados com antecedência.",
+    "author_approved": true,
+    "note": "checagem; contradita atribui a erro"
+  },
+  {
+    "id": "I14",
+    "unit_id": "ctx-manifest-json#M0001",
+    "supported": "Há um período do corpus que não sustenta afirmações de tendência ou de causalidade.",
+    "contradicted": "Todo o período do corpus sustenta afirmações de tendência e de causalidade.",
+    "unsupported": "A lacuna de registro foi causada por uma greve de servidores.",
+    "author_approved": true,
+    "note": "lacuna; contradita estende a todo o período"
+  },
+  {
+    "id": "I15",
+    "unit_id": "ctx-manifest-json#M0003",
+    "supported": "O TCC reutiliza só o corpus agregado do artigo anterior, e não os resultados analíticos.",
+    "contradicted": "O TCC reutiliza os resultados analíticos do artigo anterior.",
+    "unsupported": "O artigo anterior foi publicado em periódico científico.",
+    "author_approved": true,
+    "note": "proveniência; contradita inclui resultados"
+  },
+  {
+    "id": "I16",
+    "unit_id": "ctx-metodologia-coleta-md#P0025",
+    "supported": "Os arquivos brutos baixados são preservados como fonte primária auditável.",
+    "contradicted": "Os arquivos brutos são apagados depois da extração.",
+    "unsupported": "Os arquivos brutos ocupam pouco espaço em disco.",
+    "author_approved": true,
+    "note": "preservação; contradita apaga"
+  },
+  {
+    "id": "I17",
+    "unit_id": "ctx-resumo-extracao-txt#P0037",
+    "supported": "Com todos os meses presentes, a diferença residual de total se deve à localidade e a reprocessamentos.",
+    "contradicted": "A diferença residual de total se deve a meses faltando na extração.",
+    "unsupported": "A diferença residual vai desaparecer na próxima atualização.",
+    "author_approved": true,
+    "note": "nota de sanidade; contradita atribui a meses faltando"
+  }
+]

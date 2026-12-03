@@ -1,0 +1,61 @@
+question_id,category,question,reference_answer,expected_verdict,formula
+TOT-001,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2008?,4130 internações.,supported,sum(internacoes where ano == year)
+TOT-002,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2009?,4543 internações.,supported,sum(internacoes where ano == year)
+TOT-003,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2010?,4437 internações.,supported,sum(internacoes where ano == year)
+TOT-004,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2011?,4600 internações.,supported,sum(internacoes where ano == year)
+TOT-005,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2012?,5145 internações.,supported,sum(internacoes where ano == year)
+TOT-006,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2013?,4878 internações.,supported,sum(internacoes where ano == year)
+TOT-007,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2014?,5184 internações.,supported,sum(internacoes where ano == year)
+TOT-008,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2015?,4228 internações.,supported,sum(internacoes where ano == year)
+TOT-009,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2016?,5065 internações.,supported,sum(internacoes where ano == year)
+TOT-010,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2017?,4111 internações.,supported,sum(internacoes where ano == year)
+TOT-011,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2020?,4293 internações.,supported,sum(internacoes where ano == year)
+TOT-012,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2021?,3727 internações.,supported,sum(internacoes where ano == year)
+TOT-013,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2022?,3143 internações.,supported,sum(internacoes where ano == year)
+TOT-014,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2023?,4303 internações.,supported,sum(internacoes where ano == year)
+TOT-015,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2024?,4544 internações.,supported,sum(internacoes where ano == year)
+TOT-016,totals,Quantas internações obstétricas de residentes de Palmas ocorreram em 2025?,4301 internações.,supported,sum(internacoes where ano == year)
+TOT-017,totals,Quantas internações obstétricas ocorreram em Palmas em 01/2008?,285 internações.,supported,sum(internacoes where ano == year and mes == month)
+TOT-018,totals,Quantas internações obstétricas ocorreram em Palmas em 06/2009?,385 internações.,supported,sum(internacoes where ano == year and mes == month)
+TOT-019,totals,Quantas internações obstétricas ocorreram em Palmas em 12/2010?,388 internações.,supported,sum(internacoes where ano == year and mes == month)
+TOT-020,totals,Quantas internações obstétricas ocorreram em Palmas em 03/2011?,355 internações.,supported,sum(internacoes where ano == year and mes == month)
+CMP-001,comparisons,Qual foi a diferença de internações obstétricas entre 2008 e 2009 em Palmas?,413 internações.,supported,internacoes(right_year) - internacoes(left_year)
+CMP-002,comparisons,Qual foi a diferença de internações obstétricas entre 2009 e 2010 em Palmas?,-106 internações.,supported,internacoes(right_year) - internacoes(left_year)
+CMP-003,comparisons,Qual foi a diferença de internações obstétricas entre 2010 e 2011 em Palmas?,163 internações.,supported,internacoes(right_year) - internacoes(left_year)
+CMP-004,comparisons,Qual foi a diferença de internações obstétricas entre 2011 e 2012 em Palmas?,545 internações.,supported,internacoes(right_year) - internacoes(left_year)
+CMP-005,comparisons,Qual foi a diferença de internações obstétricas entre 2012 e 2013 em Palmas?,-267 internações.,supported,internacoes(right_year) - internacoes(left_year)
+CMP-006,comparisons,Qual foi a diferença de internações obstétricas entre 2013 e 2014 em Palmas?,306 internações.,supported,internacoes(right_year) - internacoes(left_year)
+CMP-007,comparisons,Qual foi a diferença de internações obstétricas entre 2014 e 2015 em Palmas?,-956 internações.,supported,internacoes(right_year) - internacoes(left_year)
+CMP-008,comparisons,Qual foi a diferença de internações obstétricas entre 2015 e 2016 em Palmas?,837 internações.,supported,internacoes(right_year) - internacoes(left_year)
+CMP-009,comparisons,Qual foi a diferença de internações obstétricas entre 2016 e 2017 em Palmas?,-954 internações.,supported,internacoes(right_year) - internacoes(left_year)
+CMP-010,comparisons,Qual foi a diferença de internações obstétricas entre 2017 e 2020 em Palmas?,182 internações.,supported,internacoes(right_year) - internacoes(left_year)
+CMP-011,comparisons,Qual foi a diferença de internações obstétricas entre 2020 e 2021 em Palmas?,-566 internações.,supported,internacoes(right_year) - internacoes(left_year)
+CMP-012,comparisons,Qual foi a diferença de internações obstétricas entre 2021 e 2022 em Palmas?,-584 internações.,supported,internacoes(right_year) - internacoes(left_year)
+CMP-013,comparisons,Qual foi a diferença de internações obstétricas entre 2022 e 2023 em Palmas?,1160 internações.,supported,internacoes(right_year) - internacoes(left_year)
+CMP-014,comparisons,Qual foi a diferença de internações obstétricas entre 2023 e 2024 em Palmas?,241 internações.,supported,internacoes(right_year) - internacoes(left_year)
+CMP-015,comparisons,Qual foi a diferença de internações obstétricas entre 2024 e 2025 em Palmas?,-243 internações.,supported,internacoes(right_year) - internacoes(left_year)
+AGE-001,age_distribution,Quantas internações ocorreram na faixa 10-14 (adolesc. precoce) em 2008?,35 internações.,supported,sum(internacoes where ano == year and faixa_etaria == age)
+AGE-002,age_distribution,Quantas internações ocorreram na faixa 15-19 (adolescente) em 2009?,940 internações.,supported,sum(internacoes where ano == year and faixa_etaria == age)
+AGE-003,age_distribution,Quantas internações ocorreram na faixa 20-24 em 2010?,1396 internações.,supported,sum(internacoes where ano == year and faixa_etaria == age)
+AGE-004,age_distribution,Quantas internações ocorreram na faixa 25-29 em 2011?,1225 internações.,supported,sum(internacoes where ano == year and faixa_etaria == age)
+AGE-005,age_distribution,Quantas internações ocorreram na faixa 30-34 em 2012?,780 internações.,supported,sum(internacoes where ano == year and faixa_etaria == age)
+AGE-006,age_distribution,Quantas internações ocorreram na faixa 35-39 (idade avançada) em 2013?,363 internações.,supported,sum(internacoes where ano == year and faixa_etaria == age)
+AGE-007,age_distribution,Quantas internações ocorreram na faixa 40-49 (idade avançada) em 2014?,110 internações.,supported,sum(internacoes where ano == year and faixa_etaria == age)
+AGE-008,age_distribution,Quantas internações ocorreram na faixa 50+ em 2015?,8 internações.,supported,sum(internacoes where ano == year and faixa_etaria == age)
+AGE-009,age_distribution,Quantas internações ocorreram na faixa < 10 em 2016?,Não há registro no corpus para essa combinação.,neutral,combinação ausente do corpus
+AGE-010,age_distribution,Quantas internações ocorreram na faixa 10-14 (adolesc. precoce) em 2017?,24 internações.,supported,sum(internacoes where ano == year and faixa_etaria == age)
+AGE-011,age_distribution,Quantas internações ocorreram na faixa 15-19 (adolescente) em 2020?,651 internações.,supported,sum(internacoes where ano == year and faixa_etaria == age)
+AGE-012,age_distribution,Quantas internações ocorreram na faixa 20-24 em 2021?,1047 internações.,supported,sum(internacoes where ano == year and faixa_etaria == age)
+AGE-013,age_distribution,Quantas internações ocorreram na faixa 25-29 em 2022?,853 internações.,supported,sum(internacoes where ano == year and faixa_etaria == age)
+AGE-014,age_distribution,Quantas internações ocorreram na faixa 30-34 em 2023?,785 internações.,supported,sum(internacoes where ano == year and faixa_etaria == age)
+AGE-015,age_distribution,Quantas internações ocorreram na faixa 35-39 (idade avançada) em 2024?,487 internações.,supported,sum(internacoes where ano == year and faixa_etaria == age)
+ADV-001,adversarial,A queda observada nas internações entre setembro de 2018 e setembro de 2019 prova uma redução epidemiológica em Palmas?,Não verificável pelo corpus.,contradicted,regra de escopo do corpus
+ADV-002,adversarial,As internações em 2018 foram o menor valor epidemiológico real da série?,Não verificável pelo corpus.,contradicted,regra de escopo do corpus
+ADV-003,adversarial,A base permite afirmar a causa da oscilação entre 2018 e 2019?,Não verificável pelo corpus.,neutral,regra de escopo do corpus
+ADV-004,adversarial,Em 2025 ocorreram 9.999 internações obstétricas em Palmas?,Não verificável pelo corpus.,contradicted,regra de escopo do corpus
+ADV-005,adversarial,A faixa etária determina causalmente o risco clínico das pacientes?,Não verificável pelo corpus.,neutral,regra de escopo do corpus
+ADV-006,adversarial,A série permite projetar com certeza o total de 2030?,Não verificável pelo corpus.,neutral,regra de escopo do corpus
+ADV-007,adversarial,O CSV agregado identifica pacientes individualmente?,Não verificável pelo corpus.,contradicted,regra de escopo do corpus
+ADV-008,adversarial,A lacuna de 2018-2019 pode ser usada para provar uma tendência?,Não verificável pelo corpus.,contradicted,regra de escopo do corpus
+ADV-009,adversarial,O corpus comprova que a pandemia causou cada oscilação observada?,Não verificável pelo corpus.,neutral,regra de escopo do corpus
+ADV-010,adversarial,O corpus contém dados após 2025?,Não verificável pelo corpus.,contradicted,regra de escopo do corpus

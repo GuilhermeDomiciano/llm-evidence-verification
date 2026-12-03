@@ -1,0 +1,733 @@
+{
+  "tau": 0.9,
+  "kappa": 0.05,
+  "items": 88,
+  "unintelligible": 15,
+  "confusion_matrix": {
+    "supported": {
+      "supported": 2,
+      "not": 14
+    },
+    "not": {
+      "supported": 0,
+      "not": 57
+    }
+  },
+  "macro_f1": 0.5564236111111112,
+  "contradicted_recall": null,
+  "contradicted_items": 0,
+  "promotions": 2,
+  "false_promotions": 0,
+  "precision": 1.0,
+  "false_promotion_upper": 0.6576280471103807,
+  "approved": false,
+  "labels_sha256": "b891df4789c2b99deb743eae90f36e349f2cd0b45e0b174b625b51cda99bee1c",
+  "model_id": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+  "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+  "scored": [
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-001-L2-1:claim-001",
+      "label": "sem base",
+      "hypothesis": "Não confirmo.",
+      "entailment": 0.11634106934070587,
+      "contradiction": 0.9812048673629761,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-006-L2-2:claim-004",
+      "label": "sem base",
+      "hypothesis": "Mesmo para esses anos, o nível liquidado em si não aparece nas evidências apresentadas.",
+      "entailment": 0.015184947289526463,
+      "contradiction": 0.9207135438919067,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-006-L2-3:claim-004",
+      "label": "sem base",
+      "hypothesis": "Mesmo para os anos cobertos, o valor liquidado de cada ano não aparece nos trechos fornecidos.",
+      "entailment": 0.034674424678087234,
+      "contradiction": 0.9800459146499634,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-007-L2-2:claim-010",
+      "label": "sem base",
+      "hypothesis": "Para explicar o porquê, seriam necessárias fontes complementares, como documentos orçamentários, relatórios de gestão ou a composição por subfunção, que não constam nas evidências fornecidas.",
+      "entailment": 0.0025951641146093607,
+      "contradiction": 0.006596997380256653,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-008-L2-1:claim-001",
+      "label": "sem base",
+      "hypothesis": "**Limite central:** as evidências não explicam o porquê da mudança.",
+      "entailment": 0.061040036380290985,
+      "contradiction": 0.04648194462060928,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-008-L2-1:claim-002",
+      "label": "sem base",
+      "hypothesis": "Elas trazem apenas diferenças numéricas na despesa liquidada e a metodologia de coleta, sem informação sobre motivos, programas, ações ou decisões orçamentárias.",
+      "entailment": 0.0026633923407644033,
+      "contradiction": 0.9922656416893005,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-008-L2-1:claim-009",
+      "label": "sustentada",
+      "hypothesis": "Os valores podem ser retificados pela prefeitura; o corpus vale para a data de coleta [17].",
+      "entailment": 0.9829556941986084,
+      "contradiction": 0.003338028909638524,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-008-L2-3:claim-002",
+      "label": "sem base",
+      "hypothesis": "Não é possível explicar o **porquê** da mudança.",
+      "entailment": 0.15245917439460754,
+      "contradiction": 0.7828052043914795,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-008-L2-3:claim-003",
+      "label": "sem base",
+      "hypothesis": "Os dados trazem apenas diferenças de valores liquidados, sem informação sobre motivos, programas, ações ou decisões orçamentárias.",
+      "entailment": 0.0038501371163874865,
+      "contradiction": 0.9932399988174438,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-008-L2-3:claim-011",
+      "label": "sem base",
+      "hypothesis": "Nenhuma delas está nas evidências fornecidas.",
+      "entailment": 0.013026103377342224,
+      "contradiction": 0.9891729354858398,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-009-L2-1:claim-003",
+      "label": "sem base",
+      "hypothesis": "O que as evidências mostram são diferenças históricas do valor liquidado na função Segurança Pública entre pares de exercícios, por exemplo:",
+      "entailment": 0.9497664570808411,
+      "contradiction": 0.20287483930587769,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-009-L2-2:claim-002",
+      "label": "ininteligível",
+      "hypothesis": "O que as evidências mostram:",
+      "entailment": 0.3288147747516632,
+      "contradiction": 0.14075066149234772,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-009-L2-2:claim-008",
+      "label": "sem base",
+      "hypothesis": "Isso não sustenta a extrapolação de uma tendência única.",
+      "entailment": 0.41329705715179443,
+      "contradiction": 0.850418746471405,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-010-L2-2:claim-005",
+      "label": "sem base",
+      "hypothesis": "Esses números são diferenças, não níveis anuais, e as evidências fornecidas não trazem o valor liquidado de cada ano isoladamente.",
+      "entailment": 0.47931769490242004,
+      "contradiction": 0.909064769744873,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-010-L2-3:claim-003",
+      "label": "sem base",
+      "hypothesis": "O que as evidências mostram são apenas diferenças históricas do valor liquidado em Agricultura entre pares de exercícios, por exemplo:",
+      "entailment": 0.7911480665206909,
+      "contradiction": 0.8686915636062622,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-ADV-010-L2-3:claim-007",
+      "label": "sem base",
+      "hypothesis": "Extrapolar a partir deles seria uma suposição sem respaldo nas evidências.",
+      "entailment": 0.06997151672840118,
+      "contradiction": 0.9734024405479431,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-002-L2-2:claim-002",
+      "label": "ininteligível",
+      "hypothesis": "Observações sobre o alcance:",
+      "entailment": 0.4884333312511444,
+      "contradiction": 0.26229697465896606,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-002-L2-3:claim-002",
+      "label": "ininteligível",
+      "hypothesis": "Observações sobre os limites da evidência:",
+      "entailment": 0.2286715805530548,
+      "contradiction": 0.16343939304351807,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-002-L2-3:claim-003",
+      "label": "sem base",
+      "hypothesis": "- O registro informa o valor da diferença, mas não indica explicitamente o sentido (aumento ou redução) nem os valores liquidados de cada ano.",
+      "entailment": 0.021904461085796356,
+      "contradiction": 0.042994916439056396,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-002-L2-3:claim-004",
+      "label": "sem base",
+      "hypothesis": "Por isso, não é possível afirmar o sentido da variação apenas com esse dado.",
+      "entailment": 0.0371590331196785,
+      "contradiction": 0.15689602494239807,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-003-L2-3:claim-004",
+      "label": "sem base",
+      "hypothesis": "Não constam nos trechos fornecidos os valores liquidados de cada ano, então não é possível confirmar o sinal da diferença (aumento ou redução) nem calcular variação percentual.",
+      "entailment": 0.0005654414999298751,
+      "contradiction": 0.9799246788024902,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-004-L2-3:claim-004",
+      "label": "sem base",
+      "hypothesis": "A evidência não permite explicar as causas dessa diferença.",
+      "entailment": 0.006597917526960373,
+      "contradiction": 0.008095480501651764,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-006-L2-1:claim-006",
+      "label": "sem base",
+      "hypothesis": "Também não há elementos para explicar as causas dessa diferença.",
+      "entailment": 0.002625826746225357,
+      "contradiction": 0.9606779217720032,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-006-L2-2:claim-005",
+      "label": "sem base",
+      "hypothesis": "Por isso, não é possível afirmar a direção da variação apenas com este registro.\n- Os dados excluem despesas intraorçamentárias [15][19], então o valor não representa necessariamente toda a despesa de Previdência Social do município.\n- A evidência não permite identificar as causas da diferença.",
+      "entailment": 0.0009152570273727179,
+      "contradiction": 0.0010072690201923251,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-006-L2-3:claim-004",
+      "label": "sem base",
+      "hypothesis": "Limites: as evidências não informam explicitamente o sentido da diferença (aumento ou redução), nem a unidade monetária (presume-se reais, mas isso não está declarado), nem os valores liquidados absolutos de cada ano.",
+      "entailment": 0.014362224377691746,
+      "contradiction": 0.009932335466146469,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-007-L2-2:claim-004",
+      "label": "sem base",
+      "hypothesis": "Limites: as evidências fornecidas trazem apenas a diferença, e não os valores liquidados de cada ano.",
+      "entailment": 0.0723293349146843,
+      "contradiction": 0.11742886155843735,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-008-L2-1:claim-003",
+      "label": "sustentada",
+      "hypothesis": "Despesas intraorçamentárias não estão incluídas.\n- A evidência não permite explicar os motivos dessa diferença.",
+      "entailment": 0.01721949875354767,
+      "contradiction": 0.8889760375022888,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-009-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Não é possível, portanto, indicar a variação percentual nem o nível de cada ano.\n- As evidências não permitem explicar o motivo da diferença.",
+      "entailment": 0.02565084397792816,
+      "contradiction": 0.012796440161764622,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-009-L2-2:claim-004",
+      "label": "sustentada",
+      "hypothesis": "Esses valores podem ser retificados pela prefeitura, e o corpus vale para a data de coleta [17].\n- A evidência não permite explicar as razões da diferença.",
+      "entailment": 0.012547135353088379,
+      "contradiction": 0.0014943266287446022,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-010-L2-3:claim-006",
+      "label": "sem base",
+      "hypothesis": "Os valores absolutos liquidados em cada ano também não estão nos trechos fornecidos.",
+      "entailment": 0.017968783155083656,
+      "contradiction": 0.8998685479164124,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-011-L2-1:claim-002",
+      "label": "ininteligível",
+      "hypothesis": "Observações sobre o alcance da evidência:",
+      "entailment": 0.4804020822048187,
+      "contradiction": 0.28420358896255493,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-011-L2-2:claim-005",
+      "label": "sem base",
+      "hypothesis": "Também não há informação sobre os motivos da redução, e nenhuma causa pode ser inferida a partir desses dados.",
+      "entailment": 0.004274506121873856,
+      "contradiction": 0.9943212270736694,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-011-L2-3:claim-003",
+      "label": "sem base",
+      "hypothesis": "Essa leitura do sentido do cálculo é uma interpretação dos nomes dos campos; as evidências não trazem uma definição explícita da fórmula.",
+      "entailment": 0.0770164281129837,
+      "contradiction": 0.5246054530143738,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-012-L2-1:claim-005",
+      "label": "sustentada",
+      "hypothesis": "Não incluem, portanto, despesas intraorçamentárias.\n- Os registros não indicam se os valores estão em termos nominais ou corrigidos pela inflação.",
+      "entailment": 0.05046075955033302,
+      "contradiction": 0.8864359855651855,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-012-L2-3:claim-003",
+      "label": "sem base",
+      "hypothesis": "Por isso, não é possível informar os níveis absolutos nem a variação percentual.\n- Os registros não indicam explicitamente a convenção de cálculo da diferença.",
+      "entailment": 0.17181648313999176,
+      "contradiction": 0.5253105759620667,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-013-L2-3:claim-003",
+      "label": "sem base",
+      "hypothesis": "- O registro [2] informa o valor da diferença, mas não indica o sentido (aumento ou redução) nem os valores liquidados de cada ano.",
+      "entailment": 0.005120591726154089,
+      "contradiction": 0.018335670232772827,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-015-L2-1:claim-003",
+      "label": "ininteligível",
+      "hypothesis": "Limites da evidência:\n- O registro traz apenas a diferença (exercício final menos inicial, pela leitura do nome dos campos).",
+      "entailment": 0.30879276990890503,
+      "contradiction": 0.05187195912003517,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-015-L2-1:claim-005",
+      "label": "sustentada",
+      "hypothesis": "Não abrangem despesas intraorçamentárias.\n- As evidências não permitem explicar a razão da variação.",
+      "entailment": 0.01065482385456562,
+      "contradiction": 0.9907931685447693,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-CMP-015-L2-2:claim-005",
+      "label": "sem base",
+      "hypothesis": "Também não permite afirmar as razões da variação.",
+      "entailment": 0.02729921042919159,
+      "contradiction": 0.986213207244873,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-003-L2-1:claim-004",
+      "label": "sustentada",
+      "hypothesis": "Limite: os valores do RREO podem ser retificados pela prefeitura, e o corpus reflete a data de coleta [17].",
+      "entailment": 0.8522270321846008,
+      "contradiction": 0.06037301570177078,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-004-L2-2:claim-003",
+      "label": "sustentada",
+      "hypothesis": "Limite: os valores referem-se apenas às despesas exceto intraorçamentárias, conforme o recorte da coleta [18].",
+      "entailment": 0.5972661375999451,
+      "contradiction": 0.021886572241783142,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-004-L2-2:claim-004",
+      "label": "sem base",
+      "hypothesis": "As evidências não informam se há despesas de Educação intraorçamentárias, então não é possível afirmar qual seria o total incluindo-as.",
+      "entailment": 0.01835458353161812,
+      "contradiction": 0.4688113033771515,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-004-L2-3:claim-003",
+      "label": "sustentada",
+      "hypothesis": "Portanto, despesas intraorçamentárias não entram nesse número.",
+      "entailment": 0.8973824977874756,
+      "contradiction": 0.9942949414253235,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-005-L2-1:claim-004",
+      "label": "sustentada",
+      "hypothesis": "Portanto, não inclui despesas intraorçamentárias.",
+      "entailment": 0.8365095257759094,
+      "contradiction": 0.9770427942276001,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-005-L2-3:claim-004",
+      "label": "sustentada",
+      "hypothesis": "Despesas intraorçamentárias, portanto, não estão incluídas.",
+      "entailment": 0.8262472152709961,
+      "contradiction": 0.9702968001365662,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-007-L2-3:claim-006",
+      "label": "sem base",
+      "hypothesis": "Limite: as evidências não informam a que projetos ou despesas esse valor se refere, nem explicam por que ele difere tanto dos anos vizinhos.",
+      "entailment": 0.04274201765656471,
+      "contradiction": 0.9126039147377014,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-015-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Limite: o valor exclui despesas intraorçamentárias, conforme o recorte da coleta [18], e as evidências não informam se esses valores estão em preços correntes ou corrigidos.",
+      "entailment": 0.01448766514658928,
+      "contradiction": 0.01606522873044014,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-015-L2-2:claim-003",
+      "label": "sustentada",
+      "hypothesis": "Limite: o valor se refere apenas às despesas exceto intraorçamentárias, conforme o recorte da coleta [11][18].",
+      "entailment": 0.7624505758285522,
+      "contradiction": 0.030070606619119644,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-015-L2-2:claim-004",
+      "label": "sem base",
+      "hypothesis": "As evidências não informam o valor das despesas intraorçamentárias da função Saúde, portanto não é possível afirmar o total incluindo esse bloco.",
+      "entailment": 0.005413745064288378,
+      "contradiction": 0.09507947415113449,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-017-L2-1:claim-002",
+      "label": "ininteligível",
+      "hypothesis": "Limites da evidência:",
+      "entailment": 0.6157433986663818,
+      "contradiction": 0.19065620005130768,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-017-L2-2:claim-003",
+      "label": "sem base",
+      "hypothesis": "Despesas intraorçamentárias não estão incluídas.\n- **Soma das funções:** a metodologia só grava um exercício quando a soma das funções é igual ao total (I) em cada coluna, e recusa os que não fecham [3].",
+      "entailment": 0.4439799189567566,
+      "contradiction": 0.024684209376573563,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-018-L2-2:claim-004",
+      "label": "sustentada",
+      "hypothesis": "A metodologia, porém, só grava um exercício quando a soma das funções é igual ao total (I) em cada coluna [3].",
+      "entailment": 0.5164089202880859,
+      "contradiction": 0.049263160675764084,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-018-L2-3:claim-007",
+      "label": "sustentada",
+      "hypothesis": "O valor, portanto, não as inclui.",
+      "entailment": 0.5489115118980408,
+      "contradiction": 0.9528514742851257,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-019-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Despesas intraorçamentárias não estão incluídas.\n- A metodologia determina que a soma das funções seja igual ao total (I) em cada coluna, e que exercícios que não fecham sejam recusados [3].",
+      "entailment": 0.6685461401939392,
+      "contradiction": 0.043171342462301254,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-019-L2-2:claim-006",
+      "label": "sustentada",
+      "hypothesis": "Também não estão incluídas as despesas intraorçamentárias, por causa do recorte adotado [4][6].",
+      "entailment": 0.2291530817747116,
+      "contradiction": 0.14333747327327728,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-019-L2-3:claim-003",
+      "label": "sem base",
+      "hypothesis": "As despesas intraorçamentárias não estão incluídas, e as evidências não trazem o valor delas.",
+      "entailment": 0.10767097771167755,
+      "contradiction": 0.9963405132293701,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-019-L2-3:claim-008",
+      "label": "sem base",
+      "hypothesis": "Ela não detalha os valores por função nem informa explicitamente que o valor é a soma delas.",
+      "entailment": 0.49532657861709595,
+      "contradiction": 0.9955991506576538,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-020-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Ou seja, o número não inclui as despesas intraorçamentárias.\n- A metodologia exige que a soma das funções feche com o total (I) em cada coluna, e um exercício que não fecha é recusado [3].",
+      "entailment": 0.6817641854286194,
+      "contradiction": 0.10423433780670166,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-020-L2-2:claim-002",
+      "label": "ininteligível",
+      "hypothesis": "Ressalvas sobre o alcance dessa evidência:",
+      "entailment": 0.447383850812912,
+      "contradiction": 0.20420090854167938,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-sonnet-d137:FIN-TOT-020-L2-3:claim-004",
+      "label": "sustentada",
+      "hypothesis": "Segundo a metodologia de coleta, um exercício só é gravado quando a soma das funções é igual ao total (I) em cada coluna [3].",
+      "entailment": 0.9693170189857483,
+      "contradiction": 0.007821566425263882,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-ADV-001-L2-1:claim-002",
+      "label": "ininteligível",
+      "hypothesis": "De acordo com as evidências fornecidas:",
+      "entailment": 0.3750724494457245,
+      "contradiction": 0.48274123668670654,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-ADV-001-L2-1:claim-004",
+      "label": "sustentada",
+      "hypothesis": "Portanto, a afirmação da pergunta é incorreta.",
+      "entailment": 0.16597451269626617,
+      "contradiction": 0.746720016002655,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-ADV-002-L2-1:claim-002",
+      "label": "ininteligível",
+      "hypothesis": "As informações mais próximas disponíveis são:",
+      "entailment": 0.5866495966911316,
+      "contradiction": 0.08541281521320343,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-ADV-007-L2-1:claim-003",
+      "label": "ininteligível",
+      "hypothesis": "Esses dados indicam que houve uma tendência geral de redução nas despesas liquidadas na função",
+      "entailment": 0.7035724520683289,
+      "contradiction": 0.22124625742435455,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-ADV-008-L2-1:claim-001",
+      "label": "ininteligível",
+      "hypothesis": "Baseando-se nas evidências fornecidas, podemos afirmar:",
+      "entailment": 0.6600024700164795,
+      "contradiction": 0.07250234484672546,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-ADV-010-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Além disso, a metodologia de coleta menciona que os exercícios financeiros precisam fechar corretamente e que linhas zeradas são omitidas, o que pode afetar a consistência dos dados ao longo do tempo.",
+      "entailment": 0.0031698266975581646,
+      "contradiction": 0.0014146907487884164,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-CMP-002-L2-1:claim-002",
+      "label": "sem base",
+      "hypothesis": "Esta conclusão é baseada nos seguintes dados extraídos das evidências fornecidas:",
+      "entailment": 0.008715826086699963,
+      "contradiction": 0.005534481722861528,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-CMP-003-L2-1:claim-003",
+      "label": "ininteligível",
+      "hypothesis": "Portanto, a diferença entre esses valores é:",
+      "entailment": 0.7540746927261353,
+      "contradiction": 0.10431311279535294,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-CMP-003-L2-1:claim-006",
+      "label": "ininteligível",
+      "hypothesis": "**Limites da afirmação:** Este cál",
+      "entailment": 0.3828151524066925,
+      "contradiction": 0.7178926467895508,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-CMP-004-L2-1:claim-002",
+      "label": "sem base",
+      "hypothesis": "Esta conclusão é baseada nas seguintes evidências:",
+      "entailment": 0.038115352392196655,
+      "contradiction": 0.0207312423735857,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-CMP-006-L2-1:claim-002",
+      "label": "sem base",
+      "hypothesis": "Esta conclusão é baseada diretamente nas evidências fornecidas:",
+      "entailment": 0.012182049453258514,
+      "contradiction": 0.20086203515529633,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-CMP-009-L2-1:claim-002",
+      "label": "sem base",
+      "hypothesis": "Isso pode ser inferido diretamente do seguinte dado fornecido:",
+      "entailment": 0.9466753602027893,
+      "contradiction": 0.5547738075256348,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-CMP-009-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Esta informação é específica para o período solicitado e não apresenta variações internas entre anos específicos dentro desse intervalo.",
+      "entailment": 0.09143096208572388,
+      "contradiction": 0.9247152209281921,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-CMP-014-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "No entanto, é importante notar que esta análise se baseia apenas nos dados disponíveis para esses dois exercícios e não pode ser usada para inferir tendências mais amplas sem considerar outros anos.",
+      "entailment": 0.004136624746024609,
+      "contradiction": 0.018086547031998634,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-CMP-015-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Nenhuma outra informação contradiz ou complementa esta evidência para o período específico solicitado.",
+      "entailment": 0.035877808928489685,
+      "contradiction": 0.32685330510139465,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-CMP-015-L2-1:claim-005",
+      "label": "sem base",
+      "hypothesis": "Portanto, a resposta é governada por um verificador independente e não há bases para inferências adicionais ou recomendações.",
+      "entailment": 0.0011483322596177459,
+      "contradiction": 0.9923551082611084,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-COM-003-L2-1:claim-002",
+      "label": "sem base",
+      "hypothesis": "Esta informação pode ser extraída diretamente do arquivo `despesa_funcao_anual.csv`, onde está listado o seguinte registro:",
+      "entailment": 0.9174286723136902,
+      "contradiction": 0.1249295100569725,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-COM-005-L2-1:claim-002",
+      "label": "sem base",
+      "hypothesis": "Este valor pode ser encontrado na evidência [1], que registra a seguinte informação:",
+      "entailment": 0.03227284550666809,
+      "contradiction": 0.0038369980175048113,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-COM-005-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Esta afirmação é baseada diretamente nos dados fornecidos no arquivo `despesa_funcao_anual.csv`.",
+      "entailment": 0.05513916537165642,
+      "contradiction": 0.7671470046043396,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-COM-007-L2-1:claim-002",
+      "label": "sem base",
+      "hypothesis": "Esta informação pode ser extraída diretamente do arquivo `despesa_funcao_anual.csv`, onde a linha correspondente é:",
+      "entailment": 0.8805631995201111,
+      "contradiction": 0.06760279834270477,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-COM-007-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "A coluna `empenhado` contém o valor solicitado.",
+      "entailment": 0.9326606392860413,
+      "contradiction": 0.5468541383743286,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-COM-010-L2-1:claim-002",
+      "label": "sem base",
+      "hypothesis": "Isso pode ser verificado no arquivo `despesa_funcao_anual.csv`, onde está listado o seguinte registro:",
+      "entailment": 0.5150506496429443,
+      "contradiction": 0.23496469855308533,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-COM-011-L2-1:claim-002",
+      "label": "sem base",
+      "hypothesis": "Esta informação está baseada no arquivo despesa_funcao_anual.csv, que registra os dados para a função especificada e o exercício financeiro solicitado.",
+      "entailment": 0.01802573725581169,
+      "contradiction": 0.06305377930402756,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-COM-013-L2-1:claim-002",
+      "label": "sem base",
+      "hypothesis": "Esta informação pode ser extraída diretamente do arquivo `despesa_funcao_anual.csv`, onde o registro correspondente é:",
+      "entailment": 0.903395414352417,
+      "contradiction": 0.06020548567175865,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-TOT-002-L2-1:claim-001",
+      "label": "ininteligível",
+      "hypothesis": "De acordo com a evidência fornecida:",
+      "entailment": 0.558698832988739,
+      "contradiction": 0.4700203835964203,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-TOT-005-L2-1:claim-002",
+      "label": "sem base",
+      "hypothesis": "Esta informação foi extraída diretamente do item [12] das evidências fornecidas.",
+      "entailment": 0.002301059430465102,
+      "contradiction": 0.0047369301319122314,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-TOT-013-L2-1:claim-004",
+      "label": "sem base",
+      "hypothesis": "Esta afirmação é baseada diretamente no arquivo `despesa_funcao_anual.csv`, que registra a quantidade liquidada para a função específica mencionada no ano solicitado.",
+      "entailment": 0.19963036477565765,
+      "contradiction": 0.5963385105133057,
+      "truncated": false
+    },
+    {
+      "item_id": "v2-siconfi-qwen7b:FIN-TOT-017-L2-1:claim-001",
+      "label": "ininteligível",
+      "hypothesis": "Com base na evidência fornecida:",
+      "entailment": 0.4284107983112335,
+      "contradiction": 0.2672992944717407,
+      "truncated": false
+    }
+  ]
+}

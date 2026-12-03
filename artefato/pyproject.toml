@@ -1,0 +1,46 @@
+[project]
+name = "evidence-governance"
+version = "0.1.0"
+description = "Offline tracer bullet for evidence-governed LLM outputs"
+requires-python = ">=3.14,<3.15"
+dependencies = []
+
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+evidence-governance = "evidence_governance.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.0",
+    "ruff>=0.14.0",
+    { include-group = "labels" },
+]
+# The author's labelling workbook for the Phase 5 real sample (D-139).
+labels = [
+    "openpyxl>=3.1.0",
+]
+# Needed for the verifier selection experiments: the rejected v1 candidates
+# (evidence_governance.evaluation.verifiers) and the Phase 5 inference stage
+# (evidence_governance.inference_mdeberta). The governed pipeline does not need it.
+selection = [
+    { include-group = "labels" },
+    "accelerate>=1.12.0",
+    "huggingface-hub>=0.34.0,<1",
+    "minicheck",
+    "sentencepiece>=0.2.2",
+    "torch>=2.13.0",
+    "transformers>=4.46.0,<5",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+
+[tool.uv.sources]
+minicheck = { git = "https://github.com/Liyan06/MiniCheck.git", rev = "b58b9fa69acbd1015ec970fa65dd752413a053d2" }

@@ -1,0 +1,43 @@
+RESUMO DA EXTRAÇÃO SIH-RD (FTP DATASUS direto + pyreaddbc)
+=========================
+Período ............. 2008 a 2025
+Localidade .......... RESIDENCIA (MUNIC_RES) = 172100
+Competência ......... PROCESSAMENTO
+Recorte CID-10 ...... Capítulo XV (DIAG_PRINC inicia em 'O')
+Fonte ............... ftp://ftp.datasus.gov.br/dissemin/publicos/SIHSUS/200801_/Dados/  (.dbc em /Users/user/Documents/artigos/internacoes-palmas-to/dados/sih_dbc)
+Log detalhado ....... /Users/user/Documents/artigos/internacoes-palmas-to/dados/extracao.log
+Meses extraídos ..... 216/216
+TOTAL internações ... 78403
+
+✅ 216/216 meses extraídos.
+
+Saídas:
+  /Users/user/Documents/artigos/internacoes-palmas-to/dados/internacoes_mensal_faixa.csv
+  /Users/user/Documents/artigos/internacoes-palmas-to/dados/internacoes_anual.csv
+
+CHECAGEM DE SANIDADE (coluna 'meses' deve ser 12 em todo ano):
+ ano  meses  internacoes  Internacoes
+2008     12         4130         4137
+2009     12         4543         4549
+2010     12         4437         4441
+2011     12         4600         4604
+2012     12         5145         5151
+2013     12         4878         4881
+2014     12         5184         5188
+2015     12         4228         4241
+2016     12         5065         5086
+2017     12         4111         4142
+2018     12         2729         2766
+2019     12         5042         5083
+2020     12         4293         4336
+2021     12         3727         3743
+2022     12         3143         3152
+2023     12         4303         4320
+2024     12         4544         4557
+2025     12         4301         4325
+
+TOTAL extraído = 78403  |  TOTAL TABNET original = 78702
+Diferença = -299 (-0.4%)
+
+NOTA: com 12/12 meses, diferença residual de total é por LOCALIDADE
+(internação x residência) e reprocessamentos do DATASUS — legítima.

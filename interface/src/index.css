@@ -1,0 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #eef0f3;
+  --color-panel: #e6eaf0;
+  --color-ink: #14202e;
+  --color-steel: #5a7184;
+  --color-rule: #c3cbd6;
+  --color-verified: #1f5d45;
+  --color-unverified: #a9772a;
+  --color-blocked: #8e2b20;
+
+  /* fundos de destaque: a decisão é lida junto com a frase, não numa etiqueta ao lado */
+  --color-verified-soft: #d6e8df;
+  --color-unverified-soft: #f1e4cb;
+  --color-blocked-soft: #f3d9d5;
+
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --radius-sm: 2px;
+  --radius-md: 3px;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

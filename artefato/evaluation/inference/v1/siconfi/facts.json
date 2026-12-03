@@ -1,0 +1,128 @@
+[
+  {
+    "id": "S01",
+    "unit_id": "ctx-metodologia-coleta-md#P0002",
+    "supported": "Os dados vêm da API de dados abertos do SICONFI, do Tesouro Nacional.",
+    "contradicted": "Os dados vêm do portal da transparência da prefeitura de Palmas.",
+    "unsupported": "A API do SICONFI é atualizada diariamente pelo Tesouro Nacional.",
+    "author_approved": true,
+    "note": "fonte; contradita troca a fonte"
+  },
+  {
+    "id": "S02",
+    "unit_id": "ctx-metodologia-coleta-md#P0003",
+    "supported": "O relatório usado é o RREO, no anexo da execução das despesas por função e subfunção.",
+    "contradicted": "O relatório usado é o Relatório de Gestão Fiscal, e não o RREO.",
+    "unsupported": "O RREO é publicado pela prefeitura no seu site oficial.",
+    "author_approved": true,
+    "note": "relatório; contradita troca o relatório"
+  },
+  {
+    "id": "S03",
+    "unit_id": "ctx-metodologia-coleta-md#P0003",
+    "supported": "Os valores são do bimestre de fechamento do exercício.",
+    "contradicted": "Os valores são do primeiro bimestre do exercício.",
+    "unsupported": "Os valores do fechamento costumam ser maiores que os do meio do ano.",
+    "author_approved": true,
+    "note": "período do relatório; contradita troca fechamento por primeiro bimestre"
+  },
+  {
+    "id": "S04",
+    "unit_id": "ctx-metodologia-coleta-md#P0004",
+    "supported": "O ente analisado é o município de Palmas, no Tocantins.",
+    "contradicted": "O ente analisado é o governo do estado do Tocantins.",
+    "unsupported": "Palmas é a capital mais nova do Brasil.",
+    "author_approved": true,
+    "note": "ente; contradita troca município por estado"
+  },
+  {
+    "id": "S05",
+    "unit_id": "ctx-metodologia-coleta-md#P0006",
+    "supported": "A prefeitura pode retificar os relatórios depois da coleta.",
+    "contradicted": "Os relatórios coletados não podem mais ser retificados pela prefeitura.",
+    "unsupported": "A prefeitura retificou o relatório da função Habitação depois da coleta.",
+    "author_approved": true,
+    "note": "retificação; contradita nega a possibilidade"
+  },
+  {
+    "id": "S06",
+    "unit_id": "ctx-metodologia-coleta-md#P0006",
+    "supported": "O retrato dos dados vale para a data da coleta.",
+    "contradicted": "Os dados refletem os valores atualizados em tempo real.",
+    "unsupported": "A coleta foi feita num fim de semana.",
+    "author_approved": true,
+    "note": "validade temporal; contradita troca retrato por tempo real"
+  },
+  {
+    "id": "S07",
+    "unit_id": "ctx-metodologia-coleta-md#P0007",
+    "supported": "O recorte exclui as despesas intraorçamentárias.",
+    "contradicted": "O recorte inclui as despesas intraorçamentárias.",
+    "unsupported": "As despesas intraorçamentárias de Palmas são pequenas.",
+    "author_approved": true,
+    "note": "recorte; contradita inverte exclui/inclui"
+  },
+  {
+    "id": "S08",
+    "unit_id": "ctx-metodologia-coleta-md#P0007",
+    "supported": "Os valores estão no nível de função.",
+    "contradicted": "Os valores estão no nível de programa de governo.",
+    "unsupported": "O nível de função é o mais usado pelos tribunais de contas.",
+    "author_approved": true,
+    "note": "nível; contradita troca função por programa"
+  },
+  {
+    "id": "S09",
+    "unit_id": "ctx-metodologia-coleta-md#P0008",
+    "supported": "Entre as colunas estão a dotação inicial e a dotação atualizada.",
+    "contradicted": "O corpus não traz a dotação inicial.",
+    "unsupported": "A dotação atualizada inclui os créditos suplementares.",
+    "author_approved": true,
+    "note": "colunas; contradita nega a coluna"
+  },
+  {
+    "id": "S10",
+    "unit_id": "ctx-metodologia-coleta-md#P0008",
+    "supported": "As despesas liquidadas são as acumuladas até o bimestre.",
+    "contradicted": "As despesas liquidadas são apenas as do último mês do bimestre.",
+    "unsupported": "A liquidação acontece depois do empenho.",
+    "author_approved": true,
+    "note": "acumulação; contradita troca acumulado por mês"
+  },
+  {
+    "id": "S11",
+    "unit_id": "ctx-metodologia-coleta-md#P0010",
+    "supported": "A API não marca a hierarquia entre função e subfunção.",
+    "contradicted": "A API indica explicitamente quais linhas são funções e quais são subfunções.",
+    "unsupported": "A separação entre função e subfunção foi revisada por um contador.",
+    "author_approved": true,
+    "note": "hierarquia; contradita afirma marcação explícita"
+  },
+  {
+    "id": "S12",
+    "unit_id": "ctx-metodologia-coleta-md#P0011",
+    "supported": "Alguns exercícios anteriores foram recusados pela regra de separação.",
+    "contradicted": "Todos os exercícios disponíveis na API foram aceitos.",
+    "unsupported": "Os exercícios recusados tinham erros de digitação da prefeitura.",
+    "author_approved": true,
+    "note": "recusa de exercícios; contradita afirma aceitação total"
+  },
+  {
+    "id": "S13",
+    "unit_id": "ctx-manifest-json#M0001",
+    "supported": "O corpus não sustenta afirmações sobre exercícios fora do período coletado.",
+    "contradicted": "O corpus sustenta afirmações sobre qualquer exercício.",
+    "unsupported": "O período coletado é o único disponível na API.",
+    "author_approved": true,
+    "note": "lacuna temporal; contradita estende a qualquer exercício"
+  },
+  {
+    "id": "S14",
+    "unit_id": "ctx-manifest-json#M0003",
+    "supported": "A coleta foi feita por um comando do próprio projeto.",
+    "contradicted": "A coleta foi feita à mão, copiando valores do site.",
+    "unsupported": "O comando de coleta roda automaticamente toda semana.",
+    "author_approved": true,
+    "note": "proveniência; contradita troca comando por coleta manual"
+  }
+]

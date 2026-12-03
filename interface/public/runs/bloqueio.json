@@ -1,0 +1,181 @@
+{
+  "run_id": "bloqueio",
+  "source": "recorded",
+  "question": "Qual a cobertura vacinal contra sarampo?",
+  "effective_query": [
+    "cobertura",
+    "vacinal",
+    "contra",
+    "sarampo"
+  ],
+  "quota": {
+    "prose": 2,
+    "tabular": 3
+  },
+  "generator": "FakeGenerator",
+  "corpus": {
+    "corpus_id": "demo",
+    "literal_count": 2,
+    "derived_count": 0,
+    "sources": [
+      {
+        "name": "SI-PNI demonstrativo",
+        "sha256": "c55832b3a6b156a755d13f930329db66e6149ea47b09eec94c981a26c98da4cb"
+      }
+    ]
+  },
+  "evidences": [
+    {
+      "unit_id": "ctx-demo-001#P0001",
+      "source_name": "SI-PNI demonstrativo",
+      "group": "prose",
+      "score": 1.114707,
+      "span_text": "A cobertura vacinal contra sarampo em Palmas no 2º quadrimestre de 2026 foi 87,2%.",
+      "kind": "literal",
+      "span_start": 0,
+      "span_end": 82
+    },
+    {
+      "unit_id": "ctx-demo-001#P0002",
+      "source_name": "SI-PNI demonstrativo",
+      "group": "prose",
+      "score": 0.616298,
+      "span_text": "A meta nacional de cobertura contra sarampo é 95%.",
+      "kind": "literal",
+      "span_start": 83,
+      "span_end": 133
+    }
+  ],
+  "raw_answer": "A cobertura vacinal contra sarampo em Palmas no 2º quadrimestre de 2026 foi 87,2%. A meta nacional de cobertura contra sarampo é 95%. A cobertura reflete uma tendência nacional de queda. A cobertura vacinal contra sarampo em Palmas no 2º quadrimestre de 2026 foi 99%.",
+  "claims": [
+    {
+      "checkable": true,
+      "cited_unit_id": "ctx-demo-001#P0001",
+      "claim_id": "claim-001",
+      "consulted_unit_ids": [
+        "ctx-demo-001#P0001",
+        "ctx-demo-001#P0002"
+      ],
+      "context_sha256": "",
+      "decision": "verified",
+      "rationale": "veredito fixo do fake",
+      "span_end": 82,
+      "span_start": 0,
+      "text": "A cobertura vacinal contra sarampo em Palmas no 2º quadrimestre de 2026 foi 87,2%.",
+      "verdict": "supported"
+    },
+    {
+      "checkable": true,
+      "cited_unit_id": "ctx-demo-001#P0001",
+      "claim_id": "claim-002",
+      "consulted_unit_ids": [
+        "ctx-demo-001#P0001",
+        "ctx-demo-001#P0002"
+      ],
+      "context_sha256": "",
+      "decision": "verified",
+      "rationale": "veredito fixo do fake",
+      "span_end": 133,
+      "span_start": 83,
+      "text": "A meta nacional de cobertura contra sarampo é 95%.",
+      "verdict": "supported"
+    },
+    {
+      "checkable": true,
+      "cited_unit_id": null,
+      "claim_id": "claim-003",
+      "consulted_unit_ids": [
+        "ctx-demo-001#P0001",
+        "ctx-demo-001#P0002"
+      ],
+      "decision": "unverified",
+      "rationale": "veredito fixo do fake",
+      "text": "A cobertura reflete uma tendência nacional de queda.",
+      "verdict": "neutral"
+    },
+    {
+      "checkable": true,
+      "cited_unit_id": "ctx-demo-001#P0001",
+      "claim_id": "claim-004",
+      "consulted_unit_ids": [
+        "ctx-demo-001#P0001",
+        "ctx-demo-001#P0002"
+      ],
+      "context_sha256": "",
+      "decision": "blocked",
+      "rationale": "veredito fixo do fake",
+      "span_end": 82,
+      "span_start": 0,
+      "text": "A cobertura vacinal contra sarampo em Palmas no 2º quadrimestre de 2026 foi 99%.",
+      "verdict": "contradicted"
+    }
+  ],
+  "governed_answer": "A cobertura vacinal contra sarampo em Palmas no 2º quadrimestre de 2026 foi 87,2%. A meta nacional de cobertura contra sarampo é 95%. A cobertura reflete uma tendência nacional de queda. [não verificado]",
+  "counts": {
+    "blocked": 1,
+    "unverified": 1,
+    "verified": 2
+  },
+  "audit": {
+    "path": "/tmp/eg6/b/demo-audit.jsonl",
+    "event_count": 11,
+    "chain_verified": true,
+    "events": [
+      {
+        "event_type": "corpus_loaded",
+        "event_hash": "081f067dbe1451d83321cce1f8200372aafb8219258126e1751b2df212cd6d98",
+        "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "event_type": "source_integrity_verified",
+        "event_hash": "c5797d90d962f42a30b52a7264f324578f086b4e97df50d7cb7ea91cd19fff12",
+        "previous_hash": "081f067dbe1451d83321cce1f8200372aafb8219258126e1751b2df212cd6d98"
+      },
+      {
+        "event_type": "question_received",
+        "event_hash": "34dcf111dff4552f3aae223cba11f20b2d2892838093111b91bb6b1d134222f0",
+        "previous_hash": "c5797d90d962f42a30b52a7264f324578f086b4e97df50d7cb7ea91cd19fff12"
+      },
+      {
+        "event_type": "evidence_retrieved",
+        "event_hash": "16436c75ca2eb5e87fe28ab129c4751f0bbb2c2c6e00f1d4effb6812426acb15",
+        "previous_hash": "34dcf111dff4552f3aae223cba11f20b2d2892838093111b91bb6b1d134222f0"
+      },
+      {
+        "event_type": "answer_generated",
+        "event_hash": "f2a6b30925763cc24a130bc36c8e176b1d30803d2b2f5344ed12444a1bcb796e",
+        "previous_hash": "16436c75ca2eb5e87fe28ab129c4751f0bbb2c2c6e00f1d4effb6812426acb15"
+      },
+      {
+        "event_type": "claims_extracted",
+        "event_hash": "ce763ba49b0490371c10e398b551060c5a49e9bc15f2a64c63acef8d78286d99",
+        "previous_hash": "f2a6b30925763cc24a130bc36c8e176b1d30803d2b2f5344ed12444a1bcb796e"
+      },
+      {
+        "event_type": "claim_decided",
+        "event_hash": "20c5bba43edc95cd5f6f8f6eac5e6a575ac4e3cd2ab848eb7678242e3198b345",
+        "previous_hash": "ce763ba49b0490371c10e398b551060c5a49e9bc15f2a64c63acef8d78286d99"
+      },
+      {
+        "event_type": "claim_decided",
+        "event_hash": "4f5b1d3b69747ce3b3b8d3f2896867d4f8399e28bc736388e75ff9bef9d93e6b",
+        "previous_hash": "20c5bba43edc95cd5f6f8f6eac5e6a575ac4e3cd2ab848eb7678242e3198b345"
+      },
+      {
+        "event_type": "claim_decided",
+        "event_hash": "a354e10034440260a704c9bfcec0b84c0e91e69c523a5c9902e762cd101d3c0e",
+        "previous_hash": "4f5b1d3b69747ce3b3b8d3f2896867d4f8399e28bc736388e75ff9bef9d93e6b"
+      },
+      {
+        "event_type": "claim_decided",
+        "event_hash": "7b49c41a0b349ea616e98ce039e719ac3fc2ae23633694a095e91e50bed2e510",
+        "previous_hash": "a354e10034440260a704c9bfcec0b84c0e91e69c523a5c9902e762cd101d3c0e"
+      },
+      {
+        "event_type": "response_rendered",
+        "event_hash": "2b0fb79380b3f8a419c05234fe21919bc7ae2208738c35b842ae18b7d0744fc7",
+        "previous_hash": "7b49c41a0b349ea616e98ce039e719ac3fc2ae23633694a095e91e50bed2e510"
+      }
+    ]
+  }
+}

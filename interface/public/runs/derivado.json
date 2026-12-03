@@ -1,0 +1,347 @@
+{
+  "run_id": "derivado",
+  "source": "recorded",
+  "question": "Quantas internações no ano 2008 e mes 1?",
+  "effective_query": [
+    "internacoes",
+    "2008",
+    "1"
+  ],
+  "quota": {
+    "prose": 2,
+    "tabular": 3
+  },
+  "generator": "DeterministicGenerator",
+  "corpus": {
+    "corpus_id": "internacoes-palmas-to-v1",
+    "literal_count": 1668,
+    "derived_count": 518,
+    "sources": [
+      {
+        "name": "internacoes_anual.csv",
+        "sha256": "d06fc544538f10ad161e967bbb3d1cd576e179f2a15e9e431c16b7d58cca123f"
+      },
+      {
+        "name": "internacoes_mensal_faixa.csv",
+        "sha256": "8c70d54fed34899c3a876c26ad3ca5db0d3a085cab4383958f178f59cb732ac8"
+      },
+      {
+        "name": "metodologia-coleta.md",
+        "sha256": "54011fc612322c4f9509a7d3ceb20c4ea3f6cf6764c79e8b99dd57207d5bf1f1"
+      },
+      {
+        "name": "resumo_extracao.txt",
+        "sha256": "4ac4864bbc3b3b8dd0b0ef9a7d2a57d7f6fee7096167a9bc186d7dec7741e362"
+      },
+      {
+        "name": "manifest.json",
+        "sha256": "d75d5b82ec1b4155382dc72952d3e95cb01b54fbb31b18d6119cb72c8b7404fe"
+      }
+    ]
+  },
+  "evidences": [
+    {
+      "unit_id": "ctx-internacoes-mensal-faixa-csv#D0001",
+      "source_name": "internacoes_mensal_faixa.csv",
+      "group": "tabular",
+      "score": 6.548538,
+      "span_text": "ano=2008 mes=1 internacoes=285",
+      "kind": "derived",
+      "formula": "sum(internacoes where ano == 2008 and mes == 1)"
+    },
+    {
+      "unit_id": "ctx-internacoes-mensal-faixa-csv#D0224",
+      "source_name": "internacoes_mensal_faixa.csv",
+      "group": "tabular",
+      "score": 5.728812,
+      "span_text": "ano=2008 faixa_etaria=< 10 internacoes=1",
+      "kind": "derived",
+      "formula": "sum(internacoes where ano == 2008 and faixa_etaria == < 10)"
+    },
+    {
+      "unit_id": "ctx-internacoes-mensal-faixa-csv#L0016",
+      "source_name": "internacoes_mensal_faixa.csv",
+      "group": "tabular",
+      "score": 5.391374,
+      "span_text": "2008;2;< 10;1",
+      "kind": "literal",
+      "span_start": 390,
+      "span_end": 403
+    },
+    {
+      "unit_id": "ctx-resumo-extracao-txt#P0003",
+      "source_name": "resumo_extracao.txt",
+      "group": "prose",
+      "score": 3.867434,
+      "span_text": "Período ............. 2008 a 2025",
+      "kind": "literal",
+      "span_start": 85,
+      "span_end": 118
+    },
+    {
+      "unit_id": "ctx-resumo-extracao-txt#P0017",
+      "source_name": "resumo_extracao.txt",
+      "group": "prose",
+      "score": 3.590742,
+      "span_text": "2008     12         4130         4137",
+      "kind": "literal",
+      "span_start": 895,
+      "span_end": 932
+    }
+  ],
+  "raw_answer": "Conforme internacoes_mensal_faixa.csv, ano=2008 mes=1 internacoes=285. Conforme internacoes_mensal_faixa.csv, ano=2008 faixa_etaria=< 10 internacoes=1. Conforme internacoes_mensal_faixa.csv, ano=2008 mes=2 faixa_etaria=< 10 internacoes=1. Conforme resumo_extracao.txt, Período ............. 2008 a 2025. Conforme resumo_extracao.txt, 2008     12         4130         4137.",
+  "claims": [
+    {
+      "checkable": true,
+      "cited_unit_id": "ctx-internacoes-mensal-faixa-csv#D0001",
+      "claim_id": "claim-001",
+      "consulted_unit_ids": [
+        "ctx-internacoes-mensal-faixa-csv#D0001",
+        "ctx-internacoes-mensal-faixa-csv#D0224",
+        "ctx-internacoes-mensal-faixa-csv#L0016",
+        "ctx-resumo-extracao-txt#P0003",
+        "ctx-resumo-extracao-txt#P0017"
+      ],
+      "context_sha256": "8c70d54fed34899c3a876c26ad3ca5db0d3a085cab4383958f178f59cb732ac8",
+      "decision": "verified",
+      "derivation": {
+        "formula": "sum(internacoes where ano == 2008 and mes == 1)",
+        "inputs": [
+          {
+            "context_id": "ctx-internacoes-mensal-faixa-csv",
+            "context_sha256": "8c70d54fed34899c3a876c26ad3ca5db0d3a085cab4383958f178f59cb732ac8",
+            "span_end": 66,
+            "span_start": 33,
+            "span_text": "2008;1;10-14 (adolesc. precoce);2"
+          },
+          {
+            "context_id": "ctx-internacoes-mensal-faixa-csv",
+            "context_sha256": "8c70d54fed34899c3a876c26ad3ca5db0d3a085cab4383958f178f59cb732ac8",
+            "span_end": 96,
+            "span_start": 67,
+            "span_text": "2008;1;15-19 (adolescente);54"
+          },
+          {
+            "context_id": "ctx-internacoes-mensal-faixa-csv",
+            "context_sha256": "8c70d54fed34899c3a876c26ad3ca5db0d3a085cab4383958f178f59cb732ac8",
+            "span_end": 113,
+            "span_start": 97,
+            "span_text": "2008;1;20-24;106"
+          },
+          {
+            "context_id": "ctx-internacoes-mensal-faixa-csv",
+            "context_sha256": "8c70d54fed34899c3a876c26ad3ca5db0d3a085cab4383958f178f59cb732ac8",
+            "span_end": 129,
+            "span_start": 114,
+            "span_text": "2008;1;25-29;64"
+          },
+          {
+            "context_id": "ctx-internacoes-mensal-faixa-csv",
+            "context_sha256": "8c70d54fed34899c3a876c26ad3ca5db0d3a085cab4383958f178f59cb732ac8",
+            "span_end": 145,
+            "span_start": 130,
+            "span_text": "2008;1;30-34;41"
+          },
+          {
+            "context_id": "ctx-internacoes-mensal-faixa-csv",
+            "context_sha256": "8c70d54fed34899c3a876c26ad3ca5db0d3a085cab4383958f178f59cb732ac8",
+            "span_end": 178,
+            "span_start": 146,
+            "span_text": "2008;1;35-39 (idade avançada);15"
+          },
+          {
+            "context_id": "ctx-internacoes-mensal-faixa-csv",
+            "context_sha256": "8c70d54fed34899c3a876c26ad3ca5db0d3a085cab4383958f178f59cb732ac8",
+            "span_end": 210,
+            "span_start": 179,
+            "span_text": "2008;1;40-49 (idade avançada);3"
+          }
+        ],
+        "value": "285"
+      },
+      "rationale": "todos os valores do claim constam da evidência recuperada",
+      "text": "Conforme internacoes_mensal_faixa.csv, ano=2008 mes=1 internacoes=285.",
+      "verdict": "supported"
+    },
+    {
+      "checkable": true,
+      "cited_unit_id": "ctx-internacoes-mensal-faixa-csv#D0224",
+      "claim_id": "claim-002",
+      "consulted_unit_ids": [
+        "ctx-internacoes-mensal-faixa-csv#D0001",
+        "ctx-internacoes-mensal-faixa-csv#D0224",
+        "ctx-internacoes-mensal-faixa-csv#L0016",
+        "ctx-resumo-extracao-txt#P0003",
+        "ctx-resumo-extracao-txt#P0017"
+      ],
+      "context_sha256": "8c70d54fed34899c3a876c26ad3ca5db0d3a085cab4383958f178f59cb732ac8",
+      "decision": "verified",
+      "derivation": {
+        "formula": "sum(internacoes where ano == 2008 and faixa_etaria == < 10)",
+        "inputs": [
+          {
+            "context_id": "ctx-internacoes-mensal-faixa-csv",
+            "context_sha256": "8c70d54fed34899c3a876c26ad3ca5db0d3a085cab4383958f178f59cb732ac8",
+            "span_end": 403,
+            "span_start": 390,
+            "span_text": "2008;2;< 10;1"
+          }
+        ],
+        "value": "1"
+      },
+      "rationale": "todos os valores do claim constam da evidência recuperada",
+      "text": "Conforme internacoes_mensal_faixa.csv, ano=2008 faixa_etaria=< 10 internacoes=1.",
+      "verdict": "supported"
+    },
+    {
+      "checkable": true,
+      "cited_unit_id": "ctx-internacoes-mensal-faixa-csv#L0016",
+      "claim_id": "claim-003",
+      "consulted_unit_ids": [
+        "ctx-internacoes-mensal-faixa-csv#D0001",
+        "ctx-internacoes-mensal-faixa-csv#D0224",
+        "ctx-internacoes-mensal-faixa-csv#L0016",
+        "ctx-resumo-extracao-txt#P0003",
+        "ctx-resumo-extracao-txt#P0017"
+      ],
+      "context_sha256": "8c70d54fed34899c3a876c26ad3ca5db0d3a085cab4383958f178f59cb732ac8",
+      "decision": "verified",
+      "rationale": "todos os valores do claim constam da evidência recuperada",
+      "span_end": 403,
+      "span_start": 390,
+      "text": "Conforme internacoes_mensal_faixa.csv, ano=2008 mes=2 faixa_etaria=< 10 internacoes=1.",
+      "verdict": "supported"
+    },
+    {
+      "checkable": true,
+      "cited_unit_id": "ctx-resumo-extracao-txt#P0003",
+      "claim_id": "claim-004",
+      "consulted_unit_ids": [
+        "ctx-internacoes-mensal-faixa-csv#D0001",
+        "ctx-internacoes-mensal-faixa-csv#D0224",
+        "ctx-internacoes-mensal-faixa-csv#L0016",
+        "ctx-resumo-extracao-txt#P0003",
+        "ctx-resumo-extracao-txt#P0017"
+      ],
+      "context_sha256": "4ac4864bbc3b3b8dd0b0ef9a7d2a57d7f6fee7096167a9bc186d7dec7741e362",
+      "decision": "verified",
+      "rationale": "todos os valores do claim constam da evidência recuperada",
+      "span_end": 118,
+      "span_start": 85,
+      "text": "Conforme resumo_extracao.txt, Período ............. 2008 a 2025.",
+      "verdict": "supported"
+    },
+    {
+      "checkable": true,
+      "cited_unit_id": "ctx-resumo-extracao-txt#P0017",
+      "claim_id": "claim-005",
+      "consulted_unit_ids": [
+        "ctx-internacoes-mensal-faixa-csv#D0001",
+        "ctx-internacoes-mensal-faixa-csv#D0224",
+        "ctx-internacoes-mensal-faixa-csv#L0016",
+        "ctx-resumo-extracao-txt#P0003",
+        "ctx-resumo-extracao-txt#P0017"
+      ],
+      "context_sha256": "4ac4864bbc3b3b8dd0b0ef9a7d2a57d7f6fee7096167a9bc186d7dec7741e362",
+      "decision": "verified",
+      "rationale": "todos os valores do claim constam da evidência recuperada",
+      "span_end": 932,
+      "span_start": 895,
+      "text": "Conforme resumo_extracao.txt, 2008     12         4130         4137.",
+      "verdict": "supported"
+    }
+  ],
+  "governed_answer": "Conforme internacoes_mensal_faixa.csv, ano=2008 mes=1 internacoes=285. Conforme internacoes_mensal_faixa.csv, ano=2008 faixa_etaria=< 10 internacoes=1. Conforme internacoes_mensal_faixa.csv, ano=2008 mes=2 faixa_etaria=< 10 internacoes=1. Conforme resumo_extracao.txt, Período ............. 2008 a 2025. Conforme resumo_extracao.txt, 2008     12         4130         4137.",
+  "counts": {
+    "blocked": 0,
+    "unverified": 0,
+    "verified": 5
+  },
+  "audit": {
+    "path": "/tmp/eg6/d/ask-audit.jsonl",
+    "event_count": 16,
+    "chain_verified": true,
+    "events": [
+      {
+        "event_type": "corpus_loaded",
+        "event_hash": "2ccbad1cb5693ae67e92a971adfb76b56ae739e3e0f56801b5b5da15e38a365d",
+        "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "event_type": "source_integrity_verified",
+        "event_hash": "a843f563819286db7a24ecf2736e4a3a99e093e1b028ed51d73c2e8167ca9380",
+        "previous_hash": "2ccbad1cb5693ae67e92a971adfb76b56ae739e3e0f56801b5b5da15e38a365d"
+      },
+      {
+        "event_type": "source_integrity_verified",
+        "event_hash": "c9c8ce3dbed59e34a2f949b2b301cebe0e3471876b5587fd90b22be97408e92e",
+        "previous_hash": "a843f563819286db7a24ecf2736e4a3a99e093e1b028ed51d73c2e8167ca9380"
+      },
+      {
+        "event_type": "source_integrity_verified",
+        "event_hash": "af2083d0fbd32c84005793ab396b790d3ebcb90d59f6aecef6bdd5657845b7bf",
+        "previous_hash": "c9c8ce3dbed59e34a2f949b2b301cebe0e3471876b5587fd90b22be97408e92e"
+      },
+      {
+        "event_type": "source_integrity_verified",
+        "event_hash": "2e7993091eacd6a34b4f42ecd3e962f8398628277aa7221aeb66ecd1f0eb166d",
+        "previous_hash": "af2083d0fbd32c84005793ab396b790d3ebcb90d59f6aecef6bdd5657845b7bf"
+      },
+      {
+        "event_type": "source_integrity_verified",
+        "event_hash": "2a19eb22c18824b25f5417698e71aa7efcbc1fcf85ba2ff8e648635399439ce6",
+        "previous_hash": "2e7993091eacd6a34b4f42ecd3e962f8398628277aa7221aeb66ecd1f0eb166d"
+      },
+      {
+        "event_type": "question_received",
+        "event_hash": "f67f33dd75f3ad6475bd45bcfeb4aecef21be4218710e32c81f4420db9517883",
+        "previous_hash": "2a19eb22c18824b25f5417698e71aa7efcbc1fcf85ba2ff8e648635399439ce6"
+      },
+      {
+        "event_type": "evidence_retrieved",
+        "event_hash": "32f560fb2cbaa24605ff552206b857e894781961c2d6fd4b67efa4344ca690ad",
+        "previous_hash": "f67f33dd75f3ad6475bd45bcfeb4aecef21be4218710e32c81f4420db9517883"
+      },
+      {
+        "event_type": "answer_generated",
+        "event_hash": "4f78826fd2b42571294d72080ff1b8608701f5d5c63f80d62790e95e43235b52",
+        "previous_hash": "32f560fb2cbaa24605ff552206b857e894781961c2d6fd4b67efa4344ca690ad"
+      },
+      {
+        "event_type": "claims_extracted",
+        "event_hash": "85d5aaf59156d0ca004471e094da7d17e706625d5c837a997a7e2e6a29703c43",
+        "previous_hash": "4f78826fd2b42571294d72080ff1b8608701f5d5c63f80d62790e95e43235b52"
+      },
+      {
+        "event_type": "claim_decided",
+        "event_hash": "0b8f21103082136c14a66d7cd9b8fbc2eea247fc516a8457843d81cb463b0edd",
+        "previous_hash": "85d5aaf59156d0ca004471e094da7d17e706625d5c837a997a7e2e6a29703c43"
+      },
+      {
+        "event_type": "claim_decided",
+        "event_hash": "129a1ae60d427bb45a6569876c5789ce3ed151bee653e5d7429aa423701b1b91",
+        "previous_hash": "0b8f21103082136c14a66d7cd9b8fbc2eea247fc516a8457843d81cb463b0edd"
+      },
+      {
+        "event_type": "claim_decided",
+        "event_hash": "1a40dc99b391b3809f180935f224cc6e1c64628dcab9ce31ed25c5c4005d269a",
+        "previous_hash": "129a1ae60d427bb45a6569876c5789ce3ed151bee653e5d7429aa423701b1b91"
+      },
+      {
+        "event_type": "claim_decided",
+        "event_hash": "58fa3811498a6a8787f90596c5e6afd4f5a62df8c0330310c89155d0deb13203",
+        "previous_hash": "1a40dc99b391b3809f180935f224cc6e1c64628dcab9ce31ed25c5c4005d269a"
+      },
+      {
+        "event_type": "claim_decided",
+        "event_hash": "d753067ba1d6fc16cf291240362996834b546b42fb378a5cd5d303959d197981",
+        "previous_hash": "58fa3811498a6a8787f90596c5e6afd4f5a62df8c0330310c89155d0deb13203"
+      },
+      {
+        "event_type": "response_rendered",
+        "event_hash": "980e956e681ca32ffc620fd9fd3b3709e41cd1826df3864d31ca690bc20071ed",
+        "previous_hash": "d753067ba1d6fc16cf291240362996834b546b42fb378a5cd5d303959d197981"
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "format_version": 2,
+  "metrics_version": "v2",
+  "protocol": "evaluation/protocol/v2.md",
+  "top_k": 20,
+  "repetitions_per_condition": 3,
+  "sequential": true,
+  "domains": {
+    "internacoes-v2": {
+      "corpus": "v2",
+      "gold": "v1",
+      "prompts": "v2/internacoes"
+    },
+    "siconfi": {
+      "corpus": "siconfi-v1",
+      "gold": "siconfi-v1",
+      "prompts": "v2/siconfi"
+    }
+  },
+  "models": {
+    "qwen2.5-7b": {
+      "backend": "ollama",
+      "model": "qwen2.5:7b",
+      "endpoint": "http://localhost:11434",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 256
+      }
+    },
+    "qwen2.5-14b": {
+      "backend": "ollama",
+      "model": "qwen2.5:14b",
+      "endpoint": "http://localhost:11434",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 256
+      }
+    },
+    "granite3.3-8b": {
+      "backend": "ollama",
+      "model": "granite3.3:8b",
+      "endpoint": "http://localhost:11434",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_predict": 256
+      }
+    },
+    "claude-sonnet-5-5": {
+      "backend": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "effort": "low"
+    },
+    "claude-opus-5-5": {
+      "backend": "claude-code",
+      "model": "claude-opus-5-5",
+      "effort": "low"
+    }
+  }
+}

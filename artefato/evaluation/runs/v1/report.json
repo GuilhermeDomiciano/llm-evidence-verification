@@ -1,0 +1,72 @@
+{
+  "per_arm": {
+    "L0": {
+      "undetected_fabrication_rate": 0.027777777777777776,
+      "gold_value_delivery_rate": 0.0,
+      "undue_refusal_rate": 0.5933333333333334,
+      "appropriate_refusal_rate": 0.2,
+      "runs": 180
+    },
+    "L1": {
+      "undetected_fabrication_rate": 0.06666666666666667,
+      "gold_value_delivery_rate": 0.7333333333333333,
+      "undue_refusal_rate": 0.04,
+      "appropriate_refusal_rate": 0.1,
+      "runs": 180
+    },
+    "L2": {
+      "undetected_fabrication_rate": 0.0,
+      "gold_value_delivery_rate": 0.72,
+      "undue_refusal_rate": 0.04,
+      "appropriate_refusal_rate": 0.1,
+      "runs": 180
+    }
+  },
+  "policy_metrics": {
+    "L0": {
+      "displayed_precision": 0.842948717948718,
+      "unsupported_display_rate": 0.15705128205128205,
+      "contradicted_block_rate": 0.0,
+      "neutral_mark_rate": 0.0,
+      "contradicted_leakage": 1.0,
+      "evidence_recall": 0.0,
+      "mean_latency_ms": 13096.76009090909,
+      "median_latency_ms": 12143.591,
+      "latency_measured": 33,
+      "mean_generated_claims": 5.2,
+      "mean_displayed_claims": 5.2,
+      "mean_blocked_claims": 0
+    },
+    "L1": {
+      "displayed_precision": 0.8201892744479495,
+      "unsupported_display_rate": 0.17981072555205047,
+      "contradicted_block_rate": 0.0,
+      "neutral_mark_rate": 0.0,
+      "contradicted_leakage": 1.0,
+      "evidence_recall": 1.0,
+      "mean_latency_ms": 18739.7343030303,
+      "median_latency_ms": 17879.771,
+      "latency_measured": 33,
+      "mean_generated_claims": 5.283333333333333,
+      "mean_displayed_claims": 5.283333333333333,
+      "mean_blocked_claims": 0
+    },
+    "L2": {
+      "displayed_precision": 0.8244514106583072,
+      "unsupported_display_rate": 0.1755485893416928,
+      "contradicted_block_rate": 0.0967741935483871,
+      "neutral_mark_rate": 0.7142857142857143,
+      "contradicted_leakage": 0.9032258064516129,
+      "evidence_recall": 1.0,
+      "mean_latency_ms": 15519.455575757576,
+      "median_latency_ms": 16542.354,
+      "latency_measured": 33,
+      "mean_generated_claims": 5.416666666666667,
+      "mean_displayed_claims": 5.316666666666666,
+      "mean_blocked_claims": 0.1
+    }
+  },
+  "repetitions": 3,
+  "questions": 60,
+  "gold_sha256": "7439ce69dfa5d85a463b574fd3bb786c19f83cb1d5248e2c956997d1e0284e80"
+}

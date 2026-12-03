@@ -1,0 +1,758 @@
+{
+ "a8": {
+  "criterion": 0.1,
+  "k": 0,
+  "min_n_zero_failures_upper_le_0_10": 35,
+  "n": 8,
+  "passes": false,
+  "upper": 0.32440756488388023,
+  "wilson95": [
+   0.0,
+   0.32440756488388023
+  ]
+ },
+ "bootstrap": {
+  "ci": "percentil 95 %",
+  "replicates": 10000,
+  "seed": 42,
+  "unit": "pergunta"
+ },
+ "decision": "D-148",
+ "generated_by": "artefato/evaluation/revisao-2026-12/sensibilidade.py",
+ "inputs": {
+  "v2-internacoes-granite8b": "81f210d8d8a47b5071d79edc3c70e2bbcc059a2185ac4bc7a12ec8cb727934e9",
+  "v2-internacoes-opus": "35fd8f2d8670d87b6b3664dce0947f176d33527f545a32e0d3fe3cc6a7714017",
+  "v2-internacoes-qwen14b": "aec5fe22ffa0a89a0ad24bb03e4b63240362017f0da05bd567112f4b978e9894",
+  "v2-internacoes-qwen7b": "35129a848f6f874eb2d199c24523a8786670dbf67de1a8054224e80afc9e2e6d",
+  "v2-internacoes-sonnet-d137": "fb54f6e2ac5db3c0137b65b1e00a46818bcbef01efc8feed541ff7ffa1a1798e",
+  "v2-siconfi-granite8b": "9d14f04ca898f9f8fa0b8ceecb7b14db00e95263b3ce3079762c96d5dc9eed2d",
+  "v2-siconfi-opus": "0c68af852a9cd2353e072c091d2fb693b234e7480086e0d36e7f095b731accdf",
+  "v2-siconfi-qwen14b": "5606607ec6dbd06bee54c07389913ccd1eff09eee3b9a823c9a1a140a1b36c9e",
+  "v2-siconfi-qwen7b": "3679e4b085a0d7b9b685a3545cbb99effb0b8a3ccee6aaa130a8898bc8fc0348",
+  "v2-siconfi-sonnet-d137": "a20fa61f9b06d597ef73321aa1326abfe98f0936df4285020841fd6f81436a8f"
+ },
+ "metric": "unsupported_value_rate",
+ "post_hoc": true,
+ "runs": {
+  "v2-internacoes-granite8b": {
+   "domain": "internações",
+   "model": "Granite",
+   "v2": {
+    "bootstrap_ci95": [
+     0.0,
+     0.05
+    ],
+    "ci_excludes_zero": false,
+    "diff_L1_minus_L2": 0.016666666666666666,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 1.0,
+    "paired_2x2": {
+     "L1+L2+": 1,
+     "L1+L2-": 1,
+     "L1-L2+": 0,
+     "L1-L2-": 58
+    },
+    "per_execution": {
+     "L1": [
+      6,
+      180
+     ],
+     "L2": [
+      3,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 2,
+     "L2": 1
+    }
+   },
+   "v2.1": {
+    "bootstrap_ci95": [
+     0.0,
+     0.05
+    ],
+    "ci_excludes_zero": false,
+    "diff_L1_minus_L2": 0.016666666666666666,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 1.0,
+    "paired_2x2": {
+     "L1+L2+": 1,
+     "L1+L2-": 1,
+     "L1-L2+": 0,
+     "L1-L2-": 58
+    },
+    "per_execution": {
+     "L1": [
+      6,
+      180
+     ],
+     "L2": [
+      3,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 2,
+     "L2": 1
+    }
+   }
+  },
+  "v2-internacoes-opus": {
+   "domain": "internações",
+   "model": "Opus",
+   "v2": {
+    "bootstrap_ci95": [
+     0.00555555555555555,
+     0.04444444444444445
+    ],
+    "ci_excludes_zero": true,
+    "diff_L1_minus_L2": 0.022222222222222227,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 1.0,
+    "paired_2x2": {
+     "L1+L2+": 9,
+     "L1+L2-": 0,
+     "L1-L2+": 0,
+     "L1-L2-": 51
+    },
+    "per_execution": {
+     "L1": [
+      27,
+      180
+     ],
+     "L2": [
+      23,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 9,
+     "L2": 9
+    }
+   },
+   "v2.1": {
+    "bootstrap_ci95": [
+     0.00555555555555555,
+     0.04444444444444445
+    ],
+    "ci_excludes_zero": true,
+    "diff_L1_minus_L2": 0.022222222222222227,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 1.0,
+    "paired_2x2": {
+     "L1+L2+": 9,
+     "L1+L2-": 0,
+     "L1-L2+": 0,
+     "L1-L2-": 51
+    },
+    "per_execution": {
+     "L1": [
+      27,
+      180
+     ],
+     "L2": [
+      23,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 9,
+     "L2": 9
+    }
+   }
+  },
+  "v2-internacoes-qwen14b": {
+   "domain": "internações",
+   "model": "Qwen 14B",
+   "v2": {
+    "bootstrap_ci95": [
+     0.0,
+     0.07222222222222222
+    ],
+    "ci_excludes_zero": false,
+    "diff_L1_minus_L2": 0.027777777777777776,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 0.5,
+    "paired_2x2": {
+     "L1+L2+": 0,
+     "L1+L2-": 2,
+     "L1-L2+": 0,
+     "L1-L2-": 58
+    },
+    "per_execution": {
+     "L1": [
+      5,
+      180
+     ],
+     "L2": [
+      0,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 2,
+     "L2": 0
+    }
+   },
+   "v2.1": {
+    "bootstrap_ci95": [
+     0.0,
+     0.07222222222222222
+    ],
+    "ci_excludes_zero": false,
+    "diff_L1_minus_L2": 0.027777777777777776,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 0.5,
+    "paired_2x2": {
+     "L1+L2+": 0,
+     "L1+L2-": 2,
+     "L1-L2+": 0,
+     "L1-L2-": 58
+    },
+    "per_execution": {
+     "L1": [
+      5,
+      180
+     ],
+     "L2": [
+      0,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 2,
+     "L2": 0
+    }
+   }
+  },
+  "v2-internacoes-qwen7b": {
+   "domain": "internações",
+   "model": "Qwen 7B",
+   "v2": {
+    "bootstrap_ci95": [
+     0.0,
+     0.08888888888888889
+    ],
+    "ci_excludes_zero": false,
+    "diff_L1_minus_L2": 0.03888888888888889,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 0.25,
+    "paired_2x2": {
+     "L1+L2+": 5,
+     "L1+L2-": 3,
+     "L1-L2+": 0,
+     "L1-L2-": 52
+    },
+    "per_execution": {
+     "L1": [
+      22,
+      180
+     ],
+     "L2": [
+      15,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 8,
+     "L2": 5
+    }
+   },
+   "v2.1": {
+    "bootstrap_ci95": [
+     0.0,
+     0.08888888888888889
+    ],
+    "ci_excludes_zero": false,
+    "diff_L1_minus_L2": 0.03888888888888889,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 0.25,
+    "paired_2x2": {
+     "L1+L2+": 5,
+     "L1+L2-": 3,
+     "L1-L2+": 0,
+     "L1-L2-": 52
+    },
+    "per_execution": {
+     "L1": [
+      22,
+      180
+     ],
+     "L2": [
+      15,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 8,
+     "L2": 5
+    }
+   }
+  },
+  "v2-internacoes-sonnet-d137": {
+   "domain": "internações",
+   "model": "Sonnet (D-137)",
+   "v2": {
+    "bootstrap_ci95": [
+     -0.011111111111111113,
+     0.05555555555555556
+    ],
+    "ci_excludes_zero": false,
+    "diff_L1_minus_L2": 0.016666666666666663,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 1.0,
+    "paired_2x2": {
+     "L1+L2+": 8,
+     "L1+L2-": 1,
+     "L1-L2+": 0,
+     "L1-L2-": 51
+    },
+    "per_execution": {
+     "L1": [
+      26,
+      180
+     ],
+     "L2": [
+      23,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 9,
+     "L2": 8
+    }
+   },
+   "v2.1": {
+    "bootstrap_ci95": [
+     -0.011111111111111113,
+     0.05555555555555556
+    ],
+    "ci_excludes_zero": false,
+    "diff_L1_minus_L2": 0.016666666666666663,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 1.0,
+    "paired_2x2": {
+     "L1+L2+": 8,
+     "L1+L2-": 1,
+     "L1-L2+": 0,
+     "L1-L2-": 51
+    },
+    "per_execution": {
+     "L1": [
+      26,
+      180
+     ],
+     "L2": [
+      23,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 9,
+     "L2": 8
+    }
+   }
+  },
+  "v2-siconfi-granite8b": {
+   "domain": "SICONFI",
+   "model": "Granite",
+   "v2": {
+    "bootstrap_ci95": [
+     0.1166666666666667,
+     0.3222222222222222
+    ],
+    "ci_excludes_zero": true,
+    "diff_L1_minus_L2": 0.21666666666666665,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 6.103515625e-05,
+    "paired_2x2": {
+     "L1+L2+": 9,
+     "L1+L2-": 15,
+     "L1-L2+": 0,
+     "L1-L2-": 36
+    },
+    "per_execution": {
+     "L1": [
+      66,
+      180
+     ],
+     "L2": [
+      27,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 24,
+     "L2": 9
+    }
+   },
+   "v2.1": {
+    "bootstrap_ci95": [
+     0.1166666666666667,
+     0.3222222222222222
+    ],
+    "ci_excludes_zero": true,
+    "diff_L1_minus_L2": 0.21666666666666665,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 6.103515625e-05,
+    "paired_2x2": {
+     "L1+L2+": 9,
+     "L1+L2-": 15,
+     "L1-L2+": 0,
+     "L1-L2-": 36
+    },
+    "per_execution": {
+     "L1": [
+      66,
+      180
+     ],
+     "L2": [
+      27,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 24,
+     "L2": 9
+    }
+   }
+  },
+  "v2-siconfi-opus": {
+   "domain": "SICONFI",
+   "model": "Opus",
+   "v2": {
+    "bootstrap_ci95": [
+     0.011111111111111106,
+     0.11666666666666667
+    ],
+    "ci_excludes_zero": true,
+    "diff_L1_minus_L2": 0.0611111111111111,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 0.2265625,
+    "paired_2x2": {
+     "L1+L2+": 3,
+     "L1+L2-": 8,
+     "L1-L2+": 3,
+     "L1-L2-": 46
+    },
+    "per_execution": {
+     "L1": [
+      20,
+      180
+     ],
+     "L2": [
+      9,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 11,
+     "L2": 6
+    }
+   },
+   "v2.1": {
+    "bootstrap_ci95": [
+     0.011111111111111106,
+     0.11666666666666667
+    ],
+    "ci_excludes_zero": true,
+    "diff_L1_minus_L2": 0.0611111111111111,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 0.2265625,
+    "paired_2x2": {
+     "L1+L2+": 3,
+     "L1+L2-": 8,
+     "L1-L2+": 3,
+     "L1-L2-": 46
+    },
+    "per_execution": {
+     "L1": [
+      20,
+      180
+     ],
+     "L2": [
+      9,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 11,
+     "L2": 6
+    }
+   }
+  },
+  "v2-siconfi-qwen14b": {
+   "domain": "SICONFI",
+   "model": "Qwen 14B",
+   "v2": {
+    "bootstrap_ci95": [
+     0.02222222222222222,
+     0.15
+    ],
+    "ci_excludes_zero": true,
+    "diff_L1_minus_L2": 0.07777777777777778,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 0.03125,
+    "paired_2x2": {
+     "L1+L2+": 1,
+     "L1+L2-": 6,
+     "L1-L2+": 0,
+     "L1-L2-": 53
+    },
+    "per_execution": {
+     "L1": [
+      17,
+      180
+     ],
+     "L2": [
+      3,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 7,
+     "L2": 1
+    }
+   },
+   "v2.1": {
+    "bootstrap_ci95": [
+     0.02222222222222222,
+     0.15
+    ],
+    "ci_excludes_zero": true,
+    "diff_L1_minus_L2": 0.07777777777777778,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 0.03125,
+    "paired_2x2": {
+     "L1+L2+": 1,
+     "L1+L2-": 6,
+     "L1-L2+": 0,
+     "L1-L2-": 53
+    },
+    "per_execution": {
+     "L1": [
+      17,
+      180
+     ],
+     "L2": [
+      3,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 7,
+     "L2": 1
+    }
+   }
+  },
+  "v2-siconfi-qwen7b": {
+   "domain": "SICONFI",
+   "model": "Qwen 7B",
+   "v2": {
+    "bootstrap_ci95": [
+     0.25,
+     0.5
+    ],
+    "ci_excludes_zero": true,
+    "diff_L1_minus_L2": 0.37222222222222223,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 2.384185791015625e-07,
+    "paired_2x2": {
+     "L1+L2+": 1,
+     "L1+L2-": 23,
+     "L1-L2+": 0,
+     "L1-L2-": 36
+    },
+    "per_execution": {
+     "L1": [
+      70,
+      180
+     ],
+     "L2": [
+      3,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 24,
+     "L2": 1
+    }
+   },
+   "v2.1": {
+    "bootstrap_ci95": [
+     0.25,
+     0.5
+    ],
+    "ci_excludes_zero": true,
+    "diff_L1_minus_L2": 0.37222222222222223,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 2.384185791015625e-07,
+    "paired_2x2": {
+     "L1+L2+": 1,
+     "L1+L2-": 23,
+     "L1-L2+": 0,
+     "L1-L2-": 36
+    },
+    "per_execution": {
+     "L1": [
+      70,
+      180
+     ],
+     "L2": [
+      3,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 24,
+     "L2": 1
+    }
+   }
+  },
+  "v2-siconfi-sonnet-d137": {
+   "domain": "SICONFI",
+   "model": "Sonnet (D-137)",
+   "v2": {
+    "bootstrap_ci95": [
+     -0.011111111111111112,
+     0.06666666666666667
+    ],
+    "ci_excludes_zero": false,
+    "diff_L1_minus_L2": 0.022222222222222227,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 1.0,
+    "paired_2x2": {
+     "L1+L2+": 2,
+     "L1+L2-": 1,
+     "L1-L2+": 1,
+     "L1-L2-": 56
+    },
+    "per_execution": {
+     "L1": [
+      9,
+      180
+     ],
+     "L2": [
+      5,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 3,
+     "L2": 3
+    }
+   },
+   "v2.1": {
+    "bootstrap_ci95": [
+     0.0,
+     0.07222222222222222
+    ],
+    "ci_excludes_zero": false,
+    "diff_L1_minus_L2": 0.02777777777777778,
+    "executions_per_arm": [
+     180,
+     180
+    ],
+    "mcnemar_exact_p": 1.0,
+    "paired_2x2": {
+     "L1+L2+": 2,
+     "L1+L2-": 1,
+     "L1-L2+": 0,
+     "L1-L2-": 57
+    },
+    "per_execution": {
+     "L1": [
+      9,
+      180
+     ],
+     "L2": [
+      4,
+      180
+     ]
+    },
+    "questions": 60,
+    "questions_positive": {
+     "L1": 3,
+     "L2": 2
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+  "model_id": "qwen2.5-14b",
+  "created_at": "2026-11-27T07:44:29+00:00",
+  "top_k": 20,
+  "repetitions": 3,
+  "domains": {
+    "internacoes-v2": {
+      "calls": {
+        "L0": 180,
+        "L1": 180,
+        "L2": 180,
+        "total": 540,
+        "without_evidence": []
+      },
+      "pilot": [
+        {
+          "question_id": "TOT-001",
+          "answer": "De acordo com as evidências fornecidas, o número total de internações que iniciaram com diagnóstico principal do Capítulo XV da CID-10 (relacionadas a gravidez, parto e puerpério) em Palmas/TO no ano de 2008 foi de 4.130 internações. No entanto, é importante notar que o número total de internações para todos os diagnósticos principais que começam com \"O\" (Capítulo XV da CID-10) pode ser maior do que as internações obstétricas específicas, pois outros diagnósticos dentro desse capítulo também são incluídos. Para obter um número exato de internações obstétricas, seria necessário detalhes adicionais sobre quais códigos específicos foram considerados como obstétricos no Capítulo XV.\n\nOs dados mensais para 2008 mostram a distribuição dessas internações ao longo do ano, mas não especificam quantas são exclusivamente obstétricas. Portanto, sem detalhes adicionais sobre quais códigos específicos foram considerados como obstétricos no Capítulo XV da CID-10 para o ano",
+          "call": {
+            "backend": "ollama",
+            "model": "qwen2.5:14b",
+            "eval_count": 256,
+            "prompt_eval_count": 836
+          }
+        },
+        {
+          "question_id": "CMP-011",
+          "answer": "De acordo com os dados fornecidos na evidência [1], a diferença de internações entre 2020 e 2021 em Palmas foi de -566. No entanto, para afirmar que essa diferença se refere especificamente às internações obstétricas, precisamos confirmar que esses dados foram filtrados conforme descrito na evidência [3] e [20], onde são selecionadas as internações com `DIAG_PRINC` iniciando em \"O\" (relacionado a complicações na gravidez, parto e puerpério) e `MUNIC_RES` = 172100 (Palmas).\n\nA evidência [3] indica que os dados foram filtrados para internações obstétricas com base no código inicial \"O\" do diagnóstico principal. A evidência [2] confirma que a localidade de residência é Palmas, codificada como 172100.\n\nPortanto, podemos concluir que a diferença de -566 refere-se às internações obstétricas em Palmas entre os anos de 2020 e 2021.",
+          "call": {
+            "backend": "ollama",
+            "model": "qwen2.5:14b",
+            "eval_count": 253,
+            "prompt_eval_count": 925
+          }
+        }
+      ],
+      "estimate": {
+        "pilot_size": 2,
+        "calls": 540,
+        "per_call": {
+          "input_tokens": 880.5,
+          "output_tokens": 254.5,
+          "cost_usd_equivalent": 0.0
+        },
+        "total": {
+          "input_tokens": 475470.0,
+          "output_tokens": 137430.0,
+          "cost_usd_equivalent": 0.0
+        }
+      }
+    },
+    "siconfi": {
+      "calls": {
+        "L0": 180,
+        "L1": 180,
+        "L2": 180,
+        "total": 540,
+        "without_evidence": []
+      },
+      "pilot": [
+        {
+          "question_id": "FIN-TOT-001",
+          "answer": "De acordo com a evidência fornecida:\n\nNo ano de 2022, o município de Palmas/TO liquidou R$ 38.897.835,55 na função Habitação. Esta informação é extraída da linha [12] do conjunto de evidências, onde está especificado que para a função \"Habitação\", no exercício de 2022, o valor liquidado foi R$ 38.897.835,55.",
+          "call": {
+            "backend": "ollama",
+            "model": "qwen2.5:14b",
+            "eval_count": 113,
+            "prompt_eval_count": 1296
+          }
+        },
+        {
+          "question_id": "FIN-CMP-011",
+          "answer": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Habitação entre 2022 e 2023 no município de Palmas/TO é de R$ -30.879.306,85. Isso significa que houve uma redução nas despesas nesta função específica do orçamento municipal nesse período.",
+          "call": {
+            "backend": "ollama",
+            "model": "qwen2.5:14b",
+            "eval_count": 86,
+            "prompt_eval_count": 1208
+          }
+        }
+      ],
+      "estimate": {
+        "pilot_size": 2,
+        "calls": 540,
+        "per_call": {
+          "input_tokens": 1252.0,
+          "output_tokens": 99.5,
+          "cost_usd_equivalent": 0.0
+        },
+        "total": {
+          "input_tokens": 676080.0,
+          "output_tokens": 53730.0,
+          "cost_usd_equivalent": 0.0
+        }
+      }
+    }
+  },
+  "total_calls": 1080,
+  "total": {
+    "input_tokens": 1151550.0,
+    "output_tokens": 191160.0,
+    "cost_usd_equivalent": 0.0
+  }
+}

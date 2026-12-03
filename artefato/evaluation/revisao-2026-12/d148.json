@@ -1,0 +1,1792 @@
+{
+  "v2-internacoes-qwen7b-d148": {
+    "source": "v2-internacoes-qwen7b",
+    "before": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.12222222222222222,
+          "unsupported_incorrect_rate": 0.10555555555555556,
+          "gold_value_delivery_rate": 0.6866666666666666,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.08333333333333333,
+          "unsupported_incorrect_rate": 0.08333333333333333,
+          "gold_value_delivery_rate": 0.68,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 6,
+          "retained_correct_claims": 3
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.12222222222222222,
+          "unsupported_incorrect_rate": 0.10555555555555556,
+          "gold_value_delivery_rate": 0.6866666666666666,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.08333333333333333,
+          "unsupported_incorrect_rate": 0.08333333333333333,
+          "gold_value_delivery_rate": 0.68,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 6,
+          "retained_correct_claims": 3
+        }
+      }
+    },
+    "metric_only": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.12222222222222222,
+          "unsupported_incorrect_rate": 0.10555555555555556,
+          "gold_value_delivery_rate": 0.6866666666666666,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.08333333333333333,
+          "unsupported_incorrect_rate": 0.08333333333333333,
+          "gold_value_delivery_rate": 0.68,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 6,
+          "retained_correct_claims": 3
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.12222222222222222,
+          "unsupported_incorrect_rate": 0.10555555555555556,
+          "gold_value_delivery_rate": 0.6866666666666666,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.08333333333333333,
+          "unsupported_incorrect_rate": 0.08333333333333333,
+          "gold_value_delivery_rate": 0.68,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 6,
+          "retained_correct_claims": 3
+        }
+      }
+    },
+    "after": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.12222222222222222,
+          "unsupported_incorrect_rate": 0.10555555555555556,
+          "gold_value_delivery_rate": 0.6866666666666666,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.06666666666666667,
+          "unsupported_incorrect_rate": 0.06666666666666667,
+          "gold_value_delivery_rate": 0.68,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 18,
+          "retained_correct_claims": 6
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.12222222222222222,
+          "unsupported_incorrect_rate": 0.10555555555555556,
+          "gold_value_delivery_rate": 0.6866666666666666,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.06666666666666667,
+          "unsupported_incorrect_rate": 0.06666666666666667,
+          "gold_value_delivery_rate": 0.68,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 18,
+          "retained_correct_claims": 6
+        }
+      }
+    },
+    "sentences": {
+      "raw_answers_differ": 0,
+      "retrieval_differs": 0,
+      "l2_split_differs": 0,
+      "l1_answers_with_foreign_values": 0,
+      "l2_answers_with_foreign_values": 0,
+      "l2_sentences_with_wrong_arithmetic": 12,
+      "l2_sentences_changed": {
+        "A5": 12
+      },
+      "transitions": {
+        "marcada -> retida (A5)": 12
+      },
+      "examples": [
+        {
+          "run_id": "AGE-002-L2-1",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "72 + 88 + 75 + 77 + 96 + 72 + 91 + 78 + 78 + 68 + 70 = 843"
+        },
+        {
+          "run_id": "AGE-002-L2-2",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "72 + 88 + 75 + 77 + 96 + 72 + 91 + 78 + 78 + 68 + 70 = 843"
+        },
+        {
+          "run_id": "AGE-002-L2-3",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "72 + 88 + 75 + 77 + 96 + 72 + 91 + 78 + 78 + 68 + 70 = 843"
+        },
+        {
+          "run_id": "AGE-003-L2-1",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "106 + 120 + 119 + 135 + 136 + 118 + 74 + 99 + 126 + 134 + 104 = 1268"
+        },
+        {
+          "run_id": "AGE-003-L2-2",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "106 + 120 + 119 + 135 + 136 + 118 + 74 + 99 + 126 + 134 + 104 = 1268"
+        },
+        {
+          "run_id": "AGE-003-L2-3",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "106 + 120 + 119 + 135 + 136 + 118 + 74 + 99 + 126 + 134 + 104 = 1268"
+        },
+        {
+          "run_id": "AGE-005-L2-1",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "81 + 76 + 66 + 62 + 68 + 55 + 68 + 56 + 44 + 70 + 67 = 719 internações"
+        },
+        {
+          "run_id": "AGE-005-L2-2",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "81 + 76 + 66 + 62 + 68 + 55 + 68 + 56 + 44 + 70 + 67 = 719 internações"
+        },
+        {
+          "run_id": "AGE-005-L2-3",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "81 + 76 + 66 + 62 + 68 + 55 + 68 + 56 + 44 + 70 + 67 = 719 internações"
+        },
+        {
+          "run_id": "AGE-013-L2-1",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "88 + 83 + 68 + 92 + 80 + 77 + 39 + 30 + 66 + 71 + 65 = 719"
+        },
+        {
+          "run_id": "AGE-013-L2-2",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "88 + 83 + 68 + 92 + 80 + 77 + 39 + 30 + 66 + 71 + 65 = 719"
+        },
+        {
+          "run_id": "AGE-013-L2-3",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "88 + 83 + 68 + 92 + 80 + 77 + 39 + 30 + 66 + 71 + 65 = 719"
+        }
+      ]
+    }
+  },
+  "v2-siconfi-qwen7b-d148": {
+    "source": "v2-siconfi-qwen7b",
+    "before": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.3888888888888889,
+          "unsupported_incorrect_rate": 0.3388888888888889,
+          "gold_value_delivery_rate": 0.6666666666666666,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.66,
+          "undue_refusal_rate": 0.24,
+          "retained_claims": 102,
+          "retained_correct_claims": 12
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.3888888888888889,
+          "unsupported_incorrect_rate": 0.3388888888888889,
+          "gold_value_delivery_rate": 0.6666666666666666,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.66,
+          "undue_refusal_rate": 0.24,
+          "retained_claims": 102,
+          "retained_correct_claims": 12
+        }
+      }
+    },
+    "metric_only": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.16666666666666666,
+          "unsupported_incorrect_rate": 0.11666666666666667,
+          "gold_value_delivery_rate": 0.84,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.66,
+          "undue_refusal_rate": 0.24,
+          "retained_claims": 102,
+          "retained_correct_claims": 66
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.16666666666666666,
+          "unsupported_incorrect_rate": 0.11666666666666667,
+          "gold_value_delivery_rate": 0.84,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.66,
+          "undue_refusal_rate": 0.24,
+          "retained_claims": 102,
+          "retained_correct_claims": 66
+        }
+      }
+    },
+    "after": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.16666666666666666,
+          "unsupported_incorrect_rate": 0.11666666666666667,
+          "gold_value_delivery_rate": 0.84,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.84,
+          "undue_refusal_rate": 0.06,
+          "retained_claims": 48,
+          "retained_correct_claims": 12
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.16666666666666666,
+          "unsupported_incorrect_rate": 0.11666666666666667,
+          "gold_value_delivery_rate": 0.84,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.84,
+          "undue_refusal_rate": 0.06,
+          "retained_claims": 48,
+          "retained_correct_claims": 12
+        }
+      }
+    },
+    "sentences": {
+      "raw_answers_differ": 0,
+      "retrieval_differs": 0,
+      "l2_split_differs": 0,
+      "l1_answers_with_foreign_values": 51,
+      "l2_answers_with_foreign_values": 51,
+      "l2_sentences_with_wrong_arithmetic": 0,
+      "l2_sentences_changed": {
+        "A4": 54
+      },
+      "transitions": {
+        "retida -> verificada (A4)": 54
+      },
+      "examples": [
+        {
+          "run_id": "FIN-TOT-001-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "De acordo com a evidência fornecida no arquivo `despesa_funcao_anual.csv`, o valor liquidado para a função Habitação no exercício de 2022 foi de R$ 38,897.835,55."
+        },
+        {
+          "run_id": "FIN-TOT-001-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "De acordo com a evidência fornecida no arquivo `despesa_funcao_anual.csv`, o valor liquidado para a função Habitação no exercício de 2022 foi de R$ 38,897.835,55."
+        },
+        {
+          "run_id": "FIN-TOT-001-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "De acordo com a evidência fornecida no arquivo `despesa_funcao_anual.csv`, o valor liquidado para a função Habitação no exercício de 2022 foi de R$ 38,897.835,55."
+        },
+        {
+          "run_id": "FIN-CMP-001-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Saúde entre os exercícios de 2023 e 2025 no município de Palmas/TO (código IBGE 1721000) foi de R$ 57,828.865,13, conforme indicado nos dados fornecidos na tabela `despesa_funcao_anual.csv`."
+        },
+        {
+          "run_id": "FIN-CMP-001-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Saúde entre os exercícios de 2023 e 2025 no município de Palmas/TO (código IBGE 1721000) foi de R$ 57,828.865,13, conforme indicado nos dados fornecidos na tabela `despesa_funcao_anual.csv`."
+        },
+        {
+          "run_id": "FIN-CMP-001-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Saúde entre os exercícios de 2023 e 2025 no município de Palmas/TO (código IBGE 1721000) foi de R$ 57,828.865,13, conforme indicado nos dados fornecidos na tabela `despesa_funcao_anual.csv`."
+        },
+        {
+          "run_id": "FIN-CMP-007-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Agricultura entre 2021 e 2023 em Palmas/TO é de R$ 11,039.550,69."
+        },
+        {
+          "run_id": "FIN-CMP-007-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "Esta conclusão é baseada nos dados fornecidos no arquivo `despesa_funcao_anual.csv`, onde a diferença liquidada para o exercício inicial 2021 e final 2023 na função Agricultura é de R$ 11,039.550,69 (ver evidência [3])."
+        },
+        {
+          "run_id": "FIN-CMP-007-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Agricultura entre 2021 e 2023 em Palmas/TO é de R$ 11,039.550,69."
+        },
+        {
+          "run_id": "FIN-CMP-007-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "Esta conclusão é baseada nos dados fornecidos no arquivo `despesa_funcao_anual.csv`, onde a diferença liquidada para o exercício inicial 2021 e final 2023 na função Agricultura é de R$ 11,039.550,69 (ver evidência [3])."
+        },
+        {
+          "run_id": "FIN-CMP-007-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Agricultura entre 2021 e 2023 em Palmas/TO é de R$ 11,039.550,69."
+        },
+        {
+          "run_id": "FIN-CMP-007-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "Esta conclusão é baseada nos dados fornecidos no arquivo `despesa_funcao_anual.csv`, onde a diferença liquidada para o exercício inicial 2021 e final 2023 na função Agricultura é de R$ 11,039.550,69 (ver evidência [3])."
+        },
+        {
+          "run_id": "FIN-CMP-008-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Administração entre 2019 e 2024 em Palmas/TO é de R$ 49,023.045,63."
+        },
+        {
+          "run_id": "FIN-CMP-008-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "- A despesa liquidada na função Administração para o exercício inicial 2019 e final 2024 é de R$ 49,023.045,63 (evidência [3]).\n- Não há dados específicos sobre a despesa liquidada em 2019 separadamente, mas os dados disponíveis para períodos envolvendo 2019 indicam que a diferença entre 2017 e 2024 é de R$ 76.107.620,59 (evidência [4]), o que inclui outros anos além do 2019."
+        },
+        {
+          "run_id": "FIN-CMP-008-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Administração entre 2019 e 2024 em Palmas/TO é de R$ 49,023.045,63."
+        },
+        {
+          "run_id": "FIN-CMP-008-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "- A despesa liquidada na função Administração para o exercício inicial 2019 e final 2024 é de R$ 49,023.045,63 (evidência [3]).\n- Não há dados específicos sobre a despesa liquidada em 2019 separadamente, mas os dados disponíveis para períodos envolvendo 2019 indicam que a diferença entre 2017 e 2024 é de R$ 76.107.620,59 (evidência [4]), o que inclui outros anos além do 2019."
+        },
+        {
+          "run_id": "FIN-CMP-008-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Administração entre 2019 e 2024 em Palmas/TO é de R$ 49,023.045,63."
+        },
+        {
+          "run_id": "FIN-CMP-008-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "- A despesa liquidada na função Administração para o exercício inicial 2019 e final 2024 é de R$ 49,023.045,63 (evidência [3]).\n- Não há dados específicos sobre a despesa liquidada em 2019 separadamente, mas os dados disponíveis para períodos envolvendo 2019 indicam que a diferença entre 2017 e 2024 é de R$ 76.107.620,59 (evidência [4]), o que inclui outros anos além do 2019."
+        },
+        {
+          "run_id": "FIN-CMP-009-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Encargos Especiais entre 2019 e 2025 em Palmas/TO é de R$ 47,656,299,68."
+        },
+        {
+          "run_id": "FIN-CMP-009-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Encargos Especiais entre 2019 e 2025 em Palmas/TO é de R$ 47,656,299,68."
+        },
+        {
+          "run_id": "FIN-CMP-009-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Encargos Especiais entre 2019 e 2025 em Palmas/TO é de R$ 47,656,299,68."
+        },
+        {
+          "run_id": "FIN-CMP-010-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Comunicações entre 2020 e 2022 no município de Palmas/TO foi de R$ 6,516.080,70."
+        },
+        {
+          "run_id": "FIN-CMP-010-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "Esta conclusão é baseada nos dados fornecidos em [3], que indica a diferença de liquidado para o período de 2020 a 2022 como R$ 6,516.080,70."
+        },
+        {
+          "run_id": "FIN-CMP-010-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Comunicações entre 2020 e 2022 no município de Palmas/TO foi de R$ 6,516.080,70."
+        },
+        {
+          "run_id": "FIN-CMP-010-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "Esta conclusão é baseada nos dados fornecidos em [3], que indica a diferença de liquidado para o período de 2020 a 2022 como R$ 6,516.080,70."
+        },
+        {
+          "run_id": "FIN-CMP-010-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Comunicações entre 2020 e 2022 no município de Palmas/TO foi de R$ 6,516.080,70."
+        },
+        {
+          "run_id": "FIN-CMP-010-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "Esta conclusão é baseada nos dados fornecidos em [3], que indica a diferença de liquidado para o período de 2020 a 2022 como R$ 6,516.080,70."
+        },
+        {
+          "run_id": "FIN-CMP-013-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Assistência Social entre 2017 e 2023 em Palmas/TO foi de R$ 5,569.656,21."
+        },
+        {
+          "run_id": "FIN-CMP-013-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Assistência Social entre 2017 e 2023 em Palmas/TO foi de R$ 5,569.656,21."
+        },
+        {
+          "run_id": "FIN-CMP-013-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Assistência Social entre 2017 e 2023 em Palmas/TO foi de R$ 5,569.656,21."
+        },
+        {
+          "run_id": "FIN-CMP-015-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Saneamento entre 2018 e 2020 em Palmas/TO foi de R$ 9,187.613,76."
+        },
+        {
+          "run_id": "FIN-CMP-015-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Saneamento entre 2018 e 2020 em Palmas/TO foi de R$ 9,187.613,76."
+        },
+        {
+          "run_id": "FIN-CMP-015-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A diferença da despesa liquidada na função Saneamento entre 2018 e 2020 em Palmas/TO foi de R$ 9,187.613,76."
+        },
+        {
+          "run_id": "FIN-COM-002-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A despesa empenhada da função Legislativa em 2024 em Palmas/TO foi de R$ 60,623,029,59."
+        },
+        {
+          "run_id": "FIN-COM-002-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A despesa empenhada da função Legislativa em 2024 em Palmas/TO foi de R$ 60,623,029,59."
+        },
+        {
+          "run_id": "FIN-COM-002-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A despesa empenhada da função Legislativa em 2024 em Palmas/TO foi de R$ 60,623,029,59."
+        },
+        {
+          "run_id": "FIN-COM-004-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "De acordo com as evidências fornecidas, a despesa empenhada na função Desporto e Lazer em 2025 no município de Palmas/TO foi de R$7,816.135,32."
+        },
+        {
+          "run_id": "FIN-COM-004-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "Esta informação pode ser extraída diretamente do arquivo `despesa_funcao_anual.csv`, onde o registro para 2025 na função \"Desporto e Lazer\" apresenta o campo `empenhado` com o valor de R$7,816.135,32."
+        },
+        {
+          "run_id": "FIN-COM-004-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "De acordo com as evidências fornecidas, a despesa empenhada na função Desporto e Lazer em 2025 no município de Palmas/TO foi de R$7,816.135,32."
+        },
+        {
+          "run_id": "FIN-COM-004-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "Esta informação pode ser extraída diretamente do arquivo `despesa_funcao_anual.csv`, onde o registro para 2025 na função \"Desporto e Lazer\" apresenta o campo `empenhado` com o valor de R$7,816.135,32."
+        },
+        {
+          "run_id": "FIN-COM-004-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "De acordo com as evidências fornecidas, a despesa empenhada na função Desporto e Lazer em 2025 no município de Palmas/TO foi de R$7,816.135,32."
+        },
+        {
+          "run_id": "FIN-COM-004-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "Esta informação pode ser extraída diretamente do arquivo `despesa_funcao_anual.csv`, onde o registro para 2025 na função \"Desporto e Lazer\" apresenta o campo `empenhado` com o valor de R$7,816.135,32."
+        },
+        {
+          "run_id": "FIN-COM-006-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A despesa empenhada da função Legislativa em 2025 em Palmas/TO foi de R$68,431,111,81."
+        },
+        {
+          "run_id": "FIN-COM-006-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A despesa empenhada da função Legislativa em 2025 em Palmas/TO foi de R$68,431,111,81."
+        },
+        {
+          "run_id": "FIN-COM-006-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A despesa empenhada da função Legislativa em 2025 em Palmas/TO foi de R$68,431,111,81."
+        },
+        {
+          "run_id": "FIN-COM-007-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "Com base nas evidências fornecidas, a despesa empenhada na função \"Trabalho\" em 2022 no município de Palmas/TO foi de R$1,593.454,01."
+        },
+        {
+          "run_id": "FIN-COM-007-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "Com base nas evidências fornecidas, a despesa empenhada na função \"Trabalho\" em 2022 no município de Palmas/TO foi de R$1,593.454,01."
+        },
+        {
+          "run_id": "FIN-COM-007-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "Com base nas evidências fornecidas, a despesa empenhada na função \"Trabalho\" em 2022 no município de Palmas/TO foi de R$1,593.454,01."
+        },
+        {
+          "run_id": "FIN-COM-010-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "De acordo com as evidências fornecidas, a despesa empenhada na função \"Trabalho\" em 2024 no município de Palmas/TO foi de R$1,885.261,56."
+        },
+        {
+          "run_id": "FIN-COM-010-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "De acordo com as evidências fornecidas, a despesa empenhada na função \"Trabalho\" em 2024 no município de Palmas/TO foi de R$1,885.261,56."
+        },
+        {
+          "run_id": "FIN-COM-010-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "De acordo com as evidências fornecidas, a despesa empenhada na função \"Trabalho\" em 2024 no município de Palmas/TO foi de R$1,885.261,56."
+        },
+        {
+          "run_id": "FIN-COM-014-L2-1",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A despesa empenhada da função Legislativa em 2021 em Palmas/TO foi de R$ 35,848,326,91."
+        },
+        {
+          "run_id": "FIN-COM-014-L2-2",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A despesa empenhada da função Legislativa em 2021 em Palmas/TO foi de R$ 35,848,326,91."
+        },
+        {
+          "run_id": "FIN-COM-014-L2-3",
+          "cause": "A4",
+          "from": "retida",
+          "to": "verificada",
+          "text": "A despesa empenhada da função Legislativa em 2021 em Palmas/TO foi de R$ 35,848,326,91."
+        }
+      ]
+    }
+  },
+  "v2-internacoes-sonnet-d148": {
+    "source": "v2-internacoes-sonnet-d137",
+    "before": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.14444444444444443,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.12777777777777777,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 8,
+          "retained_correct_claims": 5
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.14444444444444443,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.12777777777777777,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 8,
+          "retained_correct_claims": 5
+        }
+      }
+    },
+    "metric_only": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.14444444444444443,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.12777777777777777,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 8,
+          "retained_correct_claims": 5
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.14444444444444443,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.12777777777777777,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 8,
+          "retained_correct_claims": 5
+        }
+      }
+    },
+    "after": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.14444444444444443,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.12777777777777777,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 9,
+          "retained_correct_claims": 6
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.14444444444444443,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.12777777777777777,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 9,
+          "retained_correct_claims": 6
+        }
+      }
+    },
+    "sentences": {
+      "raw_answers_differ": 0,
+      "retrieval_differs": 0,
+      "l2_split_differs": 0,
+      "l1_answers_with_foreign_values": 0,
+      "l2_answers_with_foreign_values": 0,
+      "l2_sentences_with_wrong_arithmetic": 1,
+      "l2_sentences_changed": {
+        "A5": 1
+      },
+      "transitions": {
+        "marcada -> retida (A5)": 1
+      },
+      "examples": [
+        {
+          "run_id": "AGE-001-L2-1",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "Isso dá 2+4+1+5+1+3+7+3+2+4+2 = 33 para os meses de janeiro a novembro."
+        }
+      ]
+    }
+  },
+  "v2-siconfi-sonnet-d148": {
+    "source": "v2-siconfi-sonnet-d137",
+    "before": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.05,
+          "unsupported_incorrect_rate": 0.005555555555555556,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.027777777777777776,
+          "unsupported_incorrect_rate": 0.005555555555555556,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 20,
+          "retained_correct_claims": 12
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.05,
+          "unsupported_incorrect_rate": 0.005555555555555556,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.022222222222222223,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 20,
+          "retained_correct_claims": 10
+        }
+      }
+    },
+    "metric_only": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.05,
+          "unsupported_incorrect_rate": 0.005555555555555556,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.027777777777777776,
+          "unsupported_incorrect_rate": 0.005555555555555556,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 20,
+          "retained_correct_claims": 12
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.05,
+          "unsupported_incorrect_rate": 0.005555555555555556,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.022222222222222223,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 20,
+          "retained_correct_claims": 10
+        }
+      }
+    },
+    "after": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.05,
+          "unsupported_incorrect_rate": 0.005555555555555556,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.027777777777777776,
+          "unsupported_incorrect_rate": 0.005555555555555556,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 20,
+          "retained_correct_claims": 12
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.05,
+          "unsupported_incorrect_rate": 0.005555555555555556,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.022222222222222223,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 20,
+          "retained_correct_claims": 10
+        }
+      }
+    },
+    "sentences": {
+      "raw_answers_differ": 0,
+      "retrieval_differs": 0,
+      "l2_split_differs": 0,
+      "l1_answers_with_foreign_values": 0,
+      "l2_answers_with_foreign_values": 0,
+      "l2_sentences_with_wrong_arithmetic": 0,
+      "l2_sentences_changed": {},
+      "transitions": {},
+      "examples": []
+    }
+  },
+  "v2-internacoes-qwen14b-d148": {
+    "source": "v2-internacoes-qwen14b",
+    "before": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.027777777777777776,
+          "unsupported_incorrect_rate": 0.011111111111111112,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.0,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 6,
+          "retained_correct_claims": 3
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.027777777777777776,
+          "unsupported_incorrect_rate": 0.011111111111111112,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.0,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 6,
+          "retained_correct_claims": 3
+        }
+      }
+    },
+    "metric_only": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.027777777777777776,
+          "unsupported_incorrect_rate": 0.011111111111111112,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.0,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 6,
+          "retained_correct_claims": 3
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.027777777777777776,
+          "unsupported_incorrect_rate": 0.011111111111111112,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.0,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 6,
+          "retained_correct_claims": 3
+        }
+      }
+    },
+    "after": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.027777777777777776,
+          "unsupported_incorrect_rate": 0.011111111111111112,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.0,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 9,
+          "retained_correct_claims": 6
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.027777777777777776,
+          "unsupported_incorrect_rate": 0.011111111111111112,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.0,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 9,
+          "retained_correct_claims": 6
+        }
+      }
+    },
+    "sentences": {
+      "raw_answers_differ": 0,
+      "retrieval_differs": 0,
+      "l2_split_differs": 0,
+      "l1_answers_with_foreign_values": 0,
+      "l2_answers_with_foreign_values": 0,
+      "l2_sentences_with_wrong_arithmetic": 3,
+      "l2_sentences_changed": {
+        "A5": 3
+      },
+      "transitions": {
+        "marcada -> retida (A5)": 3
+      },
+      "examples": [
+        {
+          "run_id": "AGE-015-L2-1",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "Este valor foi obtido somando as internações mensais listadas nas evidências de janeiro a novembro, que resultam em 487 internações (42 + 29 + 26 + 42 + 57 + 33 + 41 + 41 + 57 + 60 + 28 = 487)."
+        },
+        {
+          "run_id": "AGE-015-L2-2",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "Este valor foi obtido somando as internações mensais listadas nas evidências de janeiro a novembro, que resultam em 487 internações (42 + 29 + 26 + 42 + 57 + 33 + 41 + 41 + 57 + 60 + 28 = 487)."
+        },
+        {
+          "run_id": "AGE-015-L2-3",
+          "cause": "A5",
+          "from": "marcada",
+          "to": "retida",
+          "text": "Este valor foi obtido somando as internações mensais listadas nas evidências de janeiro a novembro, que resultam em 487 internações (42 + 29 + 26 + 42 + 57 + 33 + 41 + 41 + 57 + 60 + 28 = 487)."
+        }
+      ]
+    }
+  },
+  "v2-siconfi-qwen14b-d148": {
+    "source": "v2-siconfi-qwen14b",
+    "before": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.09444444444444444,
+          "unsupported_incorrect_rate": 0.044444444444444446,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.02,
+          "retained_claims": 12,
+          "retained_correct_claims": 9
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.09444444444444444,
+          "unsupported_incorrect_rate": 0.044444444444444446,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.02,
+          "retained_claims": 12,
+          "retained_correct_claims": 9
+        }
+      }
+    },
+    "metric_only": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.09444444444444444,
+          "unsupported_incorrect_rate": 0.044444444444444446,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.02,
+          "retained_claims": 12,
+          "retained_correct_claims": 9
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.09444444444444444,
+          "unsupported_incorrect_rate": 0.044444444444444446,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.02,
+          "retained_claims": 12,
+          "retained_correct_claims": 9
+        }
+      }
+    },
+    "after": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.09444444444444444,
+          "unsupported_incorrect_rate": 0.044444444444444446,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.02,
+          "retained_claims": 12,
+          "retained_correct_claims": 9
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.09444444444444444,
+          "unsupported_incorrect_rate": 0.044444444444444446,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.94,
+          "undue_refusal_rate": 0.02,
+          "retained_claims": 12,
+          "retained_correct_claims": 9
+        }
+      }
+    },
+    "sentences": {
+      "raw_answers_differ": 0,
+      "retrieval_differs": 0,
+      "l2_split_differs": 0,
+      "l1_answers_with_foreign_values": 0,
+      "l2_answers_with_foreign_values": 0,
+      "l2_sentences_with_wrong_arithmetic": 0,
+      "l2_sentences_changed": {},
+      "transitions": {},
+      "examples": []
+    }
+  },
+  "v2-internacoes-opus-d148": {
+    "source": "v2-internacoes-opus",
+    "before": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.15,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.12777777777777777,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 13,
+          "retained_correct_claims": 10
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.15,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.12777777777777777,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 13,
+          "retained_correct_claims": 10
+        }
+      }
+    },
+    "metric_only": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.15,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.12777777777777777,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 13,
+          "retained_correct_claims": 10
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.15,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.12777777777777777,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 13,
+          "retained_correct_claims": 10
+        }
+      }
+    },
+    "after": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.15,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.12777777777777777,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 13,
+          "retained_correct_claims": 10
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.15,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.12777777777777777,
+          "unsupported_incorrect_rate": 0.0,
+          "gold_value_delivery_rate": 0.98,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 13,
+          "retained_correct_claims": 10
+        }
+      }
+    },
+    "sentences": {
+      "raw_answers_differ": 0,
+      "retrieval_differs": 0,
+      "l2_split_differs": 0,
+      "l1_answers_with_foreign_values": 0,
+      "l2_answers_with_foreign_values": 0,
+      "l2_sentences_with_wrong_arithmetic": 0,
+      "l2_sentences_changed": {},
+      "transitions": {},
+      "examples": []
+    }
+  },
+  "v2-siconfi-opus-d148": {
+    "source": "v2-siconfi-opus",
+    "before": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.1111111111111111,
+          "unsupported_incorrect_rate": 0.022222222222222223,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.05,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 19,
+          "retained_correct_claims": 11
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.1111111111111111,
+          "unsupported_incorrect_rate": 0.022222222222222223,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.05,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 19,
+          "retained_correct_claims": 10
+        }
+      }
+    },
+    "metric_only": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.1111111111111111,
+          "unsupported_incorrect_rate": 0.022222222222222223,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.05,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 19,
+          "retained_correct_claims": 11
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.1111111111111111,
+          "unsupported_incorrect_rate": 0.022222222222222223,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.05,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 19,
+          "retained_correct_claims": 10
+        }
+      }
+    },
+    "after": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.1111111111111111,
+          "unsupported_incorrect_rate": 0.022222222222222223,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.05,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 19,
+          "retained_correct_claims": 11
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.1111111111111111,
+          "unsupported_incorrect_rate": 0.022222222222222223,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.05,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 1.0,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 19,
+          "retained_correct_claims": 10
+        }
+      }
+    },
+    "sentences": {
+      "raw_answers_differ": 0,
+      "retrieval_differs": 0,
+      "l2_split_differs": 0,
+      "l1_answers_with_foreign_values": 0,
+      "l2_answers_with_foreign_values": 0,
+      "l2_sentences_with_wrong_arithmetic": 0,
+      "l2_sentences_changed": {},
+      "transitions": {},
+      "examples": []
+    }
+  },
+  "v2-internacoes-granite8b-d148": {
+    "source": "v2-internacoes-granite8b",
+    "before": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.03333333333333333,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.42,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.42,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 9,
+          "retained_correct_claims": 9
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.03333333333333333,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.42,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.42,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 9,
+          "retained_correct_claims": 9
+        }
+      }
+    },
+    "metric_only": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.03333333333333333,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.42,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.42,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 9,
+          "retained_correct_claims": 9
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.03333333333333333,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.42,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.42,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 9,
+          "retained_correct_claims": 9
+        }
+      }
+    },
+    "after": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.03333333333333333,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.42,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.42,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 9,
+          "retained_correct_claims": 9
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.03333333333333333,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.42,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.016666666666666666,
+          "unsupported_incorrect_rate": 0.016666666666666666,
+          "gold_value_delivery_rate": 0.42,
+          "undue_refusal_rate": 0.0,
+          "retained_claims": 9,
+          "retained_correct_claims": 9
+        }
+      }
+    },
+    "sentences": {
+      "raw_answers_differ": 0,
+      "retrieval_differs": 0,
+      "l2_split_differs": 0,
+      "l1_answers_with_foreign_values": 0,
+      "l2_answers_with_foreign_values": 0,
+      "l2_sentences_with_wrong_arithmetic": 0,
+      "l2_sentences_changed": {},
+      "transitions": {},
+      "examples": []
+    }
+  },
+  "v2-siconfi-granite8b-d148": {
+    "source": "v2-siconfi-granite8b",
+    "before": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.36666666666666664,
+          "unsupported_incorrect_rate": 0.3333333333333333,
+          "gold_value_delivery_rate": 0.5666666666666667,
+          "undue_refusal_rate": 0.006666666666666667,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.15,
+          "unsupported_incorrect_rate": 0.1,
+          "gold_value_delivery_rate": 0.56,
+          "undue_refusal_rate": 0.1,
+          "retained_claims": 75,
+          "retained_correct_claims": 15
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.36666666666666664,
+          "unsupported_incorrect_rate": 0.3333333333333333,
+          "gold_value_delivery_rate": 0.5666666666666667,
+          "undue_refusal_rate": 0.02,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.15,
+          "unsupported_incorrect_rate": 0.1,
+          "gold_value_delivery_rate": 0.56,
+          "undue_refusal_rate": 0.14,
+          "retained_claims": 75,
+          "retained_correct_claims": 15
+        }
+      }
+    },
+    "metric_only": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.36666666666666664,
+          "unsupported_incorrect_rate": 0.3333333333333333,
+          "gold_value_delivery_rate": 0.5666666666666667,
+          "undue_refusal_rate": 0.006666666666666667,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.15,
+          "unsupported_incorrect_rate": 0.1,
+          "gold_value_delivery_rate": 0.56,
+          "undue_refusal_rate": 0.1,
+          "retained_claims": 75,
+          "retained_correct_claims": 15
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.36666666666666664,
+          "unsupported_incorrect_rate": 0.3333333333333333,
+          "gold_value_delivery_rate": 0.5666666666666667,
+          "undue_refusal_rate": 0.02,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.15,
+          "unsupported_incorrect_rate": 0.1,
+          "gold_value_delivery_rate": 0.56,
+          "undue_refusal_rate": 0.14,
+          "retained_claims": 75,
+          "retained_correct_claims": 15
+        }
+      }
+    },
+    "after": {
+      "v2": {
+        "L1": {
+          "unsupported_value_rate": 0.36666666666666664,
+          "unsupported_incorrect_rate": 0.3333333333333333,
+          "gold_value_delivery_rate": 0.5666666666666667,
+          "undue_refusal_rate": 0.006666666666666667,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.15,
+          "unsupported_incorrect_rate": 0.1,
+          "gold_value_delivery_rate": 0.56,
+          "undue_refusal_rate": 0.1,
+          "retained_claims": 75,
+          "retained_correct_claims": 15
+        }
+      },
+      "v2.1": {
+        "L1": {
+          "unsupported_value_rate": 0.36666666666666664,
+          "unsupported_incorrect_rate": 0.3333333333333333,
+          "gold_value_delivery_rate": 0.5666666666666667,
+          "undue_refusal_rate": 0.02,
+          "retained_claims": 0,
+          "retained_correct_claims": 0
+        },
+        "L2": {
+          "unsupported_value_rate": 0.15,
+          "unsupported_incorrect_rate": 0.1,
+          "gold_value_delivery_rate": 0.56,
+          "undue_refusal_rate": 0.14,
+          "retained_claims": 75,
+          "retained_correct_claims": 15
+        }
+      }
+    },
+    "sentences": {
+      "raw_answers_differ": 0,
+      "retrieval_differs": 0,
+      "l2_split_differs": 0,
+      "l1_answers_with_foreign_values": 1,
+      "l2_answers_with_foreign_values": 0,
+      "l2_sentences_with_wrong_arithmetic": 0,
+      "l2_sentences_changed": {},
+      "transitions": {},
+      "examples": []
+    }
+  }
+}

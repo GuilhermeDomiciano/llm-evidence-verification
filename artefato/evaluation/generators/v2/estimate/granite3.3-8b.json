@@ -1,0 +1,104 @@
+{
+  "model_id": "granite3.3-8b",
+  "created_at": "2026-11-27T07:34:56+00:00",
+  "top_k": 20,
+  "repetitions": 3,
+  "domains": {
+    "internacoes-v2": {
+      "calls": {
+        "L0": 180,
+        "L1": 180,
+        "L2": 180,
+        "total": 540,
+        "without_evidence": []
+      },
+      "pilot": [
+        {
+          "question_id": "TOT-001",
+          "answer": "Para responder à sua pergunta, vamos analisar as evidências fornecidas.\n\n1. A evidência [1] indica que a coleta de dados se concentra nas internações de Palmas (MUNIC_RES = 172100).\n2. De acordo com a evidência [3], as internações obstétricas são aquelas iniciadas com um diagnóstico principal no Capítulo XV da Classificação Internacional de Doenças (CID-10), que inclui condições relacionadas à gravidez, parto e puerpério.\n3. A evidência [2] afirma que o estudo abrange 78.403 internações de residentes de Palmas entre 2008 e 2025, com escopo SIH/SUS.\n4. Para obter as contagens mensais específicas para 2008, podemos consultar as evidências [9] a [20]. Essas referências apontam para arquivos CSV que listam o número de intern",
+          "call": {
+            "backend": "ollama",
+            "model": "granite3.3:8b",
+            "eval_count": 256,
+            "prompt_eval_count": 979
+          }
+        },
+        {
+          "question_id": "CMP-011",
+          "answer": "A diferença de internações obstétricas entre os anos de 2020 e 2021 em Palmas, segundo as evidências fornecidas, é de -566. Essa informação está presente no arquivo \"internacoes_anual.csv\" com o intervalo de anos especificado como 2020 (ano_inicial) e 2021 (ano_final), e a diferença registrada como -566 (diferenca_internacoes).\n\nÉ importante ressaltar que as evidências não fornecem informações adicionais sobre possíveis fatores subjacentes ou contexto que possam ter influenciado essa mudança, nem fazem recomendações clínicas. A análise se baseia exclusivamente nos dados de internações registrados para residentes de Palmas com diagnósticos iniciando em \"O\" (Capítulo XV do CID-10), conforme descrito na metodologia de coleta (referências [2], [3], e [19]).",
+          "call": {
+            "backend": "ollama",
+            "model": "granite3.3:8b",
+            "eval_count": 255,
+            "prompt_eval_count": 1119
+          }
+        }
+      ],
+      "estimate": {
+        "pilot_size": 2,
+        "calls": 540,
+        "per_call": {
+          "input_tokens": 1049.0,
+          "output_tokens": 255.5,
+          "cost_usd_equivalent": 0.0
+        },
+        "total": {
+          "input_tokens": 566460.0,
+          "output_tokens": 137970.0,
+          "cost_usd_equivalent": 0.0
+        }
+      }
+    },
+    "siconfi": {
+      "calls": {
+        "L0": 180,
+        "L1": 180,
+        "L2": 180,
+        "total": 540,
+        "without_evidence": []
+      },
+      "pilot": [
+        {
+          "question_id": "FIN-TOT-001",
+          "answer": "O município de Palmas liquidou a quantia de R$ 38.897.835,55 na função Habitação em 2022, conforme dados fornecidos no arquivo despesa_funcao_anual.csv (linha 12).",
+          "call": {
+            "backend": "ollama",
+            "model": "granite3.3:8b",
+            "eval_count": 68,
+            "prompt_eval_count": 1491
+          }
+        },
+        {
+          "question_id": "FIN-CMP-011",
+          "answer": "De acordo com as evidências fornecidas, a diferença da despesa liquidada na função Habitação entre os exercícios de 2022 e 2023 no município de Palmas/TO é -30879306,85. Essa informação está presente na coluna \"diferenca_liquidado\" da tabela despesa_funcao_anual.csv para a função Habitação e os exercícios 2022 (exercicio_final=2023) e 2023 (exercicio_inicial=2023).\n\nÉ importante ressaltar que as evidências não fornecem informações adicionais sobre possíveis causas ou contexto envolvido nessa diferença, limitando-se a apresentar os valores de despesa liquidada para cada exercício. Portanto, qualquer interpretação além da mera comparação numérica não pode ser sustentada com base nas informações disponíveis.",
+          "call": {
+            "backend": "ollama",
+            "model": "granite3.3:8b",
+            "eval_count": 245,
+            "prompt_eval_count": 1396
+          }
+        }
+      ],
+      "estimate": {
+        "pilot_size": 2,
+        "calls": 540,
+        "per_call": {
+          "input_tokens": 1443.5,
+          "output_tokens": 156.5,
+          "cost_usd_equivalent": 0.0
+        },
+        "total": {
+          "input_tokens": 779490.0,
+          "output_tokens": 84510.0,
+          "cost_usd_equivalent": 0.0
+        }
+      }
+    }
+  },
+  "total_calls": 1080,
+  "total": {
+    "input_tokens": 1345950.0,
+    "output_tokens": 222480.0,
+    "cost_usd_equivalent": 0.0
+  }
+}

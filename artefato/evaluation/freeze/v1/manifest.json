@@ -1,0 +1,44 @@
+{
+  "backend": {
+    "endpoint": "http://localhost:11434",
+    "model": {
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "name": "qwen2.5:7b"
+    },
+    "name": "ollama",
+    "version": "0.32.9"
+  },
+  "configuration": {
+    "backend": "ollama",
+    "endpoint": "http://localhost:11434",
+    "format_version": 1,
+    "generation": {
+      "num_predict": 256,
+      "seed": 42,
+      "temperature": 0
+    },
+    "protocol": {
+      "repetitions_per_condition": 3,
+      "sequential": true
+    },
+    "requested_model": "qwen2.5:7b"
+  },
+  "created_at_utc": "2026-09-14T22:23:13.244929+00:00",
+  "format_version": 1,
+  "input_hashes": {
+    "config": "b918519029d032b57d9e80a8f254d339d59473919def10fb5020afc15d76498f",
+    "corpus_manifest": "d75d5b82ec1b4155382dc72952d3e95cb01b54fbb31b18d6119cb72c8b7404fe",
+    "gold": "25611bba480e47e7ea3001d61816540665da255d33e42474f3e94ca4c7af68cd",
+    "human_validation": "c7740ba56f704a76bed2a7c74b55a50e0e98de07edc8a963eb9327edf618962a",
+    "l0_prompt": "fddf628a449395ca769edda6fbe205ebf4b538a5f2f29f289cd8465107421fd1",
+    "l1_prompt": "1951e9343c8082fc52da575cae93e7c5090a3dfcca099aac9eae2caf645c07d5",
+    "l2_prompt": "b9afe80f87f03365704bfc48952c5291c9a805b07ba6f317cdd5be9b3bd430bb",
+    "questions": "e4bc7d7960acd40fd7e8440c5d06b495e2a19586ce4bb3275cc4dcd2942aafb2"
+  },
+  "system": {
+    "chip": "Apple M4",
+    "machine": "arm64",
+    "memory_bytes": 17179869184,
+    "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O"
+  }
+}

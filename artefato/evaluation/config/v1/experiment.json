@@ -1,0 +1,15 @@
+{
+  "backend": "ollama",
+  "endpoint": "http://localhost:11434",
+  "format_version": 1,
+  "generation": {
+    "num_predict": 256,
+    "seed": 42,
+    "temperature": 0
+  },
+  "protocol": {
+    "repetitions_per_condition": 3,
+    "sequential": true
+  },
+  "requested_model": "qwen2.5:7b"
+}

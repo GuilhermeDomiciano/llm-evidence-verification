@@ -1,0 +1,160 @@
+{
+  "model_id": "claude-sonnet-5-5",
+  "created_at": "2026-11-27T07:45:32+00:00",
+  "top_k": 20,
+  "repetitions": 3,
+  "domains": {
+    "internacoes-v2": {
+      "calls": {
+        "L0": 180,
+        "L1": 180,
+        "L2": 180,
+        "total": 540,
+        "without_evidence": []
+      },
+      "pilot": [
+        {
+          "question_id": "TOT-001",
+          "answer": "**Em 2008, foram 4.130 internações**, segundo o arquivo `internacoes_anual.csv` (ano=2008, internacoes=4130) [9].\n\nEsse número se refere às internações obstétricas de residentes de Palmas, desde que o arquivo anual tenha sido gerado com os filtros descritos na metodologia: `DIAG_PRINC` iniciando em \"O\" (Capítulo XV da CID-10) [3] e `MUNIC_RES` = 172100 [1][5]. O escopo geral do conjunto também é SIH/SUS, Capítulo XV, residentes de Palmas/TO, por competência de processamento [2]. As evidências não dizem explicitamente que o CSV anual passou por esses filtros, mas ele está entre os arquivos de extração desse fluxo [6].\n\n**Limites da conferência:**\n- O arquivo mensal traz valores de janeiro a novembro de 2008 [10]-[20], que somam 3.799 internações.\n- Não há registro de dezembro de 2008 nas evidências fornecidas, então não é possível conferir os 4.130 pela soma mensal.\n- As linhas mensais aparecem sem a coluna de faixa etária, embora o arquivo se chame \"mensal_faixa\". Não está claro se elas são totais ou parciais por faixa.",
+          "call": {
+            "backend": "claude-code",
+            "model": "claude-sonnet-5-5",
+            "session_id": "4a7ca16c-aaa9-4232-846c-126634a8f758",
+            "stop_reason": "end_turn",
+            "input_tokens": 2,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 1990,
+            "output_tokens": 862,
+            "cost_usd_equivalent": 0.016584,
+            "duration_ms": 9976
+          }
+        },
+        {
+          "question_id": "CMP-001",
+          "answer": "Entre 2008 e 2009, a diferença nas internações obstétricas de residentes de Palmas foi de **413 internações** [1]. O registro traz o valor como `diferenca_internacoes=413`, o que indica aumento, pois o número é positivo.\n\nAlguns pontos sobre o escopo e os limites dessa informação:\n\n- O recorte são internações do Capítulo XV da CID-10 (diagnóstico principal iniciado em \"O\") de residentes de Palmas (`MUNIC_RES = 172100`) [2][3][16].\n- As evidências não trazem os totais de 2008 e de 2009 separadamente, apenas a diferença. Por isso não é possível informar os valores absolutos nem a variação percentual.\n- O arquivo não esclarece se a diferença foi calculada como 2009 menos 2008. Interpreto o sinal positivo como aumento, mas isso é uma leitura do formato do registro.\n- As evidências também não permitem explicar o motivo da diferença.",
+          "call": {
+            "backend": "claude-code",
+            "model": "claude-sonnet-5-5",
+            "session_id": "0364b068-cc3f-4fee-bef0-1681cfabfad4",
+            "stop_reason": "end_turn",
+            "input_tokens": 2,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 2094,
+            "output_tokens": 339,
+            "cost_usd_equivalent": 0.01177,
+            "duration_ms": 6751
+          }
+        },
+        {
+          "question_id": "AGE-006",
+          "answer": "Na faixa etária 35-39 (rotulada como \"idade avançada\" nos dados), foram registradas **363 internações em 2013** [1].\n\nOs dados mensais disponíveis cobrem janeiro a novembro e somam 333 internações: 38, 25, 31, 33, 34, 27, 24, 37, 26, 20 e 38 [2–12]. Não há registro de dezembro entre as evidências fornecidas. Se o total anual de 363 incluir dezembro, a diferença seria de 30 internações, mas as evidências não trazem esse valor mensal, então não consigo confirmar essa composição.\n\nObservação sobre o rótulo: a expressão \"idade avançada\" aparece apenas como anotação nas linhas do arquivo. A metodologia define a faixa 35–39 como um intervalo de classificação [14], sem mencionar esse rótulo.",
+          "call": {
+            "backend": "claude-code",
+            "model": "claude-sonnet-5-5",
+            "session_id": "0f4ed38d-9a1c-44a4-9f1a-db2a79c22b48",
+            "stop_reason": "end_turn",
+            "input_tokens": 2,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 2275,
+            "output_tokens": 295,
+            "cost_usd_equivalent": 0.012054,
+            "duration_ms": 5676
+          }
+        }
+      ],
+      "estimate": {
+        "pilot_size": 3,
+        "calls": 540,
+        "per_call": {
+          "input_tokens": 2121.6666666666665,
+          "output_tokens": 498.6666666666667,
+          "cost_usd_equivalent": 0.013469333333333333
+        },
+        "total": {
+          "input_tokens": 1145700.0,
+          "output_tokens": 269280.0,
+          "cost_usd_equivalent": 7.27344
+        }
+      }
+    },
+    "siconfi": {
+      "calls": {
+        "L0": 180,
+        "L1": 180,
+        "L2": 180,
+        "total": 540,
+        "without_evidence": []
+      },
+      "pilot": [
+        {
+          "question_id": "FIN-TOT-001",
+          "answer": "Em 2022, o município de Palmas/TO liquidou **R$ 38.897.835,55** na função Habitação [12].\n\nOutros valores de 2022 na mesma linha da evidência [12]:\n- dotação inicial: R$ 9.039.040,00;\n- dotação atualizada: R$ 40.280.202,16;\n- empenhado: R$ 38.913.145,56.\n\nO dado vem do RREO, Anexo 02, bimestre 6 (fechamento do exercício), no bloco de despesas exceto intraorçamentárias, em nível de função [11][18][19].",
+          "call": {
+            "backend": "claude-code",
+            "model": "claude-sonnet-5-5",
+            "session_id": "97f7c5c7-4310-496d-80b7-99c21bf0f7f9",
+            "stop_reason": "end_turn",
+            "input_tokens": 2,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 2505,
+            "output_tokens": 198,
+            "cost_usd_equivalent": 0.012003999999999999,
+            "duration_ms": 4954
+          }
+        },
+        {
+          "question_id": "FIN-CMP-001",
+          "answer": "A diferença da despesa liquidada na função Saúde entre 2023 e 2025 em Palmas/TO foi de **R$ 57.828.865,13** [3].\n\nContexto e limites:\n- O registro identifica o par de exercícios (2023 como inicial e 2025 como final) e o valor da diferença [3]. As evidências não explicitam o sinal da diferença nem a fórmula usada (por exemplo, 2025 menos 2023). Por isso, não é possível afirmar com base apenas nelas se houve aumento ou redução.\n- Os dados provêm do RREO Anexo 02, bimestre 6, de Palmas/TO (IBGE 1721000), com despesas exceto intraorçamentárias, em nível de função, para os exercícios 2017–2025 [4].\n- Os valores do RREO podem ser retificados pela prefeitura, e o corpus vale para a data de coleta [17].",
+          "call": {
+            "backend": "claude-code",
+            "model": "claude-sonnet-5-5",
+            "session_id": "054bb9fb-b5f3-443e-a124-60f7fb3a68f1",
+            "stop_reason": "end_turn",
+            "input_tokens": 2,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 2367,
+            "output_tokens": 310,
+            "cost_usd_equivalent": 0.012572,
+            "duration_ms": 5222
+          }
+        },
+        {
+          "question_id": "FIN-COM-006",
+          "answer": "A despesa empenhada da função Legislativa em Palmas/TO em 2025 foi de **R$ 68.431.111,81** [12].\n\nOutros valores do mesmo registro de 2025, para contexto [12]:\n- Dotação inicial: R$ 67.202.932,00\n- Dotação atualizada: R$ 68.461.111,81\n- Liquidado: R$ 68.139.007,67\n\nO dado vem do RREO Anexo 02, bimestre 6, no bloco de despesas exceto intraorçamentárias, em nível de função [3][20]. Os valores do RREO podem ser retificados pela prefeitura, então o número vale para a data de coleta [17].",
+          "call": {
+            "backend": "claude-code",
+            "model": "claude-sonnet-5-5",
+            "session_id": "74d38848-262b-4a40-b302-4639af750be2",
+            "stop_reason": "end_turn",
+            "input_tokens": 2,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 2328,
+            "output_tokens": 230,
+            "cost_usd_equivalent": 0.011616000000000001,
+            "duration_ms": 5104
+          }
+        }
+      ],
+      "estimate": {
+        "pilot_size": 3,
+        "calls": 540,
+        "per_call": {
+          "input_tokens": 2402.0,
+          "output_tokens": 246.0,
+          "cost_usd_equivalent": 0.012064
+        },
+        "total": {
+          "input_tokens": 1297080.0,
+          "output_tokens": 132840.0,
+          "cost_usd_equivalent": 6.51456
+        }
+      }
+    }
+  },
+  "total_calls": 1080,
+  "total": {
+    "input_tokens": 2442780.0,
+    "output_tokens": 402120.0,
+    "cost_usd_equivalent": 13.788
+  }
+}
