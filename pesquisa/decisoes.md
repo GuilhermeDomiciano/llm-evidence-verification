@@ -1350,6 +1350,13 @@ As planilhas `real-avaliador-2.xlsx` (26 e 35 frases, vazias) ficam no repositó
 
 **Trade-offs:** a concordância exata do conferente com o gabarito tende a ser baixa por construção. O teste informativo é a concordância com o valor do TabNet de 03/12, que o `comparar` imprime à parte. A tolerância de 2 % é *post hoc*. Um só conferente, sem kappa.
 
+**Resultado da conferência (03/12/2026):** o conferente, sem acesso ao gabarito e sem uso de IA, consultou o TabNet em 03/12 por volta das 10h35 e devolveu as 10 perguntas preenchidas, com as contas na observação. A planilha está em `conferencia-gabarito-conferente-1.xlsx`, sem o nome do conferente, e a saída do `comparar` em `resultado-conferente-1.txt`.
+- **Igual ao TabNet de 03/12:** 10 de 10. A leitura do TabNet pelo conferente não teve nenhum erro.
+- **Exato com o gabarito:** 3 de 10 (TOT-017, AGE-007 e AGE-009).
+- **Dentro da tolerância de 2 %:** 10 de 10.
+- **As 7 diferenças são todas positivas**, de +1 a +21 internações, como prevê a cobertura do corpus: o TabNet inclui as residentes internadas fora do Tocantins.
+- **Nenhuma diferença aponta erro de conta no gabarito.** A conferência confirma o gabarito como fiel ao corpus e mede, de forma independente, a diferença de cobertura descrita acima.
+
 **Exige aval do orientador:** SIM [REQUER AVAL DO ORIENTADOR]: forma de declarar a cobertura do corpus e uso de conferente externo com amostra de 10 perguntas.
 
 ---
