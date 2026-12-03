@@ -1323,3 +1323,31 @@ As planilhas `real-avaliador-2.xlsx` (26 e 35 frases, vazias) ficam no repositó
 **Trade-offs:** busca curta, numa única rodada, triada por uma só pessoa (o agente de apoio à pesquisa, sob supervisão do autor) e sem segundo avaliador; ACL Anthology consultada por buscador web, sem total; *snowballing* para frente filtrado por título; a maioria dos trabalhos mais próximos é de 2026 e vários não têm revisão por pares.
 
 **Exige aval do orientador:** SIM [REQUER AVAL DO ORIENTADOR]: a nova formulação da lacuna e a forma de declarar a busca (curta, um avaliador).
+
+---
+
+## Decisão D-150 — Conferência externa do gabarito de internações e cobertura do corpus
+
+**Data:** 03/12/2026 · **Origem:** item 3 da lista "o que falta para 10" (conferência do gabarito por terceiro). O autor vai enviar a conferência a um amigo e pediu instruções detalhadas. Ao preparar o material, apareceu uma diferença entre o corpus e o TabNet, e o autor decidiu registrá-la ("Sim, registra").
+
+**Decisão:**
+1. Um terceiro, sem acesso ao gabarito e sem uso de IA, recalcula no TabNet (SIH/SUS, por local de residência) 10 perguntas do domínio de internações. A amostra é sorteada com semente 2026 e estratificada por tipo: 3 totais anuais, 1 mensal, 3 diferenças entre anos e 3 faixas etárias. As adversariais ficam de fora. O material está em `artefato/evaluation/revisao-2026-12/conferencia-gabarito/`: instruções, planilha cega, chave e o script `conferencia_gabarito.py` (`gerar` / `comparar`).
+2. A diferença estrutural entre o corpus e o TabNet entra no texto como limitação do recorte do domínio 1, no artigo e na monografia (seção 5.9).
+
+**Números medidos (03/12/2026, consulta ao TabNet guardada em `tabnet-2026-12-03.json`):**
+- O TabNet fica acima do corpus em **todos os 18 anos**, de 3 a 43 internações por ano. A maior diferença relativa é 1,36 % (2018), e o total vai de 78.403 no corpus para 78.702 no TabNet (299 a mais, 0,38 %).
+- O gabarito confere com o corpus nas 50 perguntas não adversariais, com 0 erros de conta.
+- Simulando a conferência com os valores do TabNet, 3 de 10 respostas batem exatamente e 10 de 10 ficam dentro de 2 %. Essa tolerância foi fixada depois de ver os valores do TabNet.
+
+**Causa:** o corpus foi extraído dos microdados `RDTO` do SIH/SUS, que trazem só internações em estabelecimentos do Tocantins. O TabNet "por local de residência" inclui também as residentes de Palmas internadas em outros estados. O estudo de origem do corpus mediu isso em 2023 (`cobertura_fora_to.csv`, 7 UFs vizinhas consultadas): 13 internações fora do Tocantins (GO 6, MA 3, PA 3, DF 1), contra uma diferença de 17 naquele ano.
+
+**Consequência para a avaliação:** nenhuma sobre a comparação entre braços. L0, L1 e L2 recebem o mesmo corpus e são julgados pelo mesmo gabarito, e o gabarito é fiel ao corpus. O efeito é de validade de construto e externa: o gabarito responde "quantas internações há no corpus extraído", e não "quantas o Ministério da Saúde publica para residentes de Palmas". As perguntas usam a segunda formulação. Quatro perguntas mensais (TOT-017 a TOT-020) dizem "ocorreram em Palmas", o que é ambíguo entre local de internação e de residência. O gabarito usa residência.
+
+**Alternativas:**
+- (a) Corrigir o corpus incluindo os arquivos de outras UFs. Mudaria o gabarito depois de todas as rodadas medidas, e o autor decidiu não rodar modelos de novo.
+- (b) Trocar a conferência pelo valor do TabNet obtido pelo agente de apoio. Descartada, porque o objetivo é uma conferência humana independente.
+- (c) Não registrar até o retorno do conferente. Descartada, porque a diferença já está medida e independe dele.
+
+**Trade-offs:** a concordância exata do conferente com o gabarito tende a ser baixa por construção. O teste informativo é a concordância com o valor do TabNet de 03/12, que o `comparar` imprime à parte. A tolerância de 2 % é *post hoc*. Um só conferente, sem kappa.
+
+**Exige aval do orientador:** SIM [REQUER AVAL DO ORIENTADOR]: forma de declarar a cobertura do corpus e uso de conferente externo com amostra de 10 perguntas.

@@ -15,8 +15,8 @@ Numbers from the monograph:
 ## Start here
 
 ```bash
-./setup.sh          # prepara o ambiente (uv), roda os testes, confere os dados congelados e diz o que falta
-./setup.sh demo     # demonstração no terminal e interface local em 127.0.0.1
+./setup.sh          # sets up the environment (uv), runs the tests, checks the frozen data and reports what is missing
+./setup.sh demo     # terminal demo and local interface at 127.0.0.1
 ```
 
 `./setup.sh` prepares the environment (`uv`), runs the tests, checks the frozen data and reports what is missing. `./setup.sh demo` runs a terminal demonstration and a local web interface on 127.0.0.1. Requirements and the other options (`./setup.sh test`, `./setup.sh reproduzir [rodada]`) are in the header of [`setup.sh`](setup.sh). The artifact commands, one by one, are in [`artefato/README.md`](artefato/README.md).
