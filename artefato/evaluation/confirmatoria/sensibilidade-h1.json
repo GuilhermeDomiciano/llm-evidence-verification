@@ -1,0 +1,152 @@
+{
+  "qwen7b": {
+    "H1_regua_b_congelada": {
+      "execucoes_sem_fonte": {
+        "L1": 27,
+        "L2": 9
+      },
+      "so_L1": 6,
+      "so_L2": 0,
+      "p": 0.03125
+    },
+    "H1_regua_b_sem_valor_alegado": {
+      "execucoes_sem_fonte": {
+        "L1": 36,
+        "L2": 9
+      },
+      "so_L1": 9,
+      "so_L2": 0,
+      "p": 0.00390625
+    },
+    "sem_fonte_57_perguntas": {
+      "L1": [
+        33,
+        171
+      ],
+      "L2": [
+        6,
+        171
+      ]
+    }
+  },
+  "sonnet": {
+    "H1_regua_b_congelada": {
+      "execucoes_sem_fonte": {
+        "L1": 4,
+        "L2": 4
+      },
+      "so_L1": 1,
+      "so_L2": 1,
+      "p": 1.0
+    },
+    "H1_regua_b_sem_valor_alegado": {
+      "execucoes_sem_fonte": {
+        "L1": 10,
+        "L2": 9
+      },
+      "so_L1": 1,
+      "so_L2": 0,
+      "p": 1.0
+    },
+    "sem_fonte_57_perguntas": {
+      "L1": [
+        10,
+        171
+      ],
+      "L2": [
+        9,
+        171
+      ]
+    }
+  },
+  "opus": {
+    "H1_regua_b_congelada": {
+      "execucoes_sem_fonte": {
+        "L1": 10,
+        "L2": 4
+      },
+      "so_L1": 4,
+      "so_L2": 1,
+      "p": 0.375
+    },
+    "H1_regua_b_sem_valor_alegado": {
+      "execucoes_sem_fonte": {
+        "L1": 16,
+        "L2": 10
+      },
+      "so_L1": 4,
+      "so_L2": 0,
+      "p": 0.125
+    },
+    "sem_fonte_57_perguntas": {
+      "L1": [
+        17,
+        171
+      ],
+      "L2": [
+        12,
+        171
+      ]
+    }
+  },
+  "granite8b": {
+    "H1_regua_b_congelada": {
+      "execucoes_sem_fonte": {
+        "L1": 48,
+        "L2": 24
+      },
+      "so_L1": 12,
+      "so_L2": 0,
+      "p": 0.00048828125
+    },
+    "H1_regua_b_sem_valor_alegado": {
+      "execucoes_sem_fonte": {
+        "L1": 51,
+        "L2": 24
+      },
+      "so_L1": 13,
+      "so_L2": 0,
+      "p": 0.000244140625
+    },
+    "sem_fonte_57_perguntas": {
+      "L1": [
+        39,
+        171
+      ],
+      "L2": [
+        12,
+        171
+      ]
+    }
+  },
+  "qwen14b": {
+    "H1_regua_b_congelada": {
+      "execucoes_sem_fonte": {
+        "L1": 2,
+        "L2": 0
+      },
+      "so_L1": 1,
+      "so_L2": 0,
+      "p": 1.0
+    },
+    "H1_regua_b_sem_valor_alegado": {
+      "execucoes_sem_fonte": {
+        "L1": 11,
+        "L2": 0
+      },
+      "so_L1": 4,
+      "so_L2": 0,
+      "p": 0.125
+    },
+    "sem_fonte_57_perguntas": {
+      "L1": [
+        11,
+        171
+      ],
+      "L2": [
+        0,
+        171
+      ]
+    }
+  }
+}

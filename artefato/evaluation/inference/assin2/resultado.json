@@ -1,0 +1,244 @@
+{
+  "protocol": "PROTOCOLO.md",
+  "protocol_sha256_before_measurement": "54319d2863d0c4f277b01815085903630183e345be9577bd44b0f554aad2eb5e",
+  "dataset": {
+    "name": "ASSIN 2, partição de teste",
+    "file": "dados/test-00000-of-00001.parquet",
+    "sha256": "7300d08098a74175b75c5be7c04ec06a69a09857f2cf5c6dbaeff59b6fbc2557",
+    "pairs": 2448,
+    "entailment": 1224,
+    "none": 1224
+  },
+  "scores_file": "escores.jsonl",
+  "scores_sha256": "ae1548e3b91dc6cb3e5f298deb836b60d81be6e582a3f247b6b668649476919c",
+  "model_id": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+  "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+  "thresholds": {
+    "min_macro_f1": 0.7,
+    "max_false_promotion_upper": 0.1,
+    "min_contradicted_recall": 0.8
+  },
+  "attainability": {
+    "explanation": "com zero promoções falsas, limite superior de Wilson = z²/(n+z²), z = 1,96; para <= 0,10 é preciso n >= 9z² = 34,57",
+    "minimum_promotions_by_false_count": {
+      "0": 35,
+      "1": 53,
+      "2": 69,
+      "3": 84,
+      "4": 99,
+      "5": 113
+    },
+    "upper_with_34_and_zero_false": 0.10151790621961015,
+    "upper_with_35_and_zero_false": 0.09890426758938868,
+    "entailment_pairs_available_here": 1224,
+    "supported_available_before": {
+      "siconfi": 16,
+      "internacoes-v2": 13
+    }
+  },
+  "descriptive": {
+    "truncated_pairs": 0,
+    "hypotheses_changed_by_citation_strip": 0,
+    "numberless_hypotheses": 2448,
+    "entailment_score_by_class": {
+      "Entailment": {
+        "min": 0.0009717534994706511,
+        "p10": 0.3197546601295471,
+        "p25": 0.8211629986763,
+        "median": 0.972430557012558,
+        "p75": 0.9947832226753235,
+        "p90": 0.9982471466064453,
+        "max": 0.9995476603507996,
+        "mean": 0.8266473582854839
+      },
+      "None": {
+        "min": 8.994638483272865e-05,
+        "p10": 0.001007560407742858,
+        "p25": 0.002764906734228134,
+        "median": 0.010859663598239422,
+        "p75": 0.06159963086247444,
+        "p90": 0.4284363389015198,
+        "max": 0.999479353427887,
+        "mean": 0.11329615969459031
+      }
+    },
+    "contradiction_score_by_class": {
+      "Entailment": {
+        "min": 0.00010361574095441028,
+        "p10": 0.00024845870211720467,
+        "p25": 0.0005159351858310401,
+        "median": 0.0018917095148935914,
+        "p75": 0.010790441185235977,
+        "p90": 0.08062984049320221,
+        "max": 0.9975742697715759,
+        "mean": 0.044201379552789764
+      },
+      "None": {
+        "min": 9.920896991388872e-05,
+        "p10": 0.001861889031715691,
+        "p25": 0.022213328629732132,
+        "median": 0.38944682478904724,
+        "p75": 0.9372512698173523,
+        "p90": 0.9884154796600342,
+        "max": 0.999309778213501,
+        "mean": 0.4613781863850295
+      }
+    }
+  },
+  "operating_points": {
+    "A": {
+      "source": "evaluation/inference/v1/siconfi/approval.json",
+      "tau": 0.9,
+      "kappa": 0.05,
+      "pairs": 2448,
+      "entailment_pairs": 1224,
+      "none_pairs": 1224,
+      "confusion_matrix": {
+        "supported": {
+          "supported": 817,
+          "not": 407
+        },
+        "not": {
+          "supported": 48,
+          "not": 1176
+        }
+      },
+      "f1_supported": 0.7821924365725227,
+      "f1_not_supported": 0.8379052369077307,
+      "macro_f1": 0.8100488367401266,
+      "recall_supported": 0.6674836601307189,
+      "promotions": 865,
+      "false_promotions": 48,
+      "false_promotion_rate": 0.055491329479768786,
+      "precision": 0.9445086705202312,
+      "false_promotion_upper": 0.07280611989708309,
+      "minimum_promotions_with_this_many_false": 628,
+      "entailment_above_tau_blocked_by_kappa": 2,
+      "contradicted_recall": null,
+      "contradicted_items": 0,
+      "criteria": {
+        "macro_f1_min_0_70": true,
+        "pelo_menos_uma_promocao": true,
+        "wilson_superior_max_0_10": true,
+        "deteccao_contraditas_min_0_80": "não aplicável (a ASSIN 2 não tem classe de contradição)"
+      },
+      "approved": true
+    },
+    "B": {
+      "source": "evaluation/inference/v1/internacoes-v2/approval.json",
+      "tau": 0.5,
+      "kappa": 0.05,
+      "pairs": 2448,
+      "entailment_pairs": 1224,
+      "none_pairs": 1224,
+      "confusion_matrix": {
+        "supported": {
+          "supported": 1005,
+          "not": 219
+        },
+        "not": {
+          "supported": 81,
+          "not": 1143
+        }
+      },
+      "f1_supported": 0.8701298701298701,
+      "f1_not_supported": 0.8839907192575406,
+      "macro_f1": 0.8770602946937054,
+      "recall_supported": 0.821078431372549,
+      "promotions": 1086,
+      "false_promotions": 81,
+      "false_promotion_rate": 0.07458563535911603,
+      "precision": 0.925414364640884,
+      "false_promotion_upper": 0.09175514296712388,
+      "minimum_promotions_with_this_many_false": 996,
+      "entailment_above_tau_blocked_by_kappa": 46,
+      "contradicted_recall": null,
+      "contradicted_items": 0,
+      "criteria": {
+        "macro_f1_min_0_70": true,
+        "pelo_menos_uma_promocao": true,
+        "wilson_superior_max_0_10": true,
+        "deteccao_contraditas_min_0_80": "não aplicável (a ASSIN 2 não tem classe de contradição)"
+      },
+      "approved": true
+    }
+  },
+  "secondary_numberless_subset": {
+    "A": {
+      "note": "descritivo; não decide o veredito (PROTOCOLO.md, seção 7)",
+      "tau": 0.9,
+      "kappa": 0.05,
+      "pairs": 2448,
+      "entailment_pairs": 1224,
+      "none_pairs": 1224,
+      "confusion_matrix": {
+        "supported": {
+          "supported": 817,
+          "not": 407
+        },
+        "not": {
+          "supported": 48,
+          "not": 1176
+        }
+      },
+      "f1_supported": 0.7821924365725227,
+      "f1_not_supported": 0.8379052369077307,
+      "macro_f1": 0.8100488367401266,
+      "recall_supported": 0.6674836601307189,
+      "promotions": 865,
+      "false_promotions": 48,
+      "false_promotion_rate": 0.055491329479768786,
+      "precision": 0.9445086705202312,
+      "false_promotion_upper": 0.07280611989708309,
+      "minimum_promotions_with_this_many_false": 628,
+      "entailment_above_tau_blocked_by_kappa": 2,
+      "contradicted_recall": null,
+      "contradicted_items": 0,
+      "criteria": {
+        "macro_f1_min_0_70": true,
+        "pelo_menos_uma_promocao": true,
+        "wilson_superior_max_0_10": true,
+        "deteccao_contraditas_min_0_80": "não aplicável (a ASSIN 2 não tem classe de contradição)"
+      },
+      "approved": true
+    },
+    "B": {
+      "note": "descritivo; não decide o veredito (PROTOCOLO.md, seção 7)",
+      "tau": 0.5,
+      "kappa": 0.05,
+      "pairs": 2448,
+      "entailment_pairs": 1224,
+      "none_pairs": 1224,
+      "confusion_matrix": {
+        "supported": {
+          "supported": 1005,
+          "not": 219
+        },
+        "not": {
+          "supported": 81,
+          "not": 1143
+        }
+      },
+      "f1_supported": 0.8701298701298701,
+      "f1_not_supported": 0.8839907192575406,
+      "macro_f1": 0.8770602946937054,
+      "recall_supported": 0.821078431372549,
+      "promotions": 1086,
+      "false_promotions": 81,
+      "false_promotion_rate": 0.07458563535911603,
+      "precision": 0.925414364640884,
+      "false_promotion_upper": 0.09175514296712388,
+      "minimum_promotions_with_this_many_false": 996,
+      "entailment_above_tau_blocked_by_kappa": 46,
+      "contradicted_recall": null,
+      "contradicted_items": 0,
+      "criteria": {
+        "macro_f1_min_0_70": true,
+        "pelo_menos_uma_promocao": true,
+        "wilson_superior_max_0_10": true,
+        "deteccao_contraditas_min_0_80": "não aplicável (a ASSIN 2 não tem classe de contradição)"
+      },
+      "approved": true
+    }
+  }
+}

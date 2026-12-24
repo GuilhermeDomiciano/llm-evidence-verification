@@ -1,0 +1,333 @@
+{
+  "principal": {
+    "v2-internacoes-qwen7b": {
+      "marcada": 9
+    },
+    "v2-siconfi-qwen7b": {
+      "marcada": 18
+    },
+    "v2-internacoes-qwen14b": {},
+    "v2-siconfi-qwen14b": {
+      "marcada": 6
+    },
+    "v2-internacoes-granite8b": {
+      "marcada": 3
+    },
+    "v2-siconfi-granite8b": {
+      "marcada": 21
+    },
+    "v2-internacoes-sonnet": {},
+    "v2-siconfi-sonnet": {},
+    "v2-internacoes-opus": {
+      "marcada": 6
+    },
+    "v2-siconfi-opus": {
+      "marcada": 2
+    }
+  },
+  "confirmatoria": {
+    "v3-siconfi-qwen7b": {
+      "marcada": 15,
+      "retida": 3
+    },
+    "v3-siconfi-qwen14b": {
+      "marcada": 3
+    },
+    "v3-siconfi-granite8b": {
+      "marcada": 42,
+      "retida": 9
+    },
+    "v3-siconfi-sonnet": {
+      "marcada": 2
+    },
+    "v3-siconfi-opus": {
+      "marcada": 2
+    }
+  },
+  "retidas_d148": {
+    "v2-internacoes-qwen7b": {
+      "total": 18,
+      "distintas": 6
+    },
+    "v2-siconfi-qwen7b": {
+      "total": 48,
+      "distintas": 16
+    },
+    "v2-internacoes-qwen14b": {
+      "total": 9,
+      "distintas": 3
+    },
+    "v2-siconfi-qwen14b": {
+      "total": 12,
+      "distintas": 4
+    },
+    "v2-internacoes-granite8b": {
+      "total": 9,
+      "distintas": 3
+    },
+    "v2-siconfi-granite8b": {
+      "total": 75,
+      "distintas": 25
+    },
+    "v2-internacoes-sonnet": {
+      "total": 9,
+      "distintas": 9
+    },
+    "v2-siconfi-sonnet": {
+      "total": 20,
+      "distintas": 19
+    },
+    "v2-internacoes-opus": {
+      "total": 13,
+      "distintas": 13
+    },
+    "v2-siconfi-opus": {
+      "total": 19,
+      "distintas": 19
+    }
+  },
+  "regua_b_d148": {
+    "v2-internacoes-qwen7b": {
+      "L0": {
+        "execucoes": 180,
+        "tem_sem_fonte": 5,
+        "sem_fonte_sem_marca": 5
+      },
+      "L1": {
+        "execucoes": 180,
+        "tem_sem_fonte": 22,
+        "sem_fonte_sem_marca": 22
+      },
+      "L2": {
+        "execucoes": 180,
+        "tem_sem_fonte": 12,
+        "sem_fonte_sem_marca": 0
+      }
+    },
+    "v2-siconfi-qwen7b": {
+      "L0": {
+        "execucoes": 180,
+        "tem_sem_fonte": 9,
+        "sem_fonte_sem_marca": 9
+      },
+      "L1": {
+        "execucoes": 180,
+        "tem_sem_fonte": 30,
+        "sem_fonte_sem_marca": 30
+      },
+      "L2": {
+        "execucoes": 180,
+        "tem_sem_fonte": 3,
+        "sem_fonte_sem_marca": 0
+      }
+    },
+    "v2-internacoes-qwen14b": {
+      "L0": {
+        "execucoes": 180,
+        "tem_sem_fonte": 0,
+        "sem_fonte_sem_marca": 0
+      },
+      "L1": {
+        "execucoes": 180,
+        "tem_sem_fonte": 10,
+        "sem_fonte_sem_marca": 10
+      },
+      "L2": {
+        "execucoes": 180,
+        "tem_sem_fonte": 6,
+        "sem_fonte_sem_marca": 0
+      }
+    },
+    "v2-siconfi-qwen14b": {
+      "L0": {
+        "execucoes": 180,
+        "tem_sem_fonte": 0,
+        "sem_fonte_sem_marca": 0
+      },
+      "L1": {
+        "execucoes": 180,
+        "tem_sem_fonte": 17,
+        "sem_fonte_sem_marca": 17
+      },
+      "L2": {
+        "execucoes": 180,
+        "tem_sem_fonte": 3,
+        "sem_fonte_sem_marca": 0
+      }
+    },
+    "v2-internacoes-granite8b": {
+      "L0": {
+        "execucoes": 180,
+        "tem_sem_fonte": 3,
+        "sem_fonte_sem_marca": 3
+      },
+      "L1": {
+        "execucoes": 180,
+        "tem_sem_fonte": 6,
+        "sem_fonte_sem_marca": 6
+      },
+      "L2": {
+        "execucoes": 180,
+        "tem_sem_fonte": 3,
+        "sem_fonte_sem_marca": 0
+      }
+    },
+    "v2-siconfi-granite8b": {
+      "L0": {
+        "execucoes": 180,
+        "tem_sem_fonte": 0,
+        "sem_fonte_sem_marca": 0
+      },
+      "L1": {
+        "execucoes": 180,
+        "tem_sem_fonte": 66,
+        "sem_fonte_sem_marca": 66
+      },
+      "L2": {
+        "execucoes": 180,
+        "tem_sem_fonte": 27,
+        "sem_fonte_sem_marca": 0
+      }
+    },
+    "v2-internacoes-sonnet": {
+      "L0": {
+        "execucoes": 180,
+        "tem_sem_fonte": 11,
+        "sem_fonte_sem_marca": 11
+      },
+      "L1": {
+        "execucoes": 180,
+        "tem_sem_fonte": 26,
+        "sem_fonte_sem_marca": 26
+      },
+      "L2": {
+        "execucoes": 180,
+        "tem_sem_fonte": 24,
+        "sem_fonte_sem_marca": 0
+      }
+    },
+    "v2-siconfi-sonnet": {
+      "L0": {
+        "execucoes": 180,
+        "tem_sem_fonte": 19,
+        "sem_fonte_sem_marca": 19
+      },
+      "L1": {
+        "execucoes": 180,
+        "tem_sem_fonte": 9,
+        "sem_fonte_sem_marca": 9
+      },
+      "L2": {
+        "execucoes": 180,
+        "tem_sem_fonte": 4,
+        "sem_fonte_sem_marca": 0
+      }
+    },
+    "v2-internacoes-opus": {
+      "L0": {
+        "execucoes": 180,
+        "tem_sem_fonte": 13,
+        "sem_fonte_sem_marca": 13
+      },
+      "L1": {
+        "execucoes": 180,
+        "tem_sem_fonte": 27,
+        "sem_fonte_sem_marca": 27
+      },
+      "L2": {
+        "execucoes": 180,
+        "tem_sem_fonte": 23,
+        "sem_fonte_sem_marca": 0
+      }
+    },
+    "v2-siconfi-opus": {
+      "L0": {
+        "execucoes": 180,
+        "tem_sem_fonte": 91,
+        "sem_fonte_sem_marca": 91
+      },
+      "L1": {
+        "execucoes": 180,
+        "tem_sem_fonte": 20,
+        "sem_fonte_sem_marca": 20
+      },
+      "L2": {
+        "execucoes": 180,
+        "tem_sem_fonte": 8,
+        "sem_fonte_sem_marca": 0
+      }
+    }
+  },
+  "varredura_d148": {
+    "v2-internacoes-qwen7b": {
+      "frases": 315,
+      "frases_sem_valor": 33,
+      "valor_sem_fonte": 0,
+      "sequencias": 1122,
+      "sem_destino": 0
+    },
+    "v2-siconfi-qwen7b": {
+      "frases": 252,
+      "frases_sem_valor": 3,
+      "valor_sem_fonte": 0,
+      "sequencias": 1605,
+      "sem_destino": 0
+    },
+    "v2-internacoes-qwen14b": {
+      "frases": 258,
+      "frases_sem_valor": 24,
+      "valor_sem_fonte": 0,
+      "sequencias": 885,
+      "sem_destino": 0
+    },
+    "v2-siconfi-qwen14b": {
+      "frases": 201,
+      "frases_sem_valor": 0,
+      "valor_sem_fonte": 0,
+      "sequencias": 1314,
+      "sem_destino": 0
+    },
+    "v2-internacoes-granite8b": {
+      "frases": 246,
+      "frases_sem_valor": 24,
+      "valor_sem_fonte": 0,
+      "sequencias": 1158,
+      "sem_destino": 0
+    },
+    "v2-siconfi-granite8b": {
+      "frases": 159,
+      "frases_sem_valor": 45,
+      "valor_sem_fonte": 0,
+      "sequencias": 738,
+      "sem_destino": 0
+    },
+    "v2-internacoes-sonnet": {
+      "frases": 370,
+      "frases_sem_valor": 49,
+      "valor_sem_fonte": 0,
+      "sequencias": 2156,
+      "sem_destino": 0
+    },
+    "v2-siconfi-sonnet": {
+      "frases": 383,
+      "frases_sem_valor": 148,
+      "valor_sem_fonte": 0,
+      "sequencias": 2986,
+      "sem_destino": 0
+    },
+    "v2-internacoes-opus": {
+      "frases": 411,
+      "frases_sem_valor": 80,
+      "valor_sem_fonte": 0,
+      "sequencias": 2126,
+      "sem_destino": 0
+    },
+    "v2-siconfi-opus": {
+      "frases": 463,
+      "frases_sem_valor": 137,
+      "valor_sem_fonte": 0,
+      "sequencias": 4224,
+      "sem_destino": 0
+    }
+  }
+}

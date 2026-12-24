@@ -1,6 +1,7 @@
 import re
 
 from evidence_governance.arithmetic import wrong_arithmetic
+from evidence_governance.binding import CellBinding
 from evidence_governance.domain import (
     Claim,
     ContextObject,
@@ -17,7 +18,10 @@ PAIR_PATTERN = re.compile(r"([a-z_]+)=(\S+)")
 # identificador — o ano, o mês, a faixa — não afirma medição alguma, e tratá-la
 # como verificada faz uma recusa do modelo parecer confirmada pela fonte.
 IDENTIFIER_KEYS = frozenset({"ano", "mes", "faixa_etaria", "ano_inicial", "ano_final"})
-CITATION_PATTERN = re.compile(r"\[\s*\d+(?:\s*[,;e]\s*\d+)*\s*\]")
+# D-160: a faixa "[14–19]" também é citação; antes só a lista "[1, 3]" era.
+CITATION_PATTERN = re.compile(r"\[\s*\d+(?:\s*(?:[,;e]|[-–—]|a)\s*\d+)*\s*\]")
+# D-160: o marcador de lista que abre a frase ("2. O exercício é 2021.") não é valor.
+LEADING_MARKER = re.compile(r"^\s*\d{1,2}[.)]\s+(?=\D)")
 
 
 def extract_numbers(text: str) -> list[str]:
@@ -99,8 +103,10 @@ class ControlledVerifier:
         contexts: dict[str, ContextObject],
         derivable_values: set[str] | None = None,
         identifier_columns: frozenset[str] = IDENTIFIER_KEYS,
+        binding: CellBinding | None = None,
     ) -> None:
         self.contexts = contexts
+        self.binding = binding
         self.identifier_columns = identifier_columns
         self._corpus_values = {
             number for context in contexts.values() for number in extract_numbers(context.content)
@@ -119,7 +125,7 @@ class ControlledVerifier:
                 f"conta errada na própria frase: {wrong.expression} dá "
                 f"{format_number(wrong.computed)}, não {format_number(wrong.stated)}",
             )
-        claim_numbers = extract_numbers(claim.text)
+        claim_numbers = extract_numbers(LEADING_MARKER.sub("", claim.text))
         if not evidences:
             return VerificationResult(
                 Verdict.NEUTRAL, None, consulted, "nenhuma evidência recuperada"
@@ -168,6 +174,19 @@ class ControlledVerifier:
         )
         context = self.contexts[cited.unit.context_id]
         unmatched = [number for number in claim_numbers if number not in recorded]
+        if not unmatched and self.binding is not None:
+            # D-160: o valor está na linha; falta conferir se está na célula nomeada.
+            mismatch = self.binding.mismatch(
+                LEADING_MARKER.sub("", claim.text),
+                [item.unit.projected_text for item in anchoring],
+            )
+            if mismatch is not None:
+                return VerificationResult(
+                    Verdict.NEUTRAL,
+                    None,
+                    consulted,
+                    f"valor consta da linha, mas não da célula que a frase nomeia: {mismatch}",
+                )
         if not unmatched:
             return VerificationResult(
                 Verdict.SUPPORTED,
@@ -191,6 +210,26 @@ class ControlledVerifier:
             f"valor ausente de toda fonte registrada do corpus: {', '.join(unmatched)}",
             cited_unit_id=cited.unit.id,
         )
+
+
+def governed_verifier(corpus: object) -> ControlledVerifier:
+    """The verifier the artefact ships for a corpus, with the domain's cell binding (D-160)."""
+    from evidence_governance.domains import get_pack
+
+    pack = get_pack(corpus.domain)
+    binding = (
+        CellBinding.from_units(
+            corpus.units,
+            pack.measure_labels,
+            pack.text_identifier_columns,
+            pack.identifier_columns,
+        )
+        if pack.measure_labels
+        else None
+    )
+    return ControlledVerifier(
+        corpus.contexts, derivable_values(corpus.units), pack.identifier_columns, binding
+    )
 
 
 def derivable_values(units: list[object]) -> set[str]:

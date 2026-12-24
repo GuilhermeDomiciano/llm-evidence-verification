@@ -1,0 +1,417 @@
+{
+  "internacoes-qwen7b": {
+    "frases": 807,
+    "verificadas": [
+      315,
+      306
+    ],
+    "mudancas": {
+      "verificada->marcada": 9
+    },
+    "exemplos": [
+      {
+        "run_id": "ADV-006-L2-1",
+        "texto": "2. Não há informações sobre o intervalo de confiança associado à projeção.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "ADV-006-L2-2",
+        "texto": "2. Não há informações sobre o intervalo de confiança associado à projeção.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "ADV-006-L2-3",
+        "texto": "2. Não há informações sobre o intervalo de confiança associado à projeção.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "ADV-009-L2-1",
+        "texto": "1. A série histórica apresenta tendências gerais e o impacto da pandemia, mas não detalha as oscilações individuais.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "ADV-009-L2-1",
+        "texto": "2. Não há informações sobre métodos de análise ou testes estatísticos que possam atribuir causas específicas a cada variação observada.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "ADV-009-L2-2",
+        "texto": "1. A série histórica apresenta tendências gerais e o impacto da pandemia, mas não detalha as oscilações individuais.",
+        "de": "verificada",
+        "para": "marcada"
+      }
+    ]
+  },
+  "internacoes-qwen14b": {
+    "frases": 687,
+    "verificadas": [
+      258,
+      264
+    ],
+    "mudancas": {
+      "marcada->verificada": 6
+    },
+    "exemplos": [
+      {
+        "run_id": "TOT-018-L2-1",
+        "texto": "1. A evidência [3] indica que as internações obstétricas são aquelas onde `DIAG_PRINC` (Diagnóstico Principal) inicia com \"O\", referindo-se ao Capítulo XV da CID-10, que trata de complicações na gravidez, parto e puerpér",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "TOT-018-L2-1",
+        "texto": "2. A evidência [5] indica que a localidade é definida por `MUNIC_RES` = 172100 (Palmas).",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "TOT-018-L2-2",
+        "texto": "1. A evidência [3] indica que as internações obstétricas são aquelas onde `DIAG_PRINC` (Diagnóstico Principal) inicia com \"O\", referindo-se ao Capítulo XV da CID-10, que trata de complicações na gravidez, parto e puerpér",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "TOT-018-L2-2",
+        "texto": "2. A evidência [5] indica que a localidade é definida por `MUNIC_RES` = 172100 (Palmas).",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "TOT-018-L2-3",
+        "texto": "1. A evidência [3] indica que as internações obstétricas são aquelas onde `DIAG_PRINC` (Diagnóstico Principal) inicia com \"O\", referindo-se ao Capítulo XV da CID-10, que trata de complicações na gravidez, parto e puerpér",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "TOT-018-L2-3",
+        "texto": "2. A evidência [5] indica que a localidade é definida por `MUNIC_RES` = 172100 (Palmas).",
+        "de": "marcada",
+        "para": "verificada"
+      }
+    ]
+  },
+  "internacoes-granite8b": {
+    "frases": 906,
+    "verificadas": [
+      246,
+      285
+    ],
+    "mudancas": {
+      "marcada->verificada": 42,
+      "verificada->marcada": 3
+    },
+    "exemplos": [
+      {
+        "run_id": "TOT-001-L2-1",
+        "texto": "1. A evidência [1] indica que a coleta de dados se concentra nas internações de Palmas (MUNIC_RES = 172100).",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "TOT-001-L2-2",
+        "texto": "1. A evidência [1] indica que a coleta de dados se concentra nas internações de Palmas (MUNIC_RES = 172100).",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "TOT-001-L2-3",
+        "texto": "1. A evidência [1] indica que a coleta de dados se concentra nas internações de Palmas (MUNIC_RES = 172100).",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "TOT-003-L2-1",
+        "texto": "1. A evidência [1] indica que a coleta de dados se concentra nas internações de Palmas (MUNIC_RES = 172100).",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "TOT-003-L2-2",
+        "texto": "1. A evidência [1] indica que a coleta de dados se concentra nas internações de Palmas (MUNIC_RES = 172100).",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "TOT-003-L2-3",
+        "texto": "1. A evidência [1] indica que a coleta de dados se concentra nas internações de Palmas (MUNIC_RES = 172100).",
+        "de": "marcada",
+        "para": "verificada"
+      }
+    ]
+  },
+  "internacoes-sonnet": {
+    "frases": 1160,
+    "verificadas": [
+      370,
+      375
+    ],
+    "mudancas": {
+      "marcada->verificada": 5
+    },
+    "exemplos": [
+      {
+        "run_id": "TOT-006-L2-1",
+        "texto": "**Limites da evidência:**\n- Os dados mensais de 2013 fornecidos cobrem apenas janeiro a novembro [10–20]; não há registro de dezembro entre as evidências, então não é possível conferir o total anual de 4.878 pela soma do",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "AGE-010-L2-1",
+        "texto": "Os onze meses informados somam 24 [2–12]: jan 1, fev 2, mar 2, abr 4, mai 2, jun 1, jul 3, ago 1, set 2, nov 4 e dez 2.",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "AGE-010-L2-2",
+        "texto": "- A soma dos valores mensais disponíveis também dá 24: jan=1, fev=2, mar=2, abr=4, mai=2, jun=1, jul=3, ago=1, set=2, nov=4 e dez=2 [2-12].\n- Não há registro para outubro (mês 10) entre as evidências.",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "ADV-001-L2-1",
+        "texto": "3. **O escopo dos dados é restrito.** A série refere-se a internações com diagnóstico principal no Capítulo XV (gravidez, parto e puerpério) [11] de residentes de Palmas (MUNIC_RES = 172100) [2][4].",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "ADV-001-L2-3",
+        "texto": "3. **Setembro de 2018 é um valor isolado e baixo.** A série mensal mostra 90 internações em setembro de 2018 [20], contra 194 a 474 nos meses anteriores [12–19].",
+        "de": "marcada",
+        "para": "verificada"
+      }
+    ]
+  },
+  "internacoes-opus": {
+    "frases": 1741,
+    "verificadas": [
+      411,
+      413
+    ],
+    "mudancas": {
+      "verificada->marcada": 6,
+      "marcada->verificada": 8
+    },
+    "exemplos": [
+      {
+        "run_id": "AGE-002-L2-3",
+        "texto": "- **Dezembro não aparece nas evidências.** Os registros mensais fornecidos cobrem apenas janeiro a novembro de 2009 [2–12].",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "AGE-010-L2-3",
+        "texto": "A soma dos registros mensais também dá 24: 1 + 2 + 2 + 4 + 2 + 1 + 3 + 1 + 2 + 4 + 2 = 24 [2–12].",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "ADV-001-L2-1",
+        "texto": "**O que os dados mostram:**\n- A série mensal de 2018 tem valores entre 194 e 474 internações de janeiro a agosto [12–19].",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "ADV-001-L2-2",
+        "texto": "Nos meses anteriores de 2018, os valores ficaram entre 194 e 474 [12–19].",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "ADV-004-L2-1",
+        "texto": "Esse total coincide com a soma das faixas etárias do mês: 3 + 43 + 99 + 107 + 68 + 40 + 10 = 370 [7–9, 11, 13–15].\n- Há registro de dezembro de 2025 para a faixa de 40–49 anos [16].",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "ADV-005-L2-1",
+        "texto": "5. **Há limitações da fonte.** O SIH/SUS cobre apenas internações financiadas pelo SUS.",
+        "de": "verificada",
+        "para": "marcada"
+      }
+    ]
+  },
+  "siconfi-qwen7b": {
+    "frases": 561,
+    "verificadas": [
+      252,
+      243
+    ],
+    "mudancas": {
+      "verificada->marcada": 18,
+      "marcada->verificada": 9
+    },
+    "exemplos": [
+      {
+        "run_id": "FIN-TOT-003-L2-1",
+        "texto": "De acordo com a evidência fornecida no arquivo `despesa_funcao_anual.csv`, o valor liquidado para a função Educação no exercício de 2017 foi de R$ 23.291.886,30.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "FIN-TOT-003-L2-2",
+        "texto": "De acordo com a evidência fornecida no arquivo `despesa_funcao_anual.csv`, o valor liquidado para a função Educação no exercício de 2017 foi de R$ 23.291.886,30.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "FIN-TOT-003-L2-3",
+        "texto": "De acordo com a evidência fornecida no arquivo `despesa_funcao_anual.csv`, o valor liquidado para a função Educação no exercício de 2017 foi de R$ 23.291.886,30.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "FIN-CMP-013-L2-1",
+        "texto": "A diferença da despesa liquidada na função Assistência Social entre 2017 e 2023 em Palmas/TO foi de R$ 5,569.656,21.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "FIN-CMP-013-L2-2",
+        "texto": "A diferença da despesa liquidada na função Assistência Social entre 2017 e 2023 em Palmas/TO foi de R$ 5,569.656,21.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "FIN-CMP-013-L2-3",
+        "texto": "A diferença da despesa liquidada na função Assistência Social entre 2017 e 2023 em Palmas/TO foi de R$ 5,569.656,21.",
+        "de": "verificada",
+        "para": "marcada"
+      }
+    ]
+  },
+  "siconfi-qwen14b": {
+    "frases": 387,
+    "verificadas": [
+      201,
+      195
+    ],
+    "mudancas": {
+      "verificada->marcada": 6
+    },
+    "exemplos": [
+      {
+        "run_id": "FIN-CMP-004-L2-1",
+        "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Saúde entre 2018 e 2020 no município de Palmas/TO foi de R$ 17.129.816,09.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "FIN-CMP-004-L2-2",
+        "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Saúde entre 2018 e 2020 no município de Palmas/TO foi de R$ 17.129.816,09.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "FIN-CMP-004-L2-3",
+        "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Saúde entre 2018 e 2020 no município de Palmas/TO foi de R$ 17.129.816,09.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "FIN-CMP-015-L2-1",
+        "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Saneamento entre 2018 e 2020 em Palmas/TO é de R$ 9.111.413,82.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "FIN-CMP-015-L2-2",
+        "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Saneamento entre 2018 e 2020 em Palmas/TO é de R$ 9.111.413,82.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "FIN-CMP-015-L2-3",
+        "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Saneamento entre 2018 e 2020 em Palmas/TO é de R$ 9.111.413,82.",
+        "de": "verificada",
+        "para": "marcada"
+      }
+    ]
+  },
+  "siconfi-granite8b": {
+    "frases": 753,
+    "verificadas": [
+      159,
+      150
+    ],
+    "mudancas": {
+      "marcada->verificada": 12,
+      "verificada->marcada": 21
+    },
+    "exemplos": [
+      {
+        "run_id": "FIN-TOT-004-L2-1",
+        "texto": "1. A quantia liquidada na função Educação em 2024 é de R$ 611.175.059,22 (evidência [12] despesa_funcao_anual.csv).",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "FIN-TOT-004-L2-2",
+        "texto": "1. A quantia liquidada na função Educação em 2024 é de R$ 611.175.059,22 (evidência [12] despesa_funcao_anual.csv).",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "FIN-TOT-004-L2-3",
+        "texto": "1. A quantia liquidada na função Educação em 2024 é de R$ 611.175.059,22 (evidência [12] despesa_funcao_anual.csv).",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "FIN-TOT-010-L2-1",
+        "texto": "2. O exercício em questão é 2019.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "FIN-TOT-010-L2-1",
+        "texto": "4. O valor liquidado para a função Saneamento em 2019 é R$ 40312182,88.",
+        "de": "marcada",
+        "para": "verificada"
+      },
+      {
+        "run_id": "FIN-TOT-010-L2-2",
+        "texto": "2. O exercício em questão é 2019.",
+        "de": "verificada",
+        "para": "marcada"
+      }
+    ]
+  },
+  "siconfi-sonnet": {
+    "frases": 791,
+    "verificadas": [
+      383,
+      383
+    ],
+    "mudancas": {},
+    "exemplos": []
+  },
+  "siconfi-opus": {
+    "frases": 1397,
+    "verificadas": [
+      463,
+      461
+    ],
+    "mudancas": {
+      "verificada->marcada": 2
+    },
+    "exemplos": [
+      {
+        "run_id": "FIN-COM-013-L2-3",
+        "texto": "Por isso não permitem comparar o empenhado de 2020 com o de outros anos.\n- A evidência [9] mostra diferença de -41.306.371,60 entre 2020 e 2025, exatamente igual ao liquidado de 2020.",
+        "de": "verificada",
+        "para": "marcada"
+      },
+      {
+        "run_id": "FIN-ADV-010-L2-3",
+        "texto": "2. Sem o valor absoluto liquidado em algum ano-base, nem os anos observados podem ser expressos em reais totais a partir dessas evidências.",
+        "de": "verificada",
+        "para": "marcada"
+      }
+    ]
+  }
+}

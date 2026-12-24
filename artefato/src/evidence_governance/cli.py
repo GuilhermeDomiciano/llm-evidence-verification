@@ -2,6 +2,7 @@ import argparse
 import csv
 import hashlib
 import json
+import os
 import re
 from collections.abc import Callable
 from datetime import UTC, date, datetime
@@ -84,7 +85,7 @@ from evidence_governance.integrity import sha256_text
 from evidence_governance.pipeline import GovernancePipeline
 from evidence_governance.retrieval import LexicalRetriever
 from evidence_governance.server import ServerBindError, build_server
-from evidence_governance.verification import ControlledVerifier, derivable_values
+from evidence_governance.verification import governed_verifier
 
 ANSWER = (
     "A cobertura vacinal contra sarampo em Palmas no 2º quadrimestre de 2026 foi 87,2%. "
@@ -145,11 +146,7 @@ def run_ask(question: str, manifest: Path, generator_name: str, top_k: int, audi
     result = GovernancePipeline(
         retriever=LexicalRetriever(corpus.units),
         generator=generator,
-        verifier=ControlledVerifier(
-            corpus.contexts,
-            derivable_values(corpus.units),
-            get_pack(corpus.domain).identifier_columns,
-        ),
+        verifier=governed_verifier(corpus),
         audit=JsonlHashChainAudit(audit_dir / "ask-audit.jsonl"),
     ).run(question, corpus, top_k=top_k)
     labels = {
@@ -273,20 +270,59 @@ class ProtocolMismatchError(ValueError):
     """Raised when a v2 run names a corpus or gold set the v2 protocol does not declare."""
 
 
-def declared_domain(root: Path, corpus_version: str, gold_version: str) -> dict[str, str]:
-    """The v2 protocol entry for this corpus and gold set, or a refusal."""
-    config = json.loads((root / "config" / "v2" / "experiment.json").read_text(encoding="utf-8"))
-    for entry in config["domains"].values():
-        if entry["corpus"] == corpus_version and entry["gold"] == gold_version:
-            return entry
+PROTOCOL_VERSIONS = ("v2", "v3", "v4")
+PROTOCOL_TEXT = {"v2": "v2.md", "v3": "v3-confirmatoria.md", "v4": "v4-configuracao-final.md"}
+
+
+def declared_protocol(
+    root: Path, corpus_version: str, gold_version: str
+) -> tuple[str, dict[str, str]]:
+    """The protocol version and entry that declare this corpus and gold set, or a refusal.
+
+    v3 (D-161) is the confirmatory round: same corpus, models and prompts as v2,
+    another gold and question set. Its config only adds domains.
+    """
+    for version in PROTOCOL_VERSIONS:
+        path = root / "config" / version / "experiment.json"
+        if not path.exists():
+            continue
+        config = json.loads(path.read_text(encoding="utf-8"))
+        for entry in config["domains"].values():
+            if entry["corpus"] == corpus_version and entry["gold"] == gold_version:
+                return version, entry
     raise ProtocolMismatchError(
-        f"corpus {corpus_version} com gabarito {gold_version} não está declarado em config/v2"
+        f"corpus {corpus_version} com gabarito {gold_version} não está declarado em config/v2 nem v3"
     )
 
 
-def protocol_digest(root: Path, prompts: str) -> str:
-    """One hash over the protocol text, the v2 config and the prompts the run used."""
+def declared_domain(root: Path, corpus_version: str, gold_version: str) -> dict[str, str]:
+    """The protocol entry for this corpus and gold set, or a refusal."""
+    return declared_protocol(root, corpus_version, gold_version)[1]
+
+
+def use_declared_questions(root: Path, corpus_version: str, gold_version: str) -> None:
+    """Point the domain pack at the question set the declared protocol names, if it names one."""
+    try:
+        entry = declared_domain(root, corpus_version, gold_version)
+    except ProtocolMismatchError, FileNotFoundError:
+        return
+    if "questions" in entry:
+        from evidence_governance.domains import siconfi
+
+        os.environ[siconfi.QUESTIONS_ENV] = str(entry["questions"])
+
+
+def protocol_digest(root: Path, prompts: str, version: str = "v2") -> str:
+    """One hash over the protocol text, the v2 config and the prompts the run used.
+
+    A v3 run also hashes its own protocol text and config.
+    """
     files = [root / "protocol" / "v2.md", root / "config" / "v2" / "experiment.json"]
+    if version != "v2":
+        files += [
+            root / "protocol" / PROTOCOL_TEXT[version],
+            root / "config" / version / "experiment.json",
+        ]
     files += sorted((root / "prompts" / prompts).glob("*.txt"))
     digest = hashlib.sha256()
     for path in files:
@@ -526,7 +562,11 @@ def measure_run(
         )
         report["provenance"]["top_k"] = top_k
         report["provenance"]["prompts"] = declared["prompts"]
-        report["provenance"]["protocol_sha256"] = protocol_digest(root, declared["prompts"])
+        version = declared_protocol(root, corpus_version, gold_version)[0]
+        report["provenance"]["protocol_version"] = version
+        report["provenance"]["protocol_sha256"] = protocol_digest(
+            root, declared["prompts"], version
+        )
         report["provenance"]["model_id"] = model_id
         report["provenance"]["models_seen"] = sorted(
             {str(record["model"]) for record in records if record.get("model")}
@@ -590,6 +630,8 @@ def main() -> int:
     siconfi_bench = subcommands.add_parser("build-siconfi-benchmark")
     siconfi_bench.add_argument("--evaluation-root", type=Path, default=Path("evaluation"))
     siconfi_bench.add_argument("--force", action="store_true")
+    siconfi_bench.add_argument("--version", default="siconfi-v1", help="nome do conjunto gerado")
+    siconfi_bench.add_argument("--seed", type=int, default=None, help="semente do sorteio")
     siconfi_corpus = subcommands.add_parser("build-siconfi-corpus")
     siconfi_corpus.add_argument("--source-root", type=Path, required=True)
     siconfi_corpus.add_argument("--output-root", type=Path, default=Path("evaluation"))
@@ -675,6 +717,12 @@ def main() -> int:
     usage.add_argument("--model", required=True, help="modelo declarado em config/v2")
     usage.add_argument("--pilot", type=int, default=3, help="chamadas reais por domínio")
     args = parser.parse_args()
+    if getattr(args, "corpus_version", None) and getattr(args, "gold_version", None):
+        use_declared_questions(
+            getattr(args, "evaluation_root", Path("evaluation")),
+            args.corpus_version,
+            args.gold_version,
+        )
     if args.command == "demo":
         return run_demo(args.audit_dir)
     if args.command == "ask":
@@ -763,20 +811,25 @@ def main() -> int:
         with table.open(encoding="utf-8") as data:
             rows = list(csv.DictReader(data, delimiter=";"))
         try:
-            refuse_overwrite(root / "gold" / "siconfi-v1" / "gold.jsonl", args.force)
+            refuse_overwrite(root / "gold" / args.version / "gold.jsonl", args.force)
         except FileExistsError as error:
             print(f"BENCHMARK RECUSADO: {error}")
             return 1
-        questions = generate_questions(rows)
+        if (args.version == "siconfi-v1") != (args.seed is None):
+            print("BENCHMARK RECUSADO: outro conjunto pede --seed, e o siconfi-v1 não aceita")
+            return 1
+        questions = (
+            generate_questions(rows) if args.seed is None else generate_questions(rows, args.seed)
+        )
         validate_question_inventory(questions, SICONFI_CATEGORIES)
         sha = hashlib.sha256(table.read_bytes()).hexdigest()
         gold = build_gold(rows, questions, table.name, sha)
-        (root / "questions" / "siconfi-v1").mkdir(parents=True, exist_ok=True)
-        (root / "gold" / "siconfi-v1").mkdir(parents=True, exist_ok=True)
-        (root / "questions" / "siconfi-v1" / "questions.json").write_text(
+        (root / "questions" / args.version).mkdir(parents=True, exist_ok=True)
+        (root / "gold" / args.version).mkdir(parents=True, exist_ok=True)
+        (root / "questions" / args.version / "questions.json").write_text(
             json.dumps(questions, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
         )
-        (root / "gold" / "siconfi-v1" / "gold.jsonl").write_text(
+        (root / "gold" / args.version / "gold.jsonl").write_text(
             "".join(json.dumps(g, ensure_ascii=False, sort_keys=True) + "\n" for g in gold),
             encoding="utf-8",
         )

@@ -10,6 +10,9 @@ Numbers from the monograph:
 
 - **Round v1** (Qwen2.5 7B): L1 displayed an unsourced number in 12 of 180 runs; L2 in none.
 - **Round v2** (5 models × 2 domains = 10 rounds): L2 reached the zero target in 1 of the 10. In the other 9 it displayed an unsourced number in 1.7% to 15.0% of runs, against 3.3% to 38.9% in L1. In a secondary reading defined after the measurement, none of these numbers reached the reader without the unverified mark.
+- **Corrected scorer**: reading fixes made after the measurement changed some of these rates. The largest change is L1 with Qwen2.5 7B on SICONFI, from 38.9% to 16.7%. The corrected records are in the rounds ending in `-d148`.
+- **Confirmatory round** (hypotheses frozen before measuring, 60 new SICONFI questions, 5 models): the drop in unsourced numbers was confirmed for 2 of the 5 models. The property that every unsourced number is flagged was **refuted**: 12 of 900 L2 runs displayed a malformed number as verified. The fix came later and has not been through a new preregistered round.
+- **Wrong cell**: 21 of 1,458 verified SICONFI sentences in the main round and 27 of 1,451 in the confirmatory round carried the value of another table cell. A later rule flags them (`evaluation/revisao-2026-12/conferencias-finais/`), but 23 of 500 deliberate swaps still pass.
 - The result supports **verifiability, not accuracy**. A neural inference verifier, evaluated separately, failed in both domains, and claims without numbers go out marked as unverified.
 
 ## Start here
@@ -27,22 +30,22 @@ Want to continue the work? Read [`CONTRIBUTING.md`](CONTRIBUTING.md), then [`doc
 
 This is the **reproduction package** of the thesis: the artifact, the frozen data, the records of each round and the method decision log. The text of the monograph and of the article, the working reports and the author's personal material are not included. Mentions of `monografia/`, `relatorios/` or `artigo/` in the documents point to that material, which is not here.
 
-No round needs to call a model to be checked. `./setup.sh reproduzir [rodada]` recomputes the metrics from the recorded answers and compares them with the versioned file. The audit trails are hash-chained; `uv run evidence-governance verify-anchors` (in `artefato/`) checks each one.
+No round needs to call a model to be checked. `./setup.sh reproduzir [rodada]` recomputes the metrics from the recorded answers and compares them with the versioned file; for example, `./setup.sh reproduzir v2-siconfi-granite8b-d160`. The number-reading code changed on 6 December 2026, so each round is recomputed exactly by the version that produced it: rounds ending in `-d160` with the current code, and the rounds the texts adopt, ending in `-d148`, after `git checkout f2c3003`. The audit trails are hash-chained; `uv run evidence-governance verify-anchors` (in `artefato/`) checks each one.
 
 ### Language
 
-The documentation is in English. Folder names, file names, code identifiers, CLI messages and some data files stay in Portuguese, because the code depends on them (for example `artefato/` is the artifact, `pesquisa/` is research, `dados/` is data and `rodada` is round). The method decision log (`pesquisa/decisoes.md`, D-001 to D-149) and the reference validation log are kept in Portuguese, as written during the research.
+The documentation is in English. Folder names, file names, code identifiers, CLI messages and some data files stay in Portuguese, because the code depends on them (for example `artefato/` is the artifact, `pesquisa/` is research, `dados/` is data and `rodada` is round). The method decision log (`pesquisa/decisoes.md`, D-001 to D-168; D-164 and D-165 deal only with where to submit the text and are left out) and the reference validation log are kept in Portuguese, as written during the research.
 
 ## Repository map
 
 | directory | contents |
 | --- | --- |
 | [`artefato/`](artefato/) | the artifact in Python 3.14 (`uv`, `pytest`, `ruff`): governed pipeline, domain packs, verifier, audit trail and the `evidence-governance` CLI |
-| `artefato/evaluation/` | frozen corpus, questions and gold answers, protocols (`protocol/v2.md`, `protocol/v2.1-metricas.md`), model configuration, records of each round (`runs/`) and review analyses (`revisao-2026-12/`) |
+| `artefato/evaluation/` | frozen corpus, questions and gold answers, protocols (`protocol/v2.md`, `protocol/v2.1-metricas.md`), model configuration, records of each round (`runs/`), confirmatory round (`confirmatoria/`), independent scorer (`regua-independente/`), cell binding and mutation test (`ligacao-celula/`), review analyses (`revisao-2026-12/`) and a compute-first comparator that has not been run yet (`calcula-antes/`) |
 | `artefato/audits/` | audit trails of each run (hash-chained) |
 | [`interface/`](interface/) | demonstration web interface, which only reads the audit trail |
 | [`pesquisa/`](pesquisa/) | method decision log (`decisoes.md`), references with validation status (`referencias.md`) and raw SICONFI data (`dados/siconfi/`) |
-| [`docs/`](docs/) | extension guide, demonstration and menu of follow-up thesis topics |
+| [`docs/`](docs/) | extension guide, demonstration, literature search report and menu of follow-up thesis topics |
 
 ## Documents
 

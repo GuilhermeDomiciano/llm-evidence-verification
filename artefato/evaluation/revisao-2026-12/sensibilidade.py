@@ -24,6 +24,11 @@ Para cada uma das 10 rodadas da matriz v2:
 A8: limite superior de Wilson 95 % para 0 promoções falsas em 8.
 
 Escreve `sensibilidade.json` e `sensibilidade.md` ao lado deste arquivo.
+
+Com o argumento `d148`, faz a mesma análise sobre as rodadas reaplicadas
+`<rodada>-d148` (governança e régua corrigidas, D-148) e escreve
+`sensibilidade-d148.json` e `sensibilidade-d148.md`, sem tocar nos arquivos
+originais (D-155).
 """
 
 import json
@@ -203,8 +208,21 @@ def markdown(data: dict) -> str:
     return "\n".join(lines)
 
 
+def d148_specs() -> list[tuple]:
+    """As dez rodadas da matriz com a governança e a régua corrigidas (D-148)."""
+    out = []
+    for name, corpus, gold, trails, model, domain in numeros.RUNS:
+        if name == "v1":
+            continue
+        base = name.removesuffix("-d137")
+        out.append((f"{base}-d148", corpus, gold, f"audits/runs/{base}-d148", model, domain))
+    return out
+
+
 def main() -> int:
-    runs = [numeros.Run(*spec) for spec in numeros.RUNS if spec[0] != "v1"]
+    d148 = len(sys.argv) > 1 and sys.argv[1] == "d148"
+    specs = d148_specs() if d148 else [spec for spec in numeros.RUNS if spec[0] != "v1"]
+    runs = [numeros.Run(*spec) for spec in specs]
     if len(runs) != 10:
         raise SystemExit(f"esperadas 10 rodadas da matriz v2, vieram {len(runs)}")
     data: dict = {
@@ -231,10 +249,13 @@ def main() -> int:
                 )
     data["a8"] = wilson_a8()
 
-    (HERE / "sensibilidade.json").write_text(
+    stem = "sensibilidade-d148" if d148 else "sensibilidade"
+    if d148:
+        data["decision"] = "D-148 (rodadas reaplicadas), D-155"
+    (HERE / f"{stem}.json").write_text(
         json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8"
     )
-    (HERE / "sensibilidade.md").write_text(markdown(data) + "\n", encoding="utf-8")
+    (HERE / f"{stem}.md").write_text(markdown(data) + "\n", encoding="utf-8")
     print(markdown(data))
     return 0
 

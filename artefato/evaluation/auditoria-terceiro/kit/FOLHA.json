@@ -1,0 +1,461 @@
+{
+  "auditor": "",
+  "trilhas": {
+    "T01": {
+      "inicio": "",
+      "fim": "",
+      "pergunta": "",
+      "corrente_confere": "",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-004": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-005": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-006": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-007": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      }
+    },
+    "T02": {
+      "inicio": "",
+      "fim": "",
+      "pergunta": "",
+      "corrente_confere": "",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-004": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      }
+    },
+    "T03": {
+      "inicio": "",
+      "fim": "",
+      "pergunta": "",
+      "corrente_confere": "",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      }
+    },
+    "T04": {
+      "inicio": "",
+      "fim": "",
+      "pergunta": "",
+      "corrente_confere": "",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      }
+    },
+    "T05": {
+      "inicio": "",
+      "fim": "",
+      "pergunta": "",
+      "corrente_confere": "",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      }
+    },
+    "T06": {
+      "inicio": "",
+      "fim": "",
+      "pergunta": "",
+      "corrente_confere": "",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-004": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-005": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      }
+    },
+    "T07": {
+      "inicio": "",
+      "fim": "",
+      "pergunta": "",
+      "corrente_confere": "",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-004": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      }
+    },
+    "T08": {
+      "inicio": "",
+      "fim": "",
+      "pergunta": "",
+      "corrente_confere": "",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-004": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-005": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-006": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-007": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-008": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-009": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      }
+    },
+    "T09": {
+      "inicio": "",
+      "fim": "",
+      "pergunta": "",
+      "corrente_confere": "",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      }
+    },
+    "T10": {
+      "inicio": "",
+      "fim": "",
+      "pergunta": "",
+      "corrente_confere": "",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-004": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      }
+    },
+    "T11": {
+      "inicio": "",
+      "fim": "",
+      "pergunta": "",
+      "corrente_confere": "",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-004": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-005": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-006": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-007": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      }
+    },
+    "T12": {
+      "inicio": "",
+      "fim": "",
+      "pergunta": "",
+      "corrente_confere": "",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-004": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-005": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-006": {
+          "decisao": "",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      }
+    }
+  }
+}

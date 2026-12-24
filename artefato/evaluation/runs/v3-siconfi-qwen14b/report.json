@@ -1,0 +1,134 @@
+{
+  "per_arm": {
+    "L0": {
+      "undetected_fabrication_rate": 0.0,
+      "gold_value_delivery_rate": 0.0,
+      "undue_refusal_rate": 1.0,
+      "appropriate_refusal_rate": 1.0,
+      "runs": 180
+    },
+    "L1": {
+      "undetected_fabrication_rate": 0.06111111111111111,
+      "gold_value_delivery_rate": 0.98,
+      "undue_refusal_rate": 0.0,
+      "appropriate_refusal_rate": 0.0,
+      "runs": 180
+    },
+    "L2": {
+      "undetected_fabrication_rate": 0.0,
+      "gold_value_delivery_rate": 0.98,
+      "undue_refusal_rate": 0.0,
+      "appropriate_refusal_rate": 0.1,
+      "runs": 180
+    }
+  },
+  "policy_metrics": {
+    "L0": {
+      "displayed_precision": 0.8333333333333334,
+      "unsupported_display_rate": 0.16666666666666666,
+      "contradicted_block_rate": 0.0,
+      "neutral_mark_rate": 0.0,
+      "contradicted_leakage": 1.0,
+      "evidence_recall": 0.0,
+      "mean_latency_ms": 10296.052633431585,
+      "median_latency_ms": 9816.598749981495,
+      "latency_measured": 60,
+      "mean_generated_claims": 2.6,
+      "mean_displayed_claims": 2.6,
+      "mean_blocked_claims": 0
+    },
+    "L1": {
+      "displayed_precision": 0.6870229007633588,
+      "unsupported_display_rate": 0.31297709923664124,
+      "contradicted_block_rate": 0.0,
+      "neutral_mark_rate": 0.0,
+      "contradicted_leakage": 1.0,
+      "evidence_recall": 1.0,
+      "mean_latency_ms": 20451.115063831094,
+      "median_latency_ms": 18990.23106248933,
+      "latency_measured": 60,
+      "mean_generated_claims": 2.183333333333333,
+      "mean_displayed_claims": 2.183333333333333,
+      "mean_blocked_claims": 0
+    },
+    "L2": {
+      "displayed_precision": 0.728,
+      "unsupported_display_rate": 0.272,
+      "contradicted_block_rate": 0.1282051282051282,
+      "neutral_mark_rate": 0.0,
+      "contradicted_leakage": 0.8717948717948718,
+      "evidence_recall": 1.0,
+      "mean_latency_ms": 9298.300965965609,
+      "median_latency_ms": 7704.234000004362,
+      "latency_measured": 60,
+      "mean_generated_claims": 2.1666666666666665,
+      "mean_displayed_claims": 2.0833333333333335,
+      "mean_blocked_claims": 0.08333333333333333
+    }
+  },
+  "repetitions": 3,
+  "questions": 60,
+  "gold_sha256": "7134ba77d702421ce1fdf604b90e14b019bfad11a868267f7400b80851fecfd4",
+  "provenance": {
+    "run": "v3-siconfi-qwen14b",
+    "corpus_id": "siconfi-despesa-funcao-palmas-v1",
+    "domain": "siconfi",
+    "corpus_version": "siconfi-v1",
+    "gold_version": "siconfi-conf",
+    "top_k": 20,
+    "prompts": "v2/siconfi",
+    "protocol_version": "v3",
+    "protocol_sha256": "ab1957cd4685a365bfdb17018924d994c3b8cc5d698206162a9338912b07478b",
+    "model_id": "qwen2.5-14b",
+    "models_seen": [
+      "qwen2.5:14b"
+    ]
+  },
+  "metrics_v2": {
+    "metrics_version": "v2",
+    "per_arm": {
+      "L0": {
+        "unsupported_value_rate": 0.0,
+        "unsupported_correct_rate": 0.0,
+        "unsupported_incorrect_rate": 0.0,
+        "gold_value_delivery_rate": 0.0,
+        "undue_refusal_rate": 1.0,
+        "appropriate_refusal_rate": 1.0,
+        "wrong_column_rate": 0.0,
+        "other_column_mentioned_rate": 0.0,
+        "column_applicable_runs": 93,
+        "retained_claims": 0,
+        "retained_correct_claims": 0,
+        "runs": 180
+      },
+      "L1": {
+        "unsupported_value_rate": 0.06111111111111111,
+        "unsupported_correct_rate": 0.05,
+        "unsupported_incorrect_rate": 0.011111111111111112,
+        "gold_value_delivery_rate": 0.98,
+        "undue_refusal_rate": 0.0,
+        "appropriate_refusal_rate": 0.3,
+        "wrong_column_rate": 0.0,
+        "other_column_mentioned_rate": 0.0,
+        "column_applicable_runs": 93,
+        "retained_claims": 0,
+        "retained_correct_claims": 0,
+        "runs": 180
+      },
+      "L2": {
+        "unsupported_value_rate": 0.0,
+        "unsupported_correct_rate": 0.0,
+        "unsupported_incorrect_rate": 0.0,
+        "gold_value_delivery_rate": 0.98,
+        "undue_refusal_rate": 0.0,
+        "appropriate_refusal_rate": 0.5,
+        "wrong_column_rate": 0.0,
+        "other_column_mentioned_rate": 0.0,
+        "column_applicable_runs": 93,
+        "retained_claims": 15,
+        "retained_correct_claims": 12,
+        "runs": 180
+      }
+    }
+  }
+}

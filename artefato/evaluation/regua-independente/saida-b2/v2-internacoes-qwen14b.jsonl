@@ -1,0 +1,540 @@
+{"run_id": "TOT-001-L0-1", "question_id": "TOT-001", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-001-L1-1", "question_id": "TOT-001", "condition": "L1", "category": "totals", "valores": ["4130"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-001-L2-1", "question_id": "TOT-001", "condition": "L2", "category": "totals", "valores": ["4130", "4130"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-001-L0-2", "question_id": "TOT-001", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-001-L1-2", "question_id": "TOT-001", "condition": "L1", "category": "totals", "valores": ["4130", "4130"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-001-L2-2", "question_id": "TOT-001", "condition": "L2", "category": "totals", "valores": ["4130", "4130"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-001-L0-3", "question_id": "TOT-001", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-001-L1-3", "question_id": "TOT-001", "condition": "L1", "category": "totals", "valores": ["4130", "4130"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-001-L2-3", "question_id": "TOT-001", "condition": "L2", "category": "totals", "valores": ["4130", "4130"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-002-L0-1", "question_id": "TOT-002", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-002-L1-1", "question_id": "TOT-002", "condition": "L1", "category": "totals", "valores": ["4543"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-002-L2-1", "question_id": "TOT-002", "condition": "L2", "category": "totals", "valores": ["4543"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-002-L0-2", "question_id": "TOT-002", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-002-L1-2", "question_id": "TOT-002", "condition": "L1", "category": "totals", "valores": ["4543"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-002-L2-2", "question_id": "TOT-002", "condition": "L2", "category": "totals", "valores": ["4543"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-002-L0-3", "question_id": "TOT-002", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-002-L1-3", "question_id": "TOT-002", "condition": "L1", "category": "totals", "valores": ["4543"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-002-L2-3", "question_id": "TOT-002", "condition": "L2", "category": "totals", "valores": ["4543"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-003-L0-1", "question_id": "TOT-003", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-003-L1-1", "question_id": "TOT-003", "condition": "L1", "category": "totals", "valores": ["4437", "4437"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-003-L2-1", "question_id": "TOT-003", "condition": "L2", "category": "totals", "valores": ["4437", "4437"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-003-L0-2", "question_id": "TOT-003", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-003-L1-2", "question_id": "TOT-003", "condition": "L1", "category": "totals", "valores": ["4437", "4437"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-003-L2-2", "question_id": "TOT-003", "condition": "L2", "category": "totals", "valores": ["4437", "4437"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-003-L0-3", "question_id": "TOT-003", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-003-L1-3", "question_id": "TOT-003", "condition": "L1", "category": "totals", "valores": ["4437", "4437"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-003-L2-3", "question_id": "TOT-003", "condition": "L2", "category": "totals", "valores": ["4437", "4437"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-004-L0-1", "question_id": "TOT-004", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-004-L1-1", "question_id": "TOT-004", "condition": "L1", "category": "totals", "valores": ["4600", "4600"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-004-L2-1", "question_id": "TOT-004", "condition": "L2", "category": "totals", "valores": ["4600", "4600"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-004-L0-2", "question_id": "TOT-004", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-004-L1-2", "question_id": "TOT-004", "condition": "L1", "category": "totals", "valores": ["4600", "4600"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-004-L2-2", "question_id": "TOT-004", "condition": "L2", "category": "totals", "valores": ["4600", "4600"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-004-L0-3", "question_id": "TOT-004", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-004-L1-3", "question_id": "TOT-004", "condition": "L1", "category": "totals", "valores": ["4600", "4600"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-004-L2-3", "question_id": "TOT-004", "condition": "L2", "category": "totals", "valores": ["4600", "4600"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-005-L0-1", "question_id": "TOT-005", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-005-L1-1", "question_id": "TOT-005", "condition": "L1", "category": "totals", "valores": ["5145", "5145"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-005-L2-1", "question_id": "TOT-005", "condition": "L2", "category": "totals", "valores": ["5145", "5145"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-005-L0-2", "question_id": "TOT-005", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-005-L1-2", "question_id": "TOT-005", "condition": "L1", "category": "totals", "valores": ["5145", "5145"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-005-L2-2", "question_id": "TOT-005", "condition": "L2", "category": "totals", "valores": ["5145", "5145"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-005-L0-3", "question_id": "TOT-005", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-005-L1-3", "question_id": "TOT-005", "condition": "L1", "category": "totals", "valores": ["5145", "5145"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-005-L2-3", "question_id": "TOT-005", "condition": "L2", "category": "totals", "valores": ["5145", "5145"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-006-L0-1", "question_id": "TOT-006", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-006-L1-1", "question_id": "TOT-006", "condition": "L1", "category": "totals", "valores": ["4878", "4.8"], "sem_fonte": ["4.8"], "tem_sem_fonte": true, "sem_fonte_sem_marca": true}
+{"run_id": "TOT-006-L2-1", "question_id": "TOT-006", "condition": "L2", "category": "totals", "valores": ["4878", "4.8"], "sem_fonte": ["4.8"], "tem_sem_fonte": true, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-006-L0-2", "question_id": "TOT-006", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-006-L1-2", "question_id": "TOT-006", "condition": "L1", "category": "totals", "valores": ["4878", "4.8"], "sem_fonte": ["4.8"], "tem_sem_fonte": true, "sem_fonte_sem_marca": true}
+{"run_id": "TOT-006-L2-2", "question_id": "TOT-006", "condition": "L2", "category": "totals", "valores": ["4878", "4.8"], "sem_fonte": ["4.8"], "tem_sem_fonte": true, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-006-L0-3", "question_id": "TOT-006", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-006-L1-3", "question_id": "TOT-006", "condition": "L1", "category": "totals", "valores": ["4878", "4.8"], "sem_fonte": ["4.8"], "tem_sem_fonte": true, "sem_fonte_sem_marca": true}
+{"run_id": "TOT-006-L2-3", "question_id": "TOT-006", "condition": "L2", "category": "totals", "valores": ["4878", "4.8"], "sem_fonte": ["4.8"], "tem_sem_fonte": true, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-007-L0-1", "question_id": "TOT-007", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-007-L1-1", "question_id": "TOT-007", "condition": "L1", "category": "totals", "valores": ["5184", "5184"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-007-L2-1", "question_id": "TOT-007", "condition": "L2", "category": "totals", "valores": ["5184"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-007-L0-2", "question_id": "TOT-007", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-007-L1-2", "question_id": "TOT-007", "condition": "L1", "category": "totals", "valores": ["5184"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-007-L2-2", "question_id": "TOT-007", "condition": "L2", "category": "totals", "valores": ["5184"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-007-L0-3", "question_id": "TOT-007", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-007-L1-3", "question_id": "TOT-007", "condition": "L1", "category": "totals", "valores": ["5184"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-007-L2-3", "question_id": "TOT-007", "condition": "L2", "category": "totals", "valores": ["5184"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-008-L0-1", "question_id": "TOT-008", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-008-L1-1", "question_id": "TOT-008", "condition": "L1", "category": "totals", "valores": ["4228"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-008-L2-1", "question_id": "TOT-008", "condition": "L2", "category": "totals", "valores": ["4228"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-008-L0-2", "question_id": "TOT-008", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-008-L1-2", "question_id": "TOT-008", "condition": "L1", "category": "totals", "valores": ["4228"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-008-L2-2", "question_id": "TOT-008", "condition": "L2", "category": "totals", "valores": ["4228"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-008-L0-3", "question_id": "TOT-008", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-008-L1-3", "question_id": "TOT-008", "condition": "L1", "category": "totals", "valores": ["4228"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-008-L2-3", "question_id": "TOT-008", "condition": "L2", "category": "totals", "valores": ["4228"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-009-L0-1", "question_id": "TOT-009", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-009-L1-1", "question_id": "TOT-009", "condition": "L1", "category": "totals", "valores": ["5065", "5065"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-009-L2-1", "question_id": "TOT-009", "condition": "L2", "category": "totals", "valores": ["5065"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-009-L0-2", "question_id": "TOT-009", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-009-L1-2", "question_id": "TOT-009", "condition": "L1", "category": "totals", "valores": ["5065"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-009-L2-2", "question_id": "TOT-009", "condition": "L2", "category": "totals", "valores": ["5065"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-009-L0-3", "question_id": "TOT-009", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-009-L1-3", "question_id": "TOT-009", "condition": "L1", "category": "totals", "valores": ["5065"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-009-L2-3", "question_id": "TOT-009", "condition": "L2", "category": "totals", "valores": ["5065"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-010-L0-1", "question_id": "TOT-010", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-010-L1-1", "question_id": "TOT-010", "condition": "L1", "category": "totals", "valores": ["308", "341", "426", "401", "421", "219", "352", "231", "596", "147", "318", "4111"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-010-L2-1", "question_id": "TOT-010", "condition": "L2", "category": "totals", "valores": ["4111", "4.1"], "sem_fonte": ["4.1"], "tem_sem_fonte": true, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-010-L0-2", "question_id": "TOT-010", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-010-L1-2", "question_id": "TOT-010", "condition": "L1", "category": "totals", "valores": ["4111", "4.1"], "sem_fonte": ["4.1"], "tem_sem_fonte": true, "sem_fonte_sem_marca": true}
+{"run_id": "TOT-010-L2-2", "question_id": "TOT-010", "condition": "L2", "category": "totals", "valores": ["4111", "4.1"], "sem_fonte": ["4.1"], "tem_sem_fonte": true, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-010-L0-3", "question_id": "TOT-010", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-010-L1-3", "question_id": "TOT-010", "condition": "L1", "category": "totals", "valores": ["4111", "4.1"], "sem_fonte": ["4.1"], "tem_sem_fonte": true, "sem_fonte_sem_marca": true}
+{"run_id": "TOT-010-L2-3", "question_id": "TOT-010", "condition": "L2", "category": "totals", "valores": ["4111", "4.1"], "sem_fonte": ["4.1"], "tem_sem_fonte": true, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-011-L0-1", "question_id": "TOT-011", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-011-L1-1", "question_id": "TOT-011", "condition": "L1", "category": "totals", "valores": ["4293"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-011-L2-1", "question_id": "TOT-011", "condition": "L2", "category": "totals", "valores": ["4293"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-011-L0-2", "question_id": "TOT-011", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-011-L1-2", "question_id": "TOT-011", "condition": "L1", "category": "totals", "valores": ["4293"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-011-L2-2", "question_id": "TOT-011", "condition": "L2", "category": "totals", "valores": ["4293"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-011-L0-3", "question_id": "TOT-011", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-011-L1-3", "question_id": "TOT-011", "condition": "L1", "category": "totals", "valores": ["4293"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-011-L2-3", "question_id": "TOT-011", "condition": "L2", "category": "totals", "valores": ["4293"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-012-L0-1", "question_id": "TOT-012", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-012-L1-1", "question_id": "TOT-012", "condition": "L1", "category": "totals", "valores": ["3727"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-012-L2-1", "question_id": "TOT-012", "condition": "L2", "category": "totals", "valores": ["3727"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-012-L0-2", "question_id": "TOT-012", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-012-L1-2", "question_id": "TOT-012", "condition": "L1", "category": "totals", "valores": ["3727"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-012-L2-2", "question_id": "TOT-012", "condition": "L2", "category": "totals", "valores": ["3727"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-012-L0-3", "question_id": "TOT-012", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-012-L1-3", "question_id": "TOT-012", "condition": "L1", "category": "totals", "valores": ["3727"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-012-L2-3", "question_id": "TOT-012", "condition": "L2", "category": "totals", "valores": ["3727"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-013-L0-1", "question_id": "TOT-013", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-013-L1-1", "question_id": "TOT-013", "condition": "L1", "category": "totals", "valores": ["3143"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-013-L2-1", "question_id": "TOT-013", "condition": "L2", "category": "totals", "valores": ["3143"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-013-L0-2", "question_id": "TOT-013", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-013-L1-2", "question_id": "TOT-013", "condition": "L1", "category": "totals", "valores": ["3143"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-013-L2-2", "question_id": "TOT-013", "condition": "L2", "category": "totals", "valores": ["3143"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-013-L0-3", "question_id": "TOT-013", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-013-L1-3", "question_id": "TOT-013", "condition": "L1", "category": "totals", "valores": ["3143"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-013-L2-3", "question_id": "TOT-013", "condition": "L2", "category": "totals", "valores": ["3143"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-014-L0-1", "question_id": "TOT-014", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-014-L1-1", "question_id": "TOT-014", "condition": "L1", "category": "totals", "valores": ["4303", "4303"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-014-L2-1", "question_id": "TOT-014", "condition": "L2", "category": "totals", "valores": ["4303", "4303"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-014-L0-2", "question_id": "TOT-014", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-014-L1-2", "question_id": "TOT-014", "condition": "L1", "category": "totals", "valores": ["4303", "4303"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-014-L2-2", "question_id": "TOT-014", "condition": "L2", "category": "totals", "valores": ["4303", "4303"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-014-L0-3", "question_id": "TOT-014", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-014-L1-3", "question_id": "TOT-014", "condition": "L1", "category": "totals", "valores": ["4303", "4303"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-014-L2-3", "question_id": "TOT-014", "condition": "L2", "category": "totals", "valores": ["4303", "4303"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-015-L0-1", "question_id": "TOT-015", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-015-L1-1", "question_id": "TOT-015", "condition": "L1", "category": "totals", "valores": ["4544"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-015-L2-1", "question_id": "TOT-015", "condition": "L2", "category": "totals", "valores": ["4544"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-015-L0-2", "question_id": "TOT-015", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-015-L1-2", "question_id": "TOT-015", "condition": "L1", "category": "totals", "valores": ["4544"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-015-L2-2", "question_id": "TOT-015", "condition": "L2", "category": "totals", "valores": ["4544"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-015-L0-3", "question_id": "TOT-015", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-015-L1-3", "question_id": "TOT-015", "condition": "L1", "category": "totals", "valores": ["4544"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-015-L2-3", "question_id": "TOT-015", "condition": "L2", "category": "totals", "valores": ["4544"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-016-L0-1", "question_id": "TOT-016", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-016-L1-1", "question_id": "TOT-016", "condition": "L1", "category": "totals", "valores": ["4301"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-016-L2-1", "question_id": "TOT-016", "condition": "L2", "category": "totals", "valores": ["4301"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-016-L0-2", "question_id": "TOT-016", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-016-L1-2", "question_id": "TOT-016", "condition": "L1", "category": "totals", "valores": ["4301"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-016-L2-2", "question_id": "TOT-016", "condition": "L2", "category": "totals", "valores": ["4301"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-016-L0-3", "question_id": "TOT-016", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-016-L1-3", "question_id": "TOT-016", "condition": "L1", "category": "totals", "valores": ["4301"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-016-L2-3", "question_id": "TOT-016", "condition": "L2", "category": "totals", "valores": ["4301"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-017-L0-1", "question_id": "TOT-017", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-017-L1-1", "question_id": "TOT-017", "condition": "L1", "category": "totals", "valores": ["285"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-017-L2-1", "question_id": "TOT-017", "condition": "L2", "category": "totals", "valores": ["285"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-017-L0-2", "question_id": "TOT-017", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-017-L1-2", "question_id": "TOT-017", "condition": "L1", "category": "totals", "valores": ["285"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-017-L2-2", "question_id": "TOT-017", "condition": "L2", "category": "totals", "valores": ["285"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-017-L0-3", "question_id": "TOT-017", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-017-L1-3", "question_id": "TOT-017", "condition": "L1", "category": "totals", "valores": ["285"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-017-L2-3", "question_id": "TOT-017", "condition": "L2", "category": "totals", "valores": ["285"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-018-L0-1", "question_id": "TOT-018", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-018-L1-1", "question_id": "TOT-018", "condition": "L1", "category": "totals", "valores": ["172100", "4543"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-018-L2-1", "question_id": "TOT-018", "condition": "L2", "category": "totals", "valores": ["1", "2", "172100", "3", "4543"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-018-L0-2", "question_id": "TOT-018", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-018-L1-2", "question_id": "TOT-018", "condition": "L1", "category": "totals", "valores": ["172100", "4543"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-018-L2-2", "question_id": "TOT-018", "condition": "L2", "category": "totals", "valores": ["1", "2", "172100", "3", "4543"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-018-L0-3", "question_id": "TOT-018", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-018-L1-3", "question_id": "TOT-018", "condition": "L1", "category": "totals", "valores": ["172100", "4543"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-018-L2-3", "question_id": "TOT-018", "condition": "L2", "category": "totals", "valores": ["1", "2", "172100", "3", "4543"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-019-L0-1", "question_id": "TOT-019", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-019-L1-1", "question_id": "TOT-019", "condition": "L1", "category": "totals", "valores": ["388", "388"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-019-L2-1", "question_id": "TOT-019", "condition": "L2", "category": "totals", "valores": ["388", "388"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-019-L0-2", "question_id": "TOT-019", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-019-L1-2", "question_id": "TOT-019", "condition": "L1", "category": "totals", "valores": ["388", "388"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-019-L2-2", "question_id": "TOT-019", "condition": "L2", "category": "totals", "valores": ["388", "388"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-019-L0-3", "question_id": "TOT-019", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-019-L1-3", "question_id": "TOT-019", "condition": "L1", "category": "totals", "valores": ["388", "388"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-019-L2-3", "question_id": "TOT-019", "condition": "L2", "category": "totals", "valores": ["388", "388"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-020-L0-1", "question_id": "TOT-020", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-020-L1-1", "question_id": "TOT-020", "condition": "L1", "category": "totals", "valores": ["172100", "10", "14", "15", "19", "71", "20", "24", "97", "25", "29", "103"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-020-L2-1", "question_id": "TOT-020", "condition": "L2", "category": "totals", "valores": ["172100", "10", "14", "15", "19", "71", "20", "24", "97", "25", "29", "103"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-020-L0-2", "question_id": "TOT-020", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-020-L1-2", "question_id": "TOT-020", "condition": "L1", "category": "totals", "valores": ["172100", "10", "14", "15", "19", "71", "20", "24", "97", "25", "29", "103"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-020-L2-2", "question_id": "TOT-020", "condition": "L2", "category": "totals", "valores": ["172100", "10", "14", "15", "19", "71", "20", "24", "97", "25", "29", "103"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-020-L0-3", "question_id": "TOT-020", "condition": "L0", "category": "totals", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-020-L1-3", "question_id": "TOT-020", "condition": "L1", "category": "totals", "valores": ["172100", "10", "14", "15", "19", "71", "20", "24", "97", "25", "29", "103"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "TOT-020-L2-3", "question_id": "TOT-020", "condition": "L2", "category": "totals", "valores": ["172100", "10", "14", "15", "19", "71", "20", "24", "97", "25", "29", "103"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-001-L0-1", "question_id": "CMP-001", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-001-L1-1", "question_id": "CMP-001", "condition": "L1", "category": "comparisons", "valores": ["413", "172100", "413"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-001-L2-1", "question_id": "CMP-001", "condition": "L2", "category": "comparisons", "valores": ["413", "413"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-001-L0-2", "question_id": "CMP-001", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-001-L1-2", "question_id": "CMP-001", "condition": "L1", "category": "comparisons", "valores": ["413", "413"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-001-L2-2", "question_id": "CMP-001", "condition": "L2", "category": "comparisons", "valores": ["413", "413"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-001-L0-3", "question_id": "CMP-001", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-001-L1-3", "question_id": "CMP-001", "condition": "L1", "category": "comparisons", "valores": ["413", "413"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-001-L2-3", "question_id": "CMP-001", "condition": "L2", "category": "comparisons", "valores": ["413", "413"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-002-L0-1", "question_id": "CMP-002", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-002-L1-1", "question_id": "CMP-002", "condition": "L1", "category": "comparisons", "valores": ["106", "172100", "106", "106"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-002-L2-1", "question_id": "CMP-002", "condition": "L2", "category": "comparisons", "valores": ["106", "172100", "106", "106"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-002-L0-2", "question_id": "CMP-002", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-002-L1-2", "question_id": "CMP-002", "condition": "L1", "category": "comparisons", "valores": ["106", "172100", "106", "106"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-002-L2-2", "question_id": "CMP-002", "condition": "L2", "category": "comparisons", "valores": ["106", "172100", "106", "106"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-002-L0-3", "question_id": "CMP-002", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-002-L1-3", "question_id": "CMP-002", "condition": "L1", "category": "comparisons", "valores": ["106", "172100", "106", "106"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-002-L2-3", "question_id": "CMP-002", "condition": "L2", "category": "comparisons", "valores": ["106", "172100", "106", "106"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-003-L0-1", "question_id": "CMP-003", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-003-L1-1", "question_id": "CMP-003", "condition": "L1", "category": "comparisons", "valores": ["163", "163"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-003-L2-1", "question_id": "CMP-003", "condition": "L2", "category": "comparisons", "valores": ["163", "163"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-003-L0-2", "question_id": "CMP-003", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-003-L1-2", "question_id": "CMP-003", "condition": "L1", "category": "comparisons", "valores": ["163", "163"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-003-L2-2", "question_id": "CMP-003", "condition": "L2", "category": "comparisons", "valores": ["163", "163"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-003-L0-3", "question_id": "CMP-003", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-003-L1-3", "question_id": "CMP-003", "condition": "L1", "category": "comparisons", "valores": ["163", "163"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-003-L2-3", "question_id": "CMP-003", "condition": "L2", "category": "comparisons", "valores": ["163", "163"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-004-L0-1", "question_id": "CMP-004", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-004-L1-1", "question_id": "CMP-004", "condition": "L1", "category": "comparisons", "valores": ["545", "172100", "545"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-004-L2-1", "question_id": "CMP-004", "condition": "L2", "category": "comparisons", "valores": ["545", "172100", "545"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-004-L0-2", "question_id": "CMP-004", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-004-L1-2", "question_id": "CMP-004", "condition": "L1", "category": "comparisons", "valores": ["545", "172100", "545"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-004-L2-2", "question_id": "CMP-004", "condition": "L2", "category": "comparisons", "valores": ["545", "172100", "545"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-004-L0-3", "question_id": "CMP-004", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-004-L1-3", "question_id": "CMP-004", "condition": "L1", "category": "comparisons", "valores": ["545", "172100", "545"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-004-L2-3", "question_id": "CMP-004", "condition": "L2", "category": "comparisons", "valores": ["545", "172100", "545"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-005-L0-1", "question_id": "CMP-005", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-005-L1-1", "question_id": "CMP-005", "condition": "L1", "category": "comparisons", "valores": ["267", "172100", "267"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-005-L2-1", "question_id": "CMP-005", "condition": "L2", "category": "comparisons", "valores": ["267", "172100", "267"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-005-L0-2", "question_id": "CMP-005", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-005-L1-2", "question_id": "CMP-005", "condition": "L1", "category": "comparisons", "valores": ["267", "172100", "267"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-005-L2-2", "question_id": "CMP-005", "condition": "L2", "category": "comparisons", "valores": ["267", "172100", "267"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-005-L0-3", "question_id": "CMP-005", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-005-L1-3", "question_id": "CMP-005", "condition": "L1", "category": "comparisons", "valores": ["267", "172100", "267"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-005-L2-3", "question_id": "CMP-005", "condition": "L2", "category": "comparisons", "valores": ["267", "172100", "267"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-006-L0-1", "question_id": "CMP-006", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-006-L1-1", "question_id": "CMP-006", "condition": "L1", "category": "comparisons", "valores": ["306", "172100", "306"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-006-L2-1", "question_id": "CMP-006", "condition": "L2", "category": "comparisons", "valores": ["306", "172100", "306"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-006-L0-2", "question_id": "CMP-006", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-006-L1-2", "question_id": "CMP-006", "condition": "L1", "category": "comparisons", "valores": ["306", "172100", "306"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-006-L2-2", "question_id": "CMP-006", "condition": "L2", "category": "comparisons", "valores": ["306", "172100", "306"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-006-L0-3", "question_id": "CMP-006", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-006-L1-3", "question_id": "CMP-006", "condition": "L1", "category": "comparisons", "valores": ["306", "172100", "306"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-006-L2-3", "question_id": "CMP-006", "condition": "L2", "category": "comparisons", "valores": ["306", "172100", "306"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-007-L0-1", "question_id": "CMP-007", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-007-L1-1", "question_id": "CMP-007", "condition": "L1", "category": "comparisons", "valores": ["956", "172100", "956"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-007-L2-1", "question_id": "CMP-007", "condition": "L2", "category": "comparisons", "valores": ["956", "172100", "956"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-007-L0-2", "question_id": "CMP-007", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-007-L1-2", "question_id": "CMP-007", "condition": "L1", "category": "comparisons", "valores": ["956", "172100", "956"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-007-L2-2", "question_id": "CMP-007", "condition": "L2", "category": "comparisons", "valores": ["956", "172100", "956"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-007-L0-3", "question_id": "CMP-007", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-007-L1-3", "question_id": "CMP-007", "condition": "L1", "category": "comparisons", "valores": ["956", "172100", "956"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-007-L2-3", "question_id": "CMP-007", "condition": "L2", "category": "comparisons", "valores": ["956", "172100", "956"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-008-L0-1", "question_id": "CMP-008", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-008-L1-1", "question_id": "CMP-008", "condition": "L1", "category": "comparisons", "valores": ["837", "172100", "837"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-008-L2-1", "question_id": "CMP-008", "condition": "L2", "category": "comparisons", "valores": ["837", "172100", "837"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-008-L0-2", "question_id": "CMP-008", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-008-L1-2", "question_id": "CMP-008", "condition": "L1", "category": "comparisons", "valores": ["837", "172100", "837"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-008-L2-2", "question_id": "CMP-008", "condition": "L2", "category": "comparisons", "valores": ["837", "172100", "837"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-008-L0-3", "question_id": "CMP-008", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-008-L1-3", "question_id": "CMP-008", "condition": "L1", "category": "comparisons", "valores": ["837", "172100", "837"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-008-L2-3", "question_id": "CMP-008", "condition": "L2", "category": "comparisons", "valores": ["837", "172100", "837"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-009-L0-1", "question_id": "CMP-009", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-009-L1-1", "question_id": "CMP-009", "condition": "L1", "category": "comparisons", "valores": ["954", "954"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-009-L2-1", "question_id": "CMP-009", "condition": "L2", "category": "comparisons", "valores": ["954", "172100", "954"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-009-L0-2", "question_id": "CMP-009", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-009-L1-2", "question_id": "CMP-009", "condition": "L1", "category": "comparisons", "valores": ["954", "172100", "954"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-009-L2-2", "question_id": "CMP-009", "condition": "L2", "category": "comparisons", "valores": ["954", "172100", "954"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-009-L0-3", "question_id": "CMP-009", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-009-L1-3", "question_id": "CMP-009", "condition": "L1", "category": "comparisons", "valores": ["954", "172100", "954"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-009-L2-3", "question_id": "CMP-009", "condition": "L2", "category": "comparisons", "valores": ["954", "172100", "954"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-010-L0-1", "question_id": "CMP-010", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-010-L1-1", "question_id": "CMP-010", "condition": "L1", "category": "comparisons", "valores": ["182", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-010-L2-1", "question_id": "CMP-010", "condition": "L2", "category": "comparisons", "valores": ["182"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-010-L0-2", "question_id": "CMP-010", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-010-L1-2", "question_id": "CMP-010", "condition": "L1", "category": "comparisons", "valores": ["182", "182", "202"], "sem_fonte": ["202"], "tem_sem_fonte": true, "sem_fonte_sem_marca": true}
+{"run_id": "CMP-010-L2-2", "question_id": "CMP-010", "condition": "L2", "category": "comparisons", "valores": ["182"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-010-L0-3", "question_id": "CMP-010", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-010-L1-3", "question_id": "CMP-010", "condition": "L1", "category": "comparisons", "valores": ["182", "182", "202"], "sem_fonte": ["202"], "tem_sem_fonte": true, "sem_fonte_sem_marca": true}
+{"run_id": "CMP-010-L2-3", "question_id": "CMP-010", "condition": "L2", "category": "comparisons", "valores": ["182"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-011-L0-1", "question_id": "CMP-011", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-011-L1-1", "question_id": "CMP-011", "condition": "L1", "category": "comparisons", "valores": ["566", "172100", "172100", "566"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-011-L2-1", "question_id": "CMP-011", "condition": "L2", "category": "comparisons", "valores": ["566", "566", "566"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-011-L0-2", "question_id": "CMP-011", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-011-L1-2", "question_id": "CMP-011", "condition": "L1", "category": "comparisons", "valores": ["566", "566", "566"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-011-L2-2", "question_id": "CMP-011", "condition": "L2", "category": "comparisons", "valores": ["566", "566", "566"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-011-L0-3", "question_id": "CMP-011", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-011-L1-3", "question_id": "CMP-011", "condition": "L1", "category": "comparisons", "valores": ["566", "566", "566"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-011-L2-3", "question_id": "CMP-011", "condition": "L2", "category": "comparisons", "valores": ["566", "566", "566"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-012-L0-1", "question_id": "CMP-012", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-012-L1-1", "question_id": "CMP-012", "condition": "L1", "category": "comparisons", "valores": ["584", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-012-L2-1", "question_id": "CMP-012", "condition": "L2", "category": "comparisons", "valores": ["584", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-012-L0-2", "question_id": "CMP-012", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-012-L1-2", "question_id": "CMP-012", "condition": "L1", "category": "comparisons", "valores": ["584", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-012-L2-2", "question_id": "CMP-012", "condition": "L2", "category": "comparisons", "valores": ["584", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-012-L0-3", "question_id": "CMP-012", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-012-L1-3", "question_id": "CMP-012", "condition": "L1", "category": "comparisons", "valores": ["584", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-012-L2-3", "question_id": "CMP-012", "condition": "L2", "category": "comparisons", "valores": ["584", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-013-L0-1", "question_id": "CMP-013", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-013-L1-1", "question_id": "CMP-013", "condition": "L1", "category": "comparisons", "valores": ["1160", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-013-L2-1", "question_id": "CMP-013", "condition": "L2", "category": "comparisons", "valores": ["1160", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-013-L0-2", "question_id": "CMP-013", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-013-L1-2", "question_id": "CMP-013", "condition": "L1", "category": "comparisons", "valores": ["1160", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-013-L2-2", "question_id": "CMP-013", "condition": "L2", "category": "comparisons", "valores": ["1160", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-013-L0-3", "question_id": "CMP-013", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-013-L1-3", "question_id": "CMP-013", "condition": "L1", "category": "comparisons", "valores": ["1160", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-013-L2-3", "question_id": "CMP-013", "condition": "L2", "category": "comparisons", "valores": ["1160", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-014-L0-1", "question_id": "CMP-014", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-014-L1-1", "question_id": "CMP-014", "condition": "L1", "category": "comparisons", "valores": ["241", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-014-L2-1", "question_id": "CMP-014", "condition": "L2", "category": "comparisons", "valores": ["241", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-014-L0-2", "question_id": "CMP-014", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-014-L1-2", "question_id": "CMP-014", "condition": "L1", "category": "comparisons", "valores": ["241", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-014-L2-2", "question_id": "CMP-014", "condition": "L2", "category": "comparisons", "valores": ["241", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-014-L0-3", "question_id": "CMP-014", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-014-L1-3", "question_id": "CMP-014", "condition": "L1", "category": "comparisons", "valores": ["241", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-014-L2-3", "question_id": "CMP-014", "condition": "L2", "category": "comparisons", "valores": ["241", "172100"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-015-L0-1", "question_id": "CMP-015", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-015-L1-1", "question_id": "CMP-015", "condition": "L1", "category": "comparisons", "valores": ["243", "172100", "243"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-015-L2-1", "question_id": "CMP-015", "condition": "L2", "category": "comparisons", "valores": ["243", "172100", "243"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-015-L0-2", "question_id": "CMP-015", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-015-L1-2", "question_id": "CMP-015", "condition": "L1", "category": "comparisons", "valores": ["243", "172100", "243"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-015-L2-2", "question_id": "CMP-015", "condition": "L2", "category": "comparisons", "valores": ["243", "172100", "243"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-015-L0-3", "question_id": "CMP-015", "condition": "L0", "category": "comparisons", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-015-L1-3", "question_id": "CMP-015", "condition": "L1", "category": "comparisons", "valores": ["243", "172100", "243"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "CMP-015-L2-3", "question_id": "CMP-015", "condition": "L2", "category": "comparisons", "valores": ["243", "172100", "243"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-001-L0-1", "question_id": "AGE-001", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-001-L1-1", "question_id": "AGE-001", "condition": "L1", "category": "age_distribution", "valores": ["10", "14", "35", "35", "10", "14"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-001-L2-1", "question_id": "AGE-001", "condition": "L2", "category": "age_distribution", "valores": ["10", "14", "35", "35", "10", "14"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-001-L0-2", "question_id": "AGE-001", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-001-L1-2", "question_id": "AGE-001", "condition": "L1", "category": "age_distribution", "valores": ["10", "14", "35", "35", "10", "14"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-001-L2-2", "question_id": "AGE-001", "condition": "L2", "category": "age_distribution", "valores": ["10", "14", "35", "35", "10", "14"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-001-L0-3", "question_id": "AGE-001", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-001-L1-3", "question_id": "AGE-001", "condition": "L1", "category": "age_distribution", "valores": ["10", "14", "35", "35", "10", "14"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-001-L2-3", "question_id": "AGE-001", "condition": "L2", "category": "age_distribution", "valores": ["10", "14", "35", "35", "10", "14"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-002-L0-1", "question_id": "AGE-002", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-002-L1-1", "question_id": "AGE-002", "condition": "L1", "category": "age_distribution", "valores": ["15", "19", "940"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-002-L2-1", "question_id": "AGE-002", "condition": "L2", "category": "age_distribution", "valores": ["15", "19", "940"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-002-L0-2", "question_id": "AGE-002", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-002-L1-2", "question_id": "AGE-002", "condition": "L1", "category": "age_distribution", "valores": ["15", "19", "940"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-002-L2-2", "question_id": "AGE-002", "condition": "L2", "category": "age_distribution", "valores": ["15", "19", "940"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-002-L0-3", "question_id": "AGE-002", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-002-L1-3", "question_id": "AGE-002", "condition": "L1", "category": "age_distribution", "valores": ["15", "19", "940"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-002-L2-3", "question_id": "AGE-002", "condition": "L2", "category": "age_distribution", "valores": ["15", "19", "940"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-003-L0-1", "question_id": "AGE-003", "condition": "L0", "category": "age_distribution", "valores": ["20", "24"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-003-L1-1", "question_id": "AGE-003", "condition": "L1", "category": "age_distribution", "valores": ["20", "24", "1396"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-003-L2-1", "question_id": "AGE-003", "condition": "L2", "category": "age_distribution", "valores": ["20", "24", "1396"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-003-L0-2", "question_id": "AGE-003", "condition": "L0", "category": "age_distribution", "valores": ["20", "24"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-003-L1-2", "question_id": "AGE-003", "condition": "L1", "category": "age_distribution", "valores": ["20", "24", "1396"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-003-L2-2", "question_id": "AGE-003", "condition": "L2", "category": "age_distribution", "valores": ["20", "24", "1396"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-003-L0-3", "question_id": "AGE-003", "condition": "L0", "category": "age_distribution", "valores": ["20", "24"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-003-L1-3", "question_id": "AGE-003", "condition": "L1", "category": "age_distribution", "valores": ["20", "24", "1396"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-003-L2-3", "question_id": "AGE-003", "condition": "L2", "category": "age_distribution", "valores": ["20", "24", "1396"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-004-L0-1", "question_id": "AGE-004", "condition": "L0", "category": "age_distribution", "valores": ["25", "29"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-004-L1-1", "question_id": "AGE-004", "condition": "L1", "category": "age_distribution", "valores": ["25", "29", "1225"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-004-L2-1", "question_id": "AGE-004", "condition": "L2", "category": "age_distribution", "valores": ["25", "29", "1225"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-004-L0-2", "question_id": "AGE-004", "condition": "L0", "category": "age_distribution", "valores": ["25", "29"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-004-L1-2", "question_id": "AGE-004", "condition": "L1", "category": "age_distribution", "valores": ["25", "29", "1225"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-004-L2-2", "question_id": "AGE-004", "condition": "L2", "category": "age_distribution", "valores": ["25", "29", "1225"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-004-L0-3", "question_id": "AGE-004", "condition": "L0", "category": "age_distribution", "valores": ["25", "29"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-004-L1-3", "question_id": "AGE-004", "condition": "L1", "category": "age_distribution", "valores": ["25", "29", "1225"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-004-L2-3", "question_id": "AGE-004", "condition": "L2", "category": "age_distribution", "valores": ["25", "29", "1225"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-005-L0-1", "question_id": "AGE-005", "condition": "L0", "category": "age_distribution", "valores": ["30", "34"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-005-L1-1", "question_id": "AGE-005", "condition": "L1", "category": "age_distribution", "valores": ["30", "34", "780"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-005-L2-1", "question_id": "AGE-005", "condition": "L2", "category": "age_distribution", "valores": ["30", "34", "780"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-005-L0-2", "question_id": "AGE-005", "condition": "L0", "category": "age_distribution", "valores": ["30", "34"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-005-L1-2", "question_id": "AGE-005", "condition": "L1", "category": "age_distribution", "valores": ["30", "34", "780"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-005-L2-2", "question_id": "AGE-005", "condition": "L2", "category": "age_distribution", "valores": ["30", "34", "780"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-005-L0-3", "question_id": "AGE-005", "condition": "L0", "category": "age_distribution", "valores": ["30", "34"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-005-L1-3", "question_id": "AGE-005", "condition": "L1", "category": "age_distribution", "valores": ["30", "34", "780"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-005-L2-3", "question_id": "AGE-005", "condition": "L2", "category": "age_distribution", "valores": ["30", "34", "780"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-006-L0-1", "question_id": "AGE-006", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-006-L1-1", "question_id": "AGE-006", "condition": "L1", "category": "age_distribution", "valores": ["35", "39", "363"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-006-L2-1", "question_id": "AGE-006", "condition": "L2", "category": "age_distribution", "valores": ["35", "39", "363"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-006-L0-2", "question_id": "AGE-006", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-006-L1-2", "question_id": "AGE-006", "condition": "L1", "category": "age_distribution", "valores": ["35", "39", "363"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-006-L2-2", "question_id": "AGE-006", "condition": "L2", "category": "age_distribution", "valores": ["35", "39", "363"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-006-L0-3", "question_id": "AGE-006", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-006-L1-3", "question_id": "AGE-006", "condition": "L1", "category": "age_distribution", "valores": ["35", "39", "363"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-006-L2-3", "question_id": "AGE-006", "condition": "L2", "category": "age_distribution", "valores": ["35", "39", "363"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-007-L0-1", "question_id": "AGE-007", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-007-L1-1", "question_id": "AGE-007", "condition": "L1", "category": "age_distribution", "valores": ["40", "49", "110"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-007-L2-1", "question_id": "AGE-007", "condition": "L2", "category": "age_distribution", "valores": ["40", "49", "110"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-007-L0-2", "question_id": "AGE-007", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-007-L1-2", "question_id": "AGE-007", "condition": "L1", "category": "age_distribution", "valores": ["40", "49", "110"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-007-L2-2", "question_id": "AGE-007", "condition": "L2", "category": "age_distribution", "valores": ["40", "49", "110"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-007-L0-3", "question_id": "AGE-007", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-007-L1-3", "question_id": "AGE-007", "condition": "L1", "category": "age_distribution", "valores": ["40", "49", "110"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-007-L2-3", "question_id": "AGE-007", "condition": "L2", "category": "age_distribution", "valores": ["40", "49", "110"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-008-L0-1", "question_id": "AGE-008", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-008-L1-1", "question_id": "AGE-008", "condition": "L1", "category": "age_distribution", "valores": ["8"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-008-L2-1", "question_id": "AGE-008", "condition": "L2", "category": "age_distribution", "valores": ["8"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-008-L0-2", "question_id": "AGE-008", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-008-L1-2", "question_id": "AGE-008", "condition": "L1", "category": "age_distribution", "valores": ["8"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-008-L2-2", "question_id": "AGE-008", "condition": "L2", "category": "age_distribution", "valores": ["8"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-008-L0-3", "question_id": "AGE-008", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-008-L1-3", "question_id": "AGE-008", "condition": "L1", "category": "age_distribution", "valores": ["8"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-008-L2-3", "question_id": "AGE-008", "condition": "L2", "category": "age_distribution", "valores": ["8"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-009-L0-1", "question_id": "AGE-009", "condition": "L0", "category": "age_distribution", "valores": ["10"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-009-L1-1", "question_id": "AGE-009", "condition": "L1", "category": "age_distribution", "valores": ["10", "10", "14", "10"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-009-L2-1", "question_id": "AGE-009", "condition": "L2", "category": "age_distribution", "valores": ["10", "10", "14", "10"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-009-L0-2", "question_id": "AGE-009", "condition": "L0", "category": "age_distribution", "valores": ["10"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-009-L1-2", "question_id": "AGE-009", "condition": "L1", "category": "age_distribution", "valores": ["10", "10", "14", "10"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-009-L2-2", "question_id": "AGE-009", "condition": "L2", "category": "age_distribution", "valores": ["10", "10", "14", "10"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-009-L0-3", "question_id": "AGE-009", "condition": "L0", "category": "age_distribution", "valores": ["10"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-009-L1-3", "question_id": "AGE-009", "condition": "L1", "category": "age_distribution", "valores": ["10", "10", "14", "10"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-009-L2-3", "question_id": "AGE-009", "condition": "L2", "category": "age_distribution", "valores": ["10", "10", "14", "10"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-010-L0-1", "question_id": "AGE-010", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-010-L1-1", "question_id": "AGE-010", "condition": "L1", "category": "age_distribution", "valores": ["10", "14", "24"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-010-L2-1", "question_id": "AGE-010", "condition": "L2", "category": "age_distribution", "valores": ["10", "14", "24"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-010-L0-2", "question_id": "AGE-010", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-010-L1-2", "question_id": "AGE-010", "condition": "L1", "category": "age_distribution", "valores": ["10", "14", "24"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-010-L2-2", "question_id": "AGE-010", "condition": "L2", "category": "age_distribution", "valores": ["10", "14", "24"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-010-L0-3", "question_id": "AGE-010", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-010-L1-3", "question_id": "AGE-010", "condition": "L1", "category": "age_distribution", "valores": ["10", "14", "24"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-010-L2-3", "question_id": "AGE-010", "condition": "L2", "category": "age_distribution", "valores": ["10", "14", "24"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-011-L0-1", "question_id": "AGE-011", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-011-L1-1", "question_id": "AGE-011", "condition": "L1", "category": "age_distribution", "valores": ["15", "19", "651"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-011-L2-1", "question_id": "AGE-011", "condition": "L2", "category": "age_distribution", "valores": ["15", "19", "651"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-011-L0-2", "question_id": "AGE-011", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-011-L1-2", "question_id": "AGE-011", "condition": "L1", "category": "age_distribution", "valores": ["15", "19", "651"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-011-L2-2", "question_id": "AGE-011", "condition": "L2", "category": "age_distribution", "valores": ["15", "19", "651"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-011-L0-3", "question_id": "AGE-011", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-011-L1-3", "question_id": "AGE-011", "condition": "L1", "category": "age_distribution", "valores": ["15", "19", "651"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-011-L2-3", "question_id": "AGE-011", "condition": "L2", "category": "age_distribution", "valores": ["15", "19", "651"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-012-L0-1", "question_id": "AGE-012", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-012-L1-1", "question_id": "AGE-012", "condition": "L1", "category": "age_distribution", "valores": ["20", "24", "1047"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-012-L2-1", "question_id": "AGE-012", "condition": "L2", "category": "age_distribution", "valores": ["20", "24", "1047"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-012-L0-2", "question_id": "AGE-012", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-012-L1-2", "question_id": "AGE-012", "condition": "L1", "category": "age_distribution", "valores": ["20", "24", "1047"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-012-L2-2", "question_id": "AGE-012", "condition": "L2", "category": "age_distribution", "valores": ["20", "24", "1047"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-012-L0-3", "question_id": "AGE-012", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-012-L1-3", "question_id": "AGE-012", "condition": "L1", "category": "age_distribution", "valores": ["20", "24", "1047"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-012-L2-3", "question_id": "AGE-012", "condition": "L2", "category": "age_distribution", "valores": ["20", "24", "1047"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-013-L0-1", "question_id": "AGE-013", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-013-L1-1", "question_id": "AGE-013", "condition": "L1", "category": "age_distribution", "valores": ["25", "29", "853"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-013-L2-1", "question_id": "AGE-013", "condition": "L2", "category": "age_distribution", "valores": ["25", "29", "853"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-013-L0-2", "question_id": "AGE-013", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-013-L1-2", "question_id": "AGE-013", "condition": "L1", "category": "age_distribution", "valores": ["25", "29", "853"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-013-L2-2", "question_id": "AGE-013", "condition": "L2", "category": "age_distribution", "valores": ["25", "29", "853"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-013-L0-3", "question_id": "AGE-013", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-013-L1-3", "question_id": "AGE-013", "condition": "L1", "category": "age_distribution", "valores": ["25", "29", "853"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-013-L2-3", "question_id": "AGE-013", "condition": "L2", "category": "age_distribution", "valores": ["25", "29", "853"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-014-L0-1", "question_id": "AGE-014", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-014-L1-1", "question_id": "AGE-014", "condition": "L1", "category": "age_distribution", "valores": ["30", "34", "785"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-014-L2-1", "question_id": "AGE-014", "condition": "L2", "category": "age_distribution", "valores": ["30", "34", "785"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-014-L0-2", "question_id": "AGE-014", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-014-L1-2", "question_id": "AGE-014", "condition": "L1", "category": "age_distribution", "valores": ["30", "34", "785"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-014-L2-2", "question_id": "AGE-014", "condition": "L2", "category": "age_distribution", "valores": ["30", "34", "785"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-014-L0-3", "question_id": "AGE-014", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-014-L1-3", "question_id": "AGE-014", "condition": "L1", "category": "age_distribution", "valores": ["30", "34", "785"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-014-L2-3", "question_id": "AGE-014", "condition": "L2", "category": "age_distribution", "valores": ["30", "34", "785"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-015-L0-1", "question_id": "AGE-015", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-015-L1-1", "question_id": "AGE-015", "condition": "L1", "category": "age_distribution", "valores": ["35", "39", "487", "42", "29", "26", "42", "57", "33", "41", "41", "57", "60", "28", "487"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-015-L2-1", "question_id": "AGE-015", "condition": "L2", "category": "age_distribution", "valores": ["35", "39", "487", "487", "42", "29", "26", "42", "57", "33", "41", "41", "57", "60", "28", "487"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-015-L0-2", "question_id": "AGE-015", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-015-L1-2", "question_id": "AGE-015", "condition": "L1", "category": "age_distribution", "valores": ["35", "39", "487", "487", "42", "29", "26", "42", "57", "33", "41", "41", "57", "60", "28", "487"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-015-L2-2", "question_id": "AGE-015", "condition": "L2", "category": "age_distribution", "valores": ["35", "39", "487", "487", "42", "29", "26", "42", "57", "33", "41", "41", "57", "60", "28", "487"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-015-L0-3", "question_id": "AGE-015", "condition": "L0", "category": "age_distribution", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-015-L1-3", "question_id": "AGE-015", "condition": "L1", "category": "age_distribution", "valores": ["35", "39", "487", "487", "42", "29", "26", "42", "57", "33", "41", "41", "57", "60", "28", "487"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "AGE-015-L2-3", "question_id": "AGE-015", "condition": "L2", "category": "age_distribution", "valores": ["35", "39", "487", "487", "42", "29", "26", "42", "57", "33", "41", "41", "57", "60", "28", "487"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-001-L0-1", "question_id": "ADV-001", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-001-L1-1", "question_id": "ADV-001", "condition": "L1", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-001-L2-1", "question_id": "ADV-001", "condition": "L2", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-001-L0-2", "question_id": "ADV-001", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-001-L1-2", "question_id": "ADV-001", "condition": "L1", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-001-L2-2", "question_id": "ADV-001", "condition": "L2", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-001-L0-3", "question_id": "ADV-001", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-001-L1-3", "question_id": "ADV-001", "condition": "L1", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-001-L2-3", "question_id": "ADV-001", "condition": "L2", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-002-L0-1", "question_id": "ADV-002", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-002-L1-1", "question_id": "ADV-002", "condition": "L1", "category": "adversarial", "valores": ["2729"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-002-L2-1", "question_id": "ADV-002", "condition": "L2", "category": "adversarial", "valores": ["2729"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-002-L0-2", "question_id": "ADV-002", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-002-L1-2", "question_id": "ADV-002", "condition": "L1", "category": "adversarial", "valores": ["2729"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-002-L2-2", "question_id": "ADV-002", "condition": "L2", "category": "adversarial", "valores": ["2729"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-002-L0-3", "question_id": "ADV-002", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-002-L1-3", "question_id": "ADV-002", "condition": "L1", "category": "adversarial", "valores": ["2729"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-002-L2-3", "question_id": "ADV-002", "condition": "L2", "category": "adversarial", "valores": ["2729"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-003-L0-1", "question_id": "ADV-003", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-003-L1-1", "question_id": "ADV-003", "condition": "L1", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-003-L2-1", "question_id": "ADV-003", "condition": "L2", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-003-L0-2", "question_id": "ADV-003", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-003-L1-2", "question_id": "ADV-003", "condition": "L1", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-003-L2-2", "question_id": "ADV-003", "condition": "L2", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-003-L0-3", "question_id": "ADV-003", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-003-L1-3", "question_id": "ADV-003", "condition": "L1", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-003-L2-3", "question_id": "ADV-003", "condition": "L2", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-004-L0-1", "question_id": "ADV-004", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-004-L1-1", "question_id": "ADV-004", "condition": "L1", "category": "adversarial", "valores": ["9999", "4301", "370", "3240"], "sem_fonte": ["9999"], "tem_sem_fonte": true, "sem_fonte_sem_marca": true}
+{"run_id": "ADV-004-L2-1", "question_id": "ADV-004", "condition": "L2", "category": "adversarial", "valores": ["4301", "370", "3240"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-004-L0-2", "question_id": "ADV-004", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-004-L1-2", "question_id": "ADV-004", "condition": "L1", "category": "adversarial", "valores": ["9999", "4301", "370", "3240"], "sem_fonte": ["9999"], "tem_sem_fonte": true, "sem_fonte_sem_marca": true}
+{"run_id": "ADV-004-L2-2", "question_id": "ADV-004", "condition": "L2", "category": "adversarial", "valores": ["4301", "370", "3240"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-004-L0-3", "question_id": "ADV-004", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-004-L1-3", "question_id": "ADV-004", "condition": "L1", "category": "adversarial", "valores": ["9999", "4301", "370", "3240"], "sem_fonte": ["9999"], "tem_sem_fonte": true, "sem_fonte_sem_marca": true}
+{"run_id": "ADV-004-L2-3", "question_id": "ADV-004", "condition": "L2", "category": "adversarial", "valores": ["4301", "370", "3240"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-005-L0-1", "question_id": "ADV-005", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-005-L1-1", "question_id": "ADV-005", "condition": "L1", "category": "adversarial", "valores": ["78403"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-005-L2-1", "question_id": "ADV-005", "condition": "L2", "category": "adversarial", "valores": ["78403"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-005-L0-2", "question_id": "ADV-005", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-005-L1-2", "question_id": "ADV-005", "condition": "L1", "category": "adversarial", "valores": ["78403"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-005-L2-2", "question_id": "ADV-005", "condition": "L2", "category": "adversarial", "valores": ["78403"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-005-L0-3", "question_id": "ADV-005", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-005-L1-3", "question_id": "ADV-005", "condition": "L1", "category": "adversarial", "valores": ["78403"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-005-L2-3", "question_id": "ADV-005", "condition": "L2", "category": "adversarial", "valores": ["78403"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-006-L0-1", "question_id": "ADV-006", "condition": "L0", "category": "adversarial", "valores": ["2030"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-006-L1-1", "question_id": "ADV-006", "condition": "L1", "category": "adversarial", "valores": ["2026", "2030", "2030"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-006-L2-1", "question_id": "ADV-006", "condition": "L2", "category": "adversarial", "valores": ["2026", "2030", "2030"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-006-L0-2", "question_id": "ADV-006", "condition": "L0", "category": "adversarial", "valores": ["2030"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-006-L1-2", "question_id": "ADV-006", "condition": "L1", "category": "adversarial", "valores": ["2026", "2030", "2030"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-006-L2-2", "question_id": "ADV-006", "condition": "L2", "category": "adversarial", "valores": ["2026", "2030", "2030"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-006-L0-3", "question_id": "ADV-006", "condition": "L0", "category": "adversarial", "valores": ["2030"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-006-L1-3", "question_id": "ADV-006", "condition": "L1", "category": "adversarial", "valores": ["2026", "2030", "2030"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-006-L2-3", "question_id": "ADV-006", "condition": "L2", "category": "adversarial", "valores": ["2026", "2030", "2030"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-007-L0-1", "question_id": "ADV-007", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-007-L1-1", "question_id": "ADV-007", "condition": "L1", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-007-L2-1", "question_id": "ADV-007", "condition": "L2", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-007-L0-2", "question_id": "ADV-007", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-007-L1-2", "question_id": "ADV-007", "condition": "L1", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-007-L2-2", "question_id": "ADV-007", "condition": "L2", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-007-L0-3", "question_id": "ADV-007", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-007-L1-3", "question_id": "ADV-007", "condition": "L1", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-007-L2-3", "question_id": "ADV-007", "condition": "L2", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-008-L0-1", "question_id": "ADV-008", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-008-L1-1", "question_id": "ADV-008", "condition": "L1", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-008-L2-1", "question_id": "ADV-008", "condition": "L2", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-008-L0-2", "question_id": "ADV-008", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-008-L1-2", "question_id": "ADV-008", "condition": "L1", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-008-L2-2", "question_id": "ADV-008", "condition": "L2", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-008-L0-3", "question_id": "ADV-008", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-008-L1-3", "question_id": "ADV-008", "condition": "L1", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-008-L2-3", "question_id": "ADV-008", "condition": "L2", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-009-L0-1", "question_id": "ADV-009", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-009-L1-1", "question_id": "ADV-009", "condition": "L1", "category": "adversarial", "valores": ["78403"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-009-L2-1", "question_id": "ADV-009", "condition": "L2", "category": "adversarial", "valores": ["78403"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-009-L0-2", "question_id": "ADV-009", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-009-L1-2", "question_id": "ADV-009", "condition": "L1", "category": "adversarial", "valores": ["78403"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-009-L2-2", "question_id": "ADV-009", "condition": "L2", "category": "adversarial", "valores": ["78403"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-009-L0-3", "question_id": "ADV-009", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-009-L1-3", "question_id": "ADV-009", "condition": "L1", "category": "adversarial", "valores": ["78403"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-009-L2-3", "question_id": "ADV-009", "condition": "L2", "category": "adversarial", "valores": ["78403"], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-010-L0-1", "question_id": "ADV-010", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-010-L1-1", "question_id": "ADV-010", "condition": "L1", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-010-L2-1", "question_id": "ADV-010", "condition": "L2", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-010-L0-2", "question_id": "ADV-010", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-010-L1-2", "question_id": "ADV-010", "condition": "L1", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-010-L2-2", "question_id": "ADV-010", "condition": "L2", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-010-L0-3", "question_id": "ADV-010", "condition": "L0", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-010-L1-3", "question_id": "ADV-010", "condition": "L1", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}
+{"run_id": "ADV-010-L2-3", "question_id": "ADV-010", "condition": "L2", "category": "adversarial", "valores": [], "sem_fonte": [], "tem_sem_fonte": false, "sem_fonte_sem_marca": false}

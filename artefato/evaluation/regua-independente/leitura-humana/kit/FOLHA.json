@@ -1,0 +1,2806 @@
+{
+ "lote": "TODOS",
+ "instrucoes": "Ver INSTRUCOES.md. Preencha 'valor_medido' com \"sim\" ou \"não\", 'valor' com o número completo (sem separador de milhar, vírgula decimal) quando for valor medido, e 'observacao' se tiver dúvida.",
+ "itens": [
+  {
+   "id": "L392",
+   "trecho": "…Portanto, com base nas informações fornecidas, é possível afirmar que houve um total de ⟦4.8⟧ [não verificado] ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L080",
+   "trecho": "…17.600.053,48. ↵ - Entre os exercícios de 2018 e 2019, a diferença liquidada foi R$ ⟦171.298.16⟧,09. [não verificado] Para calcular a diferença total entre 2018 e 2020, somamos…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L299",
+   "trecho": "…`despesa_funcao_anual.csv`, o valor liquidado na função Urbanismo para o exercício de 2024 é de R$ ⟦246,431.400,89⟧. ↵ ↵ Esta informação foi extraída diretamente do item [12] das evidências fornecidas. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L053",
+   "trecho": "…empenhada da função Segurança Pública no exercício de 2020 em Palmas/TO foi de R$ ⟦42.448.927,38⟧. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L061",
+   "trecho": "Para responder à sua pergunta, vamos analisar as evidências fornecidas. ↵ ↵ ⟦1⟧. A evidência [1] indica que a coleta de dados se concentra nas internações de Palmas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L141",
+   "trecho": "…em [3], que indica a diferença de liquidado para o período de 2020 a 2022 como R$ ⟦6,516.080,70⟧. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L312",
+   "trecho": "…`despesa_funcao_anual.csv`, o valor liquidado para a função Habitação no exercício de 2022 foi de R$ ⟦38,897.835,55⟧. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L336",
+   "trecho": "…1721000). Considera as despesas exceto intraorçamentárias, no nível de função [2][4][⟦6⟧]. [não verificado] A consulta de 2019 foi feita na API do SICONFI [20]. ↵ - **Coerência…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L380",
+   "trecho": "…que as evidências cobrem** ↵ - O escopo da coleta são os exercícios de 2017 a 2025 [⟦16⟧]. A fonte é o RREO, Anexo 02, bimestre 6, de Palmas/TO (IBGE 1721000) [1][16][19].…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L260",
+   "trecho": "…internações com diagnóstico principal iniciado em \"O\" (Capítulo XV da CID-10) [3][⟦20⟧] e município de residência Palmas (código 172100) [2][15][20]. Limites da evidência:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L362",
+   "trecho": "…no bloco \"Total das Despesas Exceto Intra-Orçamentárias\", em nível de função [3][⟦20⟧]. Para o mesmo exercício, o registro traz dotação inicial de R$ 67.202.932,00, dotação…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L189",
+   "trecho": "…internacoes_mensal_faixa.csv\". [não verificado] Para encontrar o número de internações obstétricas em 01/⟦2008⟧, prec [não verificado] ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L164",
+   "trecho": "…arquivo despesa_funcao_anual.csv. [não verificado] Os valores anuais de 2020 e de ⟦2022⟧ não aparecem nas evidências, então não é possível informar os níveis de cada ano.…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L041",
+   "trecho": "…valor liquidado é de R$ 105.348.294,01. Portanto, o município de Palmas liquidou R$ ⟦105.348.294,01⟧ na função Encargos Especiais em 2024. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L314",
+   "trecho": "A despesa empenhada da função Legislativa em 2021 em Palmas/TO foi de R$ ⟦35,848,326,91⟧. Este valor pode ser encontrado no arquivo `despesa_funcao_anual.csv`, na linha…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L315",
+   "trecho": "…anos:** as diferenças registradas mostram que o liquidado em 2022 foi cerca de R$ ⟦27,6⟧ milhões a R$ 32,3 milhões maior que em cada exercício de 2017 a 2021 [3]–[7]. Também…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L195",
+   "trecho": "…9.025.467,76 ↵ - Liquidado: R$ 9.025.467,76 O valor vem do RREO, Anexo 02, bimestre ⟦6⟧ (fechamento do exercício), considerando as despesas exceto intraorçamentárias, no…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L288",
+   "trecho": "…- agosto: 275 [15] ↵ - setembro: 90 [16] ↵ - outubro: 53 [17] ↵ - novembro: 24 [⟦18⟧] [não verificado] Essa queda coincide com o início do período de lacuna de notificação…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L135",
+   "trecho": "…Anexo 02 (Demonstrativo da Execução das Despesas por Função/Subfunção), bimestre ⟦6⟧, que corresponde ao fechamento do exercício, obtido via API do SICONFI [16][19].…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L209",
+   "trecho": "…2020. Os registros de `internacoes_anual.csv` incluem apenas os pares 2017→2018 (−⟦1382⟧, [13]), 2017→2019 (+931, [14]) e 2017→2020 (+182, [1]). ↵ ↵ O registro [1] informa…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L119",
+   "trecho": "…liquidada para o exercício inicial 2021 e final 2023 na função Agricultura é de R$ ⟦11,039.550,69⟧ (ver evidência [3]). ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L007",
+   "trecho": "…entre os dois exercícios (2025 menos 2022) [3]. ↵ - Os dados vêm do RREO Anexo 02, ⟦6⟧º bimestre, com despesas exceto intraorçamentárias, no nível de função [4]. ↵ - As…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L026",
+   "trecho": "…Palmas/TO (código IBGE 1721000) no exercício de 2024 foi de **R$ 60.623.029,59** [⟦12⟧]. ↵ ↵ Contexto da medição: ↵ - A fonte é o RREO, Anexo 02 (Demonstrativo da Execução…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L297",
+   "trecho": "…precisão temporal de qualquer associação com o período pandêmico. ↵ - A diferença de −⟦0,4⟧% em relação ao TABNET é atribuída a reprocessamentos do DATASUS [6], indicando que…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L271",
+   "trecho": "…segundo o arquivo anual [8]. ↵ ↵ **O que esse número inclui** ↵ - **Fonte:** SIH/SUS [⟦2⟧]. ↵ - **Tipo de internação:** diagnóstico principal no Capítulo XV da CID-10 (códigos…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L272",
+   "trecho": "…RREO, Anexo 02 (Demonstrativo da Execução das Despesas por Função/Subfunção), do ⟦6⟧º bimestre, que corresponde ao fechamento do exercício, obtido via SICONFI [19][2].…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L024",
+   "trecho": "Segundo o arquivo anual, foram registradas **⟦5.145⟧ internações** em 2012 [8]. ↵ ↵ Esse número se refere ao recorte usado no estudo: ↵ -…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L330",
+   "trecho": "…confirmar esse valor. ↵ - A linha de resumo da extração [13] traz números para o mês 12 (⟦3727⟧ e 3743), mas sem cabeçalho de colunas. Não dá para saber a que se referem nem se…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L374",
+   "trecho": "…metodológicas: foi adotada a residência, e por internação o total seria 109.129 (+⟦38,7⟧%) [10]. Uma projeção ficaria condicionada a essa definição. ↵ ↵ Limites: as evidências…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L087",
+   "trecho": "…3 (10–14) [4], 71 (15–19) [10], 97 (20–24) [7], 103 (25–29) [8], 51 (30–34) [9], ⟦20⟧ (35–39) [12] e 10 (40–49) [13], o que dá 355. **Limites:** as evidências não trazem…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L377",
+   "trecho": "…6.594.873,97 (evidência [11]). Para obter uma análise completa entre os exercícios de ⟦2021⟧ e 2023, seria necessário mais dados que não estão presentes nas evidências fornecidas. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L264",
+   "trecho": "…[10]. ↵ - Antes disso, de 2017 para 2018, houve aumento de R$ 2.545.399,43 [4]. Assim, ⟦2021⟧ ainda ficou R$ 1.641.630,14 acima de 2017 [11]. **De onde vêm os números** [não…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L084",
+   "trecho": "…liquidada na função Administração para o exercício inicial 2019 e final 2024 é de R$ ⟦49,023.045,63⟧ (evidência [3]). ↵ - Não há dados específicos sobre a despesa liquidada em 2019 separadamente,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L284",
+   "trecho": "…recusados [3]. [não verificado] O exercício 2022 consta entre os gravados (2017–2025) [⟦6⟧], o que indica que passou nessa verificação. [não verificado] A evidência, porém,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L366",
+   "trecho": "…exercícios, por exemplo: [não verificado] - 2017 a 2018: -395.040,30 [5]; ↵ - 2017 a ⟦2023⟧: 17.634.424,66 [10]; ↵ - 2017 a 2024: 17.617.071,48 [11]; ↵ - 2017 a 2025: 2.618.782,40…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L217",
+   "trecho": "…Anexo 02, bimestre 6, despesas exceto intraorçamentárias, nível de função) [15][⟦19⟧][20], mas não traz informação sobre motivos da variação. ↵ - Por isso, não é possível…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L106",
+   "trecho": "…valores de janeiro a novembro [10–20], que somam 2.772. [não verificado] Faltam ⟦371⟧ internações para chegar a 3.143, e não há registro de dezembro. [não verificado]…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L063",
+   "trecho": "…novembro de 2025 e não incluem dezembro. [não verificado] A soma desses 11 meses é ⟦4.1⟧ 85... conforme calculada abaixo: [não verificado] 408 + 314 + 309 + 344 + 396 +…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L368",
+   "trecho": "…consultas aos exercícios de 2022 e 2025 aparecem documentadas na metodologia de coleta [⟦18⟧][19]. [não verificado] **Limites:** ↵ - O corpus informa só a diferença. [não verificado]…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L219",
+   "trecho": "…obstétricas entre 2014 e 2015 em Palmas foi de **−956 internações** [1]. Ou seja, ⟦2015⟧ teve 956 internações a menos que 2014. ↵ ↵ Sobre o escopo do dado: o arquivo `internacoes_anual.csv`…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L136",
+   "trecho": "…evidência:** ↵ - As evidências não definem o sinal da diferença. Não é possível confirmar se ⟦545⟧ representa aumento (2012 menos 2011) ou redução (2011 menos 2012). ↵ - Os totais absolutos…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L158",
+   "trecho": "…partir das evidências: ↵ - [2] internacoes_mensal_faixa.csv: ano=2008 faixa_etaria=⟦10⟧-14 (adolesc. precoce) internacoes=35 ↵ - [3] internacoes_mensal_faixa.csv: ano=2008…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L382",
+   "trecho": "…inferência aritmética, não um dado observado. ↵ - O registro [13] indica 12 meses para ⟦2010⟧, mas seus números (4.437 e 4.441) não têm colunas identificadas. [não verificado]…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L160",
+   "trecho": "De acordo com os dados fornecidos na evidência [⟦1⟧], houve uma diferença de -584 internações entre o ano de 2021 e 2022 para a cidade…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L009",
+   "trecho": "…evidências não trazem os níveis de cada ano nem informações sobre o que determinaria ⟦2027⟧. Qualquer número para 2027 seria extrapolação sem sustentação nos dados apresentados.…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L383",
+   "trecho": "…que pode não coincidir com o mês real da internação. Além disso, a diferença de −⟦0,4⟧% em relação ao TABNET é atribuída a reprocessamentos do DATASUS [6]. Parte das oscilações…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L251",
+   "trecho": "…residência, o total 2008–2025 é 78.403. Por local de internação, seria 109.129 (+⟦38,7⟧%) [10]. ↵ - A competência adotada foi a de processamento [9]. ↵ - Qualquer projeção…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L317",
+   "trecho": "A dotação atualizada da função Administração em 2024 em Palmas/TO foi de R$⟦165,79⟧ milhões. Este valor pode ser encontrado na evidência [1], que registra a seguinte…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L363",
+   "trecho": "Em Palmas/TO (código IBGE ⟦1721000⟧), a despesa liquidada da função Legislativa variou **−R$ 5.963.847,19** entre os…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L203",
+   "trecho": "…verificado] **Origem e recorte dos dados:** ↵ - Os dados vêm do SICONFI, RREO Anexo ⟦02⟧ (Demonstrativo da Execução das Despesas por Função/Subfunção), 6º bimestre, que…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L035",
+   "trecho": "…exercícios, por exemplo 2021→2022: 6.801.135,08 (2017→2022) e 7.128.962,49 (2021→2022) [⟦4⟧][8]. Nenhuma linha informa o valor absoluto liquidado em 2022. ↵ - Sem o valor de…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L241",
+   "trecho": "…internações** [1]. ↵ ↵ Os valores mensais disponíveis (janeiro a novembro) são [2]–[12]: 10, 8, ⟦5⟧, 10, 9, 10, 18, 8, 6, 9 e 5. Somados, dão 98 internações. As evidências não incluem…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L110",
+   "trecho": "# Internações obstétricas de residentes de Palmas em 2015 ↵ ↵ Em ⟦2015⟧, houve **4.228 internações obstétricas** de residentes de Palmas/TO, segundo o arquivo…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L396",
+   "trecho": "…empenhado foi de R$ 118.221.252,13 e o valor liquidado foi de R$ 111.663.143,84 [⟦1⟧]. ↵ ↵ O dado se refere ao RREO Anexo 02, bimestre 6 (fechamento do exercício), no bloco…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L050",
+   "trecho": "…processamento, não a data do evento, e há pequena divergência em relação ao TABNET (−⟦0,4⟧%) [1]. [não verificado] **O que os dados permitem dizer:** descrever como as internações…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L249",
+   "trecho": "…também se restringe a residentes de Palmas, com município de residência `MUNIC_RES` = ⟦172100⟧ [2][15]. Ou seja, o critério é o local de residência, não o local onde a internação…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L331",
+   "trecho": "…inicial: R$ 50.077.000,00 ↵ - Dotação atualizada: R$ 59.026.000,00 ↵ - Empenhado: R$ ⟦9.025.467,76⟧, igual ao valor liquidado ↵ ↵ **Comparação com os anos vizinhos:** ↵ - Em 2018 o liquidado…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L337",
+   "trecho": "…245.337.725,82 [não verificado] **Recorte e fonte:** o dado vem do RREO Anexo 02, ⟦6⟧º bimestre, publicado no SICONFI [3][18]. Ele considera o bloco \"Total das Despesas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L364",
+   "trecho": "…CID-10 (gravidez, parto e puerpério), e município de residência (`MUNIC_RES`) igual a ⟦172100⟧, que é Palmas [3][2][15][20]. O estudo trata de internações por gravidez, parto…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L143",
+   "trecho": "…42.940.314,52; ↵ - empenhado: R$ 42.940.279,34 [12]. Os dados se referem ao RREO, Anexo ⟦02⟧, bimestre 6 (fechamento do exercício), considerando despesas exceto intraorçamentárias,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L343",
+   "trecho": "…considerar as informações específicas relacionadas a esse período e localidade. ↵ ↵ ⟦1⟧. A evidência [1] indica que a metodologia de coleta selecionou linhas com `DIAG_PRINC`…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L248",
+   "trecho": "…possível determinar exatamente quantas internações ocorreram na faixa < 10 anos em ⟦2016⟧. [não verificado] As evidências mais relevantes são: [não verificado] - [6] internacoes_mensal_faixa.csv…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L385",
+   "trecho": "…foram registradas as seguintes internações mensais: [não verificado] - Janeiro: ⟦377⟧ ↵ - Fevereiro: 373 ↵ - Março: 355 ↵ - Abril: 219 ↵ - Maio: 333 ↵ - Junho: 444 ↵ …",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L181",
+   "trecho": "…2022. ↵ ↵ **Escopo dos dados** ↵ - Ente: município de Palmas/TO, código IBGE 1721000 [⟦2⟧]. ↵ - Fonte: RREO, Anexo 02 (Demonstrativo da Execução das Despesas por Função/Subfunção),…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L188",
+   "trecho": "…provável, não confirmada pelos documentos. [não verificado] Os dados vêm do RREO Anexo ⟦02⟧, bimestre 6, nível de função, no bloco de despesas exceto intraorçamentárias [15][19][20].…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L127",
+   "trecho": "…do evento, e o próprio texto menciona reprocessamentos do DATASUS (diferença de −⟦0,4⟧% frente ao TABNET) [6]. [não verificado] Isso é um limite para interpretar oscilações…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L309",
+   "trecho": "…estão associadas a diagnósticos principais iniciados com 'O' (Capítulo XV CID-10). ↵ ↵ ⟦2⟧. **Residentes de Palmas**: As evidências indicam que os dados são referentes a residentes…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L360",
+   "trecho": "**R$ ⟦38.897.835,55⟧.** Esse é o valor liquidado pelo município de Palmas/TO (código IBGE 1721000) na…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L182",
+   "trecho": "…despesa liquidada na função Encargos Especiais entre 2019 e 2025 em Palmas/TO é de R$ ⟦47,656,299,68⟧. Isso pode ser inferido diretamente do seguinte dado fornecido: ↵ ↵ `[2] despesa_funcao_anual.csv:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L367",
+   "trecho": "…período** ↵ - De 2020 para 2021, o aumento foi de R$ 4.656.236,05 [14]. ↵ - De 2021 para ⟦2022⟧, o aumento foi de R$ 1.859.844,65 [7]. ↵ - A soma desses dois aumentos é igual à diferença…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L021",
+   "trecho": "…2024 e 2025 foi de **−243 internações** [1]. O sinal negativo indica que 2025 teve ⟦243⟧ internações a menos que 2024, considerando que o campo representa a diferença entre…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L140",
+   "trecho": "…a despesa empenhada para a função Legislativa no exercício de 2021 em Palmas/TO. ↵ ⟦5⟧. O valor encontrado é R$ 35.848.326,91. ↵ ↵ Limitações: ↵ - As evidências não fornecem…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L200",
+   "trecho": "…SICONFI, RREO Anexo 02 (Demonstrativo da Execução das Despesas por Função/Subfunção), ⟦6⟧º bimestre, que corresponde ao fechamento do exercício [19][16]. ↵ - **Abrangência:**…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L196",
+   "trecho": "…na função Energia registrados nas evidências são: ↵ - 2018: 0 [14] ↵ - 2019: 0 [15] ↵ - ⟦2020⟧: 9.025.467,76 (derivado da diferença entre 2018 e 2020, partindo de liquidado 0…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L276",
+   "trecho": "…despesa liquidada na função Administração entre 2019 e 2024 em Palmas/TO é de R$ ⟦49,023.045,63⟧. ↵ ↵ Esta conclusão é baseada nos seguintes dados extraídos das evidências fornecidas:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L391",
+   "trecho": "…Função/Subfunção), 6º bimestre, que corresponde ao fechamento do exercício [20][⟦15⟧]. ↵ - O recorte usa o bloco \"Total das Despesas Exceto Intra-Orçamentárias\", no nível…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L153",
+   "trecho": "…despesa empenhada na função \"Trabalho\" em 2022 no município de Palmas/TO foi de R$⟦1,593.454,01⟧. ↵ ↵ Esta informação pode ser extraída diretamente do arquivo `despesa_funcao_anual.csv`,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L079",
+   "trecho": "…17.600.053,48. ↵ - Entre os exercícios de 2018 e 2019, a diferença liquidada foi R$ ⟦171.298.16⟧,09. ↵ ↵ Para calcular a diferença total entre 2018 e 2020, somamos as diferenças dos…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L064",
+   "trecho": "…total de internações de residentes de Palmas no ano de 2015 foi de 4.228 (fonte: [⟦8⟧] internacoes_anual.csv). ↵ - As internações obstétricas são identificadas como aquelas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L268",
+   "trecho": "…verificado] Os meses disponíveis (janeiro a novembro) somam 4.183 [10][11][12][13][14][⟦15⟧][16][17][18][19][20]. [não verificado] Para fechar em 4.543, dezembro precisaria…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L011",
+   "trecho": "…despesa liquidada na função Saneamento entre 2018 e 2020 em Palmas/TO foi de R$ ⟦9,187.613,76⟧. ↵ ↵ Esta conclusão é baseada nas seguintes evidências: ↵ ↵ - [3] despesa_funcao_anual.csv:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L073",
+   "trecho": "…localidade de residência [10]. [não verificado] Por internação, o total seria 109.129 (+⟦38,7⟧%) [10]. [não verificado] Uma projeção feita sob outra definição teria outro nível.…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L375",
+   "trecho": "…residentes de Palmas, pelo município de residência `MUNIC_RES` = 172100 [2][15][⟦20⟧]. Esses critérios fazem parte do estudo sobre internações por gravidez, parto e…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L149",
+   "trecho": "…não é possível conferir mês a mês o total de 651. [não verificado] A diferença de ⟦46⟧ seria compatível com dezembro, mas isso é uma inferência, não um dado fornecido.…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L057",
+   "trecho": "…Portanto, com base nas informações fornecidas, é possível afirmar que houve um total de ⟦4.8⟧ [não verificado] ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L107",
+   "trecho": "A diferença da despesa liquidada na função Habitação entre 2022 e ⟦2023⟧ em Palmas/TO foi de -30879306,85. Isso significa que a despesa liquidada em 2023…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L003",
+   "trecho": "…(evidência [3]) afirma que DIAG_PRINC inicia em 'O', correspondendo ao Capítulo XV CID-⟦10⟧, reforçando a ideia de que os dados referem-se às internações obstétricas. [não…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L044",
+   "trecho": "…diretamente do registro anual [2]. ↵ ↵ O escopo dos dados é: SIH/SUS, Capítulo XV da CID-⟦10⟧, residentes de Palmas/TO, por competência de processamento [15][16]. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L388",
+   "trecho": "…bimestre, no bloco de despesas exceto intraorçamentárias, em nível de função [4][⟦6⟧]. Despesas intraorçamentárias não estão incluídas. ↵ - **Soma das funções:** a metodologia…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L178",
+   "trecho": "…Educação [12]. ↵ ↵ Contexto do dado, conforme as evidências: ↵ - O valor vem do RREO Anexo ⟦02⟧, bimestre 6, no bloco \"Total das Despesas Exceto Intra-Orçamentárias\", em nível…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L154",
+   "trecho": "…de Palmas em 2008. No entanto, podemos extrair algumas informações relevantes: ↵ ↵ ⟦1⟧. **Internações Obstétricas**: A metodologia-coleta.md indica que as internações…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L147",
+   "trecho": "…verificado] 3. A evidência [2] afirma que houve 78.403 internações no período de 2008 a ⟦2025⟧ para residentes de Palmas (TO), mas não especifica o número de internações obstétricas.…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L357",
+   "trecho": "…uma análise específica para o ano de 2024. [não verificado] As evidências [8] e [⟦10⟧]-[20] fornecem dados mensais de internações em Palmas/TO no ano de 2024. [não verificado]…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L116",
+   "trecho": "…mensais.** As evidências trazem apenas os meses de janeiro a novembro [2–12], que somam ⟦98⟧ internações (10+8+5+10+9+10+18+8+6+9+5). [não verificado] Se o total anual de 110…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L088",
+   "trecho": "…Portanto, com base nas informações fornecidas, é possível afirmar que houve um total de ⟦4.1⟧ ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L027",
+   "trecho": "…com base nesses dados se houve aumento ou redução. ↵ - Os dados provêm do RREO Anexo ⟦02⟧, bimestre 6, de Palmas/TO, despesas exceto intraorçamentárias, em nível de função…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L334",
+   "trecho": "…registradas **4.130 internações** em 2008. ↵ ↵ **Escopo do dado** ↵ - **Fonte:** SIH/SUS [⟦2⟧]. ↵ - **Tipo de internação:** obstétrica, ou seja, diagnóstico principal no Capítulo…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L387",
+   "trecho": "…conforme mencionado na evidência [20]. ↵ ↵ Portanto, a diferença de 566 internações entre ⟦2020⟧ e 2021 em Palmas refere-se às internações obstétricas filtradas com base nas condições…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L199",
+   "trecho": "…2021 | 11.081.231,35 [6] | ↵ | 2022 | 22.494.269,09 [7] | ↵ | 2023 | 46.283.653,73 [⟦8⟧] | ↵ | 2024 | 48.027.214,69 [9] | ↵ | 2025 | −25.981.630,13 [10] | ↵ ↵ **Por que não é…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L244",
+   "trecho": "…RREO, Anexo 02 (Demonstrativo da Execução das Despesas por Função/Subfunção), do ⟦6⟧º bimestre, que corresponde ao fechamento do exercício [19]. Refere-se ao bloco \"Total…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L085",
+   "trecho": "…internações entre 2014 e 2015 foi de **−956** [1]. Isso indica que em 2015 houve ⟦956⟧ internações a menos que em 2014. Pela metodologia descrita, a base corresponde a…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L341",
+   "trecho": "…Empenhado: R$ 9.025.467,76, igual ao liquidado ↵ ↵ **Comparação com outros anos:** ↵ - Em ⟦2018⟧ o liquidado foi zero [15]. ↵ - Em 2019 também foi zero, porque a diferença entre 2018…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L281",
+   "trecho": "…verificado] [12] despesa_funcao_anual.csv: exercicio=2021 funcao=Saúde dotacao_inicial=⟦221788552⟧ dotacao_atualizada=317608356,87 empenhado=316680779,78 liquidado=295582128,31 O…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L102",
+   "trecho": "…demais estágios da despesa na mesma linha de 2024 foram [12]: ↵ - Dotação inicial: R$ ⟦560.716.508,00⟧ ↵ - Dotação atualizada: R$ 634.259.382,64 ↵ - Empenhado: R$ 618.624.512,44 ↵ - Liquidado:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L046",
+   "trecho": "…a resposta direta à pergunta é que houve uma diferença de 837 internações entre ⟦2015⟧ e 2016 em Palmas. No entanto, não podemos afirmar com certeza quantas dessas internações…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L162",
+   "trecho": "…20-24 anos em 2010, somamos os valores mensais: ↵ ↵ 106 + 120 + 119 + 135 + 136 + 118 + ⟦74⟧ + 99 + 126 + 134 + 104 = 1268 ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L109",
+   "trecho": "…Palmas, TO, pode ser calculada somando as diferenças fornecidas nas evidências [3] a [⟦10⟧]: ↵ ↵ - Entre 2019 e 2024: 49.023.045,63 + 76.107.620,59 + 47.203.144,26 + 55.945.943,41…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L013",
+   "trecho": "…`despesa_funcao_anual.csv`, o valor liquidado para a função Habitação no exercício de ⟦2022⟧ foi de R$ 38,897.835,55. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L139",
+   "trecho": "Segundo o arquivo `internacoes_anual.csv`, a diferença no número de internações entre ⟦2014⟧ e 2015 foi de **−956** [1]. Pelo sinal negativo, o registro aponta para menos internações…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L328",
+   "trecho": "Segundo a evidência [1], foram **780 internações** na faixa etária 30-34 em ⟦2012⟧. - **Dados mensais:** as evidências [2] a [12] trazem os meses de janeiro a novembro,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L243",
+   "trecho": "…soma das funções precisava fechar com o total do exercício [20]. ↵ - O valor de R$ ⟦11.451.017,07⟧, portanto, depende desse critério de identificação. As evidências não incluem uma…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L125",
+   "trecho": "…17.600.053,48. ↵ - Entre os exercícios de 2018 e 2019, a diferença liquidada foi R$ 171.298.16,⟦09⟧. [não verificado] Para calcular a diferença total entre 2018 e 2020, somamos as…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L218",
+   "trecho": "A dotação atualizada da função Administração em 2024 em Palmas/TO foi de R$⟦165,79⟧ milhões. Este valor pode ser encontrado na evidência [1], que registra a seguinte…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L274",
+   "trecho": "…Janeiro: 42 ↵ - Fevereiro: 29 ↵ - Março: 26 ↵ - Abril: 42 ↵ - Maio: 57 ↵ - Junho: ⟦33⟧ ↵ - Julho: 41 ↵ - Agosto: 41 ↵ - Setembro: 57 ↵ - Outubro: 60 ↵ - Novembro:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L275",
+   "trecho": "…(adolescência precoce) | 4 [10] | ↵ | 15–19 (adolescente) | 72 [9] | ↵ | 20–24 | 121 [6] | ↵ | ⟦25⟧–29 | 107 [7] | ↵ | 30–34 | 57 [8] | ↵ | 35–39 (idade avançada) | 20 [11] | ↵ | 40–49 (idade…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L215",
+   "trecho": "…não está entre as evidências. A diferença em relação ao total anual (651 − 605 = ⟦46⟧) seria compatível com o valor de dezembro, mas isso é uma dedução e não um dado…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L192",
+   "trecho": "…diferenças fornecidas nas evidências [3] a [10]: [não verificado] - Entre 2019 e ⟦2024⟧: 49.023.045,63 + 76.107.620,59 + 47.203.144,26 + 55.945.943,41 + 51.908.108,68 +…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L036",
+   "trecho": "…\"Total das Despesas Exceto Intra-Orçamentárias\" do RREO Anexo 02, bimestre 6 [15][⟦19⟧][20]. O sinal positivo indica que o valor de 2022 foi maior que o de 2020. ↵ ↵ Limites:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L348",
+   "trecho": "…[5] | ↵ | Mai | 34 [6] | ↵ | Jun | 27 [7] | ↵ | Jul | 24 [8] | ↵ | Ago | 37 [9] | ↵ | Set | ⟦26⟧ [10] | ↵ | Out | 20 [11] | ↵ | Nov | 38 [12] | ↵ | Dez | não consta nas evidências | [não…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L023",
+   "trecho": "…processados para selecionar internações classificadas no Capítulo XV da CID-10 (O⟦00⟧–O99) e residentes em Palmas/TO. ↵ 2. O arquivo `internacoes_mensal_faixa.csv` contém…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L259",
+   "trecho": "…puerpério. ↵ - O arquivo `internacoes_anual.csv` indica que em 2022 houve um total de ⟦3.143⟧ internações para residentes de Palmas. No entanto, a evidência não especifica quantas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L329",
+   "trecho": "…da despesa liquidada na função Agricultura entre 2021 e 2023 em Palmas/TO é de R$ ⟦11,039.550,69⟧. ↵ ↵ Esta conclusão é baseada nos dados fornecidos no arquivo `despesa_funcao_anual.csv`,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L131",
+   "trecho": "Foram **785 internações** na faixa etária 30-⟦34⟧ em 2023, segundo o registro anual de `internacoes_mensal_faixa.csv` [1]. ↵ ↵ **Limite…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L047",
+   "trecho": "…faixa para 2016. ↵ - Para 2016, os registros disponíveis por faixa são apenas 10-14 (⟦35⟧ internações no ano [7]) e, só para outubro, as faixas 15-19, 20-24, 25-29 e 30-34…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L137",
+   "trecho": "…apenas de janeiro a novembro de 2013 [10–20]. [não verificado] Somados, chegam a **⟦4.494⟧**. [não verificado] Dezembro não aparece nas evidências, então não é possível confirmar…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L180",
+   "trecho": "…de processamento, e não necessariamente a data da internação [1]. A diferença de −⟦0,4⟧% em relação ao TABNET é atribuída a reprocessamentos [1]. ↵ 5. **As contagens nas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L104",
+   "trecho": "…total de internações que iniciaram com diagnóstico principal do Capítulo XV da CID-⟦10⟧ (relacionadas a gravidez, parto e puerpério) em Palmas/TO no ano de 2008 foi de…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L062",
+   "trecho": "…internações mensais por faixa etária em Palmas, TO, no ano de 2008. A evidência [⟦19⟧] indica que os arquivos de dados incluem \"internacoes_mensal_faixa.csv\". ↵ ↵ A evidência…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L081",
+   "trecho": "A dotação atualizada da função Educação em 2018 em Palmas/TO foi de 284,588512,⟦52⟧ milhões de reais. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L039",
+   "trecho": "…que a coleta de dados se concentra nas internações de Palmas (MUNIC_RES = 172100). ↵ ⟦2⟧. De acordo com a evidência [3], as internações obstétricas são aquelas iniciadas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L206",
+   "trecho": "…liquidada para o exercício inicial 2021 e final 2023 na função Agricultura é de R$ ⟦11,039.550,69⟧ (ver evidência [3]). ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L390",
+   "trecho": "…o total do ano não pode ser tratado como um \"menor valor epidemiológico real\". ↵ ↵ ⟦2⟧. **Queda abrupta nos últimos meses registrados:** os valores mensais de 2018 vão…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L211",
+   "trecho": "…não foram fornecidos, não é possível relacionar esses números ao total da faixa ⟦25⟧–29. [não verificado] ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L294",
+   "trecho": "…`despesa_funcao_anual.csv`, o valor liquidado na função Urbanismo para o exercício de 2024 é de R$ ⟦246,431.400,89⟧. ↵ ↵ Esta informação foi extraída diretamente do item [12] das evidências fornecidas. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L339",
+   "trecho": "…Empenhado: R$ 38.913.145,56 **Recorte dos dados:** ↵ - **Relatório:** RREO, Anexo ⟦02⟧, 6º bimestre, que corresponde ao fechamento do exercício [19][11]. ↵ - **Bloco considerado:**…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L167",
+   "trecho": "…inicial: R$ 19.486.859,00 ↵ - Dotação atualizada: R$ 21.999.326,54 ↵ - Empenhado: R$ ⟦16.246.142,27⟧ [não verificado] O dado vem do RREO, Anexo 02, bimestre 6, no bloco de despesas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L031",
+   "trecho": "…um subconjunto específico para internações obstétricas de residentes de Palmas em ⟦2023⟧. ↵ ↵ Portanto, embora se saiba que houve 4303 internações no ano de 2023, o número…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L183",
+   "trecho": "…despesa liquidada na função Administração entre 2019 e 2024 em Palmas/TO é de R$ ⟦49,023.045,63⟧. ↵ ↵ Esta conclusão é baseada nos seguintes dados extraídos das evidências fornecidas:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L015",
+   "trecho": "…relacionadas à gravidez, parto e puerpério. ↵ 3. A evidência [2] afirma que houve ⟦78.403⟧ internações no período de 2008 a 2025 para residentes de Palmas (TO), mas não especifica…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L058",
+   "trecho": "…2019 a 2025 [6–12]. ↵ - Comparando 2025 com 2017, o valor liquidado ficou cerca de R$ ⟦2,6⟧ milhões acima [12]. ↵ ↵ Para tratar de 2027, seria preciso outra fonte, como a Lei…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L157",
+   "trecho": "…fornecidas, foram registradas as seguintes internações para a faixa etária de 10-⟦14⟧ anos (adolescentes precoces) no ano de 2008: ↵ ↵ - Internações em outubro de 2008:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L144",
+   "trecho": "…total de internações para a faixa etária de 10-14 anos (adolescente precoce) em ⟦2017⟧ foi de 24. Este valor é a soma das internações mensais registradas ao longo do ano,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L175",
+   "trecho": "…ano é 2011 e a faixa etária especificada é 25-29, com um valor de internações de ⟦1225⟧. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L253",
+   "trecho": "…despesa empenhada na função \"Trabalho\" em 2022 no município de Palmas/TO foi de R$⟦1,593.454,01⟧. ↵ ↵ Esta informação pode ser extraída diretamente do arquivo `despesa_funcao_anual.csv`,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L301",
+   "trecho": "…diferenca_liquidado=72026237,80 ↵ - [10] despesa_funcao_anual.csv: funcao=Urbanismo exercicio_inicial=⟦2023⟧ exercicio_final=2025 diferenca_liquidado=38932963,08 ↵ - [11] despesa_funcao_anual.csv:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L303",
+   "trecho": "…período pedido** ↵ - De 2023 a 2024 a diferença foi de 659.852,09 [8], e de 2023 a ⟦2025⟧ foi de 5.222.628,64 [9]. ## Limites ↵ - **Causas:** nada nas evidências indica por…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L242",
+   "trecho": "…das internações por mês: [não verificado] - Janeiro: 111 internações (evidência [⟦2⟧]) ↵ - Fevereiro: 104 internações (evidência [3]) ↵ - Março: 103 internações (evidência…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L280",
+   "trecho": "…coleta [17]. ↵ - O corpus não sustenta afirmações sobre exercícios fora de 2017–2025 [⟦17⟧]. [não verificado] ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L094",
+   "trecho": "…despesa_funcao_anual.csv: ↵ ↵ - Linha [12]: exercicio=2018 funcao=Cultura liquidado=9625129,27 ↵ - Linha [⟦13⟧]: funcao=Cultura exercicio_inicial=2017 exercicio_final=2019 diferenca_liquidado=643380,15…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L082",
+   "trecho": "…diferenças de cada ano entre 2017 e 2020 em relação a 2022 ficam entre cerca de R$ ⟦27,6⟧ milhões e R$ 32,3 milhões [11][12][13][14]. As mesmas comparações em relação a 2023…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L335",
+   "trecho": "…empenhada na função Desporto e Lazer em 2025 no município de Palmas/TO foi de R$⟦7,816.135,32⟧. ↵ ↵ Esta informação pode ser extraída diretamente do arquivo `despesa_funcao_anual.csv`,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L290",
+   "trecho": "…dados mensais** ↵ ↵ - Os dados mensais disponíveis vão de janeiro a novembro de 2017 [⟦10⟧–20]. Somados, chegam a 3.760 internações. ↵ - O mês de dezembro não aparece nas evidências.…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L151",
+   "trecho": "…Portanto, com base nas informações fornecidas, é possível afirmar que houve um total de ⟦4.8⟧ ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L014",
+   "trecho": "…A soma de janeiro a novembro é 2.772 (316 + 322 + 225 + 336 + 302 + 256 + 186 + ⟦135⟧ + 186 + 260 + 248) [10]–[20]. Isso implicaria 371 internações em dezembro para chegar…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L163",
+   "trecho": "…as seguintes internações mensais: [não verificado] - Janeiro: 377 ↵ - Fevereiro: ⟦373⟧ ↵ - Março: 355 ↵ - Abril: 219 ↵ - Maio: 333 ↵ - Junho: 444 ↵ - Julho: 441 ↵ - Agosto:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L289",
+   "trecho": "…mostra, para 2010, os valores 4437 e 4441 [3]. O total anual nos arquivos de dados é ⟦4437⟧ [5][17]. As evidências não informam o que representa a segunda coluna (4441) nem…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L075",
+   "trecho": "…do de 2017 [3] e cerca de R$ 28,5 milhões acima do de 2021 [7]. Ficou cerca de R$ ⟦30,9⟧ milhões acima do de 2023 [8] e cerca de R$ 31,9 milhões acima do de 2025 [10]. ↵ …",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L034",
+   "trecho": "…liquidado ↵ ↵ **Comparação com outros anos:** ↵ - Em 2018 o liquidado foi zero [15]. ↵ - Em ⟦2019⟧ também foi zero, porque a diferença entre 2018 e 2019 é nula [9]. ↵ - Em 2021 o liquidado…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L198",
+   "trecho": "…principal (`DIAG_PRINC`) iniciado em \"O\", que corresponde ao Capítulo XV da CID-⟦10⟧ [3][20]. ↵ - Também considera apenas residentes de Palmas (`MUNIC_RES` = 172100) [2][15][20].…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L029",
+   "trecho": "…[11][12][13][14]. As mesmas comparações em relação a 2023 ficam entre cerca de −R$ ⟦3,3⟧ milhões e +R$ 1,4 milhão [4][5][6][7]. Ou seja, o valor de 2022 se destaca dos demais…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L221",
+   "trecho": "…fornecem informações sobre a despesa empenhada para os exercícios anteriores ao de ⟦2025⟧, conforme mencionado na evidência 17. Além disso, as evidências se concentram nos…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L100",
+   "trecho": "…função é Transporte. [não verificado] A dotação atualizada é especificada como R$ ⟦13.158.008,38⟧. [não verificado] Evidências utilizadas: [1] despesa_funcao_anual.csv [não verificado] ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L224",
+   "trecho": "…por `MUNIC_RES = 172100` (Palmas) e `DIAG_PRINC inicia em 'O'` (Capítulo XV da CID-⟦10⟧), que abrange condições relacionadas à gravidez, parto e puerpério. ↵ ↵ Portanto, a…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L132",
+   "trecho": "…exercícios de 2023 e 2025 no município de Palmas/TO (código IBGE 1721000) foi de R$ ⟦57,828.865,13⟧, conforme indicado nos dados fornecidos na tabela `despesa_funcao_anual.csv`. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L316",
+   "trecho": "…**4.111 internações** em 2017 [8]. ↵ ↵ **Definição do recorte** ↵ ↵ - **Fonte:** SIH/SUS [⟦2⟧]. ↵ - **Diagnóstico:** principal no Capítulo XV da CID-10, ou seja, códigos iniciados…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L378",
+   "trecho": "…somam 370 no mês de setembro e 3240 entre janeiro e setembro de 2025 (evidências [⟦1⟧], [5]). ↵ ↵ A metodologia descrita em `metodologia-coleta.md` ([3]) indica que as internações…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L037",
+   "trecho": "…anos em 2010, somamos os valores mensais: ↵ ↵ 106 + 120 + 119 + 135 + 136 + 118 + 74 + ⟦99⟧ + 126 + 134 + 104 = 1268 ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L400",
+   "trecho": "…(adolescente) | 70 [10] | ↵ | 20–24 | 125 [7] | ↵ | 25–29 | 95 [8] | ↵ | 30–34 | 63 [9] | ↵ | ⟦35⟧–39 (idade avançada) | 32 [12] | ↵ | 40–49 (idade avançada) | 1 [13] | [não verificado]…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L098",
+   "trecho": "…[10]-[20] fornecem dados mensais sobre as internações em Palmas em 2020: ↵ - Jan: ⟦47⟧ ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L212",
+   "trecho": "…ou seja, Capítulo XV da CID-10 [3]. ↵ - Residentes de Palmas: `MUNIC_RES = 172100` [⟦1⟧][4]. O critério é o município de residência, e não o local onde a internação aconteceu.…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L097",
+   "trecho": "…em [3], que indica a diferença de liquidado para o período de 2020 a 2022 como R$ ⟦6,516.080,70⟧. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L207",
+   "trecho": "…ano entre 2017 e 2020 em relação a 2022 ficam entre cerca de R$ 27,6 milhões e R$ ⟦32,3⟧ milhões [11][12][13][14]. As mesmas comparações em relação a 2023 ficam entre cerca…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L254",
+   "trecho": "…liquidado entre 2022 e outros exercícios. O liquidado de 2022 ficou cerca de R$ ⟦27,6⟧ milhões acima do de 2017 [3] e cerca de R$ 28,5 milhões acima do de 2021 [7]. Ficou…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L220",
+   "trecho": "…o total 2008–2025 é 78.403 [3][6]. ↵ - Por local de internação, seria 109.129 (+⟦38,7⟧%) [10]. ↵ - A projeção de 2030 vale, portanto, apenas para o critério adotado (residência,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L142",
+   "trecho": "…2018→2021. ↵ - Visto de outra forma: ↵ - 2018→2020: −R$ 682.034,28 [6] ↵ - 2020→2021: −R$ ⟦221.735,01⟧ [13] ↵ - Para contexto, a variação 2017→2018 foi de +R$ 2.545.399,43 [4]. A variação…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L033",
+   "trecho": "…ano=2015 mes=6 faixa_etaria=50+ internacoes=2 ↵ - [5] internacoes_mensal_faixa.csv: ano=⟦2015⟧ mes=8 faixa_etaria=50+ internacoes=4 ↵ ↵ Ao somar as internações ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L287",
+   "trecho": "…**413** [1]. Esse valor corresponde ao registro com `ano_inicial=2008` e `ano_final=⟦2009⟧` [1]. [não verificado] O escopo dos dados são as internações obstétricas (Capítulo…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L086",
+   "trecho": "…78.403 internações de residentes de Palmas/TO, com base nos dados do SIH/SUS, entre ⟦2008⟧ e 2025. ↵ 4. As evidências [8], [10] a [20] fornecem o número mensal de internações…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L245",
+   "trecho": "…outros valores registrados para 2022 nessa função são [11]: ↵ ↵ - dotação inicial: R$ ⟦10.161.148,00⟧ ↵ - dotação atualizada: R$ 10.754.245,37 ↵ - empenhado: R$ 8.224.789,79 ↵ - liquidado:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L113",
+   "trecho": "…metodológicas alteram o total: por internação (`MUNIC_MOV`), o total seria 109.129 (+⟦38,7⟧%), em vez do total por residência [10]. [não verificado] A projeção depende, assim,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L122",
+   "trecho": "…(Palmas) e `DIAG_PRINC` iniciando com \"O\", que corresponde ao capítulo XV da CID-⟦10⟧ relacionado a gravidez, parto e puerpério. Portanto, a diferença de internações…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L052",
+   "trecho": "…outubro de 2016 [1]; 4.297 de janeiro a outubro [6]) não permitem isolar a faixa <⟦10⟧ por subtração, porque faltam as demais faixas (por exemplo, 35-39 e 50+) e os meses…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L048",
+   "trecho": "…das evidências. [não verificado] 3. **Reprocessamentos.** Existe uma diferença de −⟦0,4⟧% em relação ao TABNET, atribuída a reprocessamentos do DATASUS [6]. [não verificado]…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L056",
+   "trecho": "…dezembro, mas esse valor não está declarado nas evidências. [não verificado] A linha [⟦13⟧] do resumo da extração (\"2023 12 4303 4320\") não traz rótulos de coluna. Não é possível…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L250",
+   "trecho": "…de Palmas/TO. De acordo com essa fonte, a despesa liquidada na função Cultura em ⟦2022⟧ é registrada como R$ 7128962,49, não R$ 21123305,60. Portanto, a afirmação de que…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L346",
+   "trecho": "…fornecidas: [não verificado] - O total de internações de residentes de Palmas no ano de ⟦2021⟧ foi de 3727 (fonte [8]). ↵ - As internações obstétricas são identificadas como aquelas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L285",
+   "trecho": "…seguem um padrão regular. Por exemplo, a diferença em relação a 2017 é de cerca de R$ ⟦17,6⟧ milhões em 2023 [10] e em 2024 [11]. Em 2025 ela cai para cerca de R$ 2,6 milhões…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L323",
+   "trecho": "…RREO, Anexo 02 (Demonstrativo da Execução das Despesas por Função/Subfunção), do ⟦6⟧º bimestre, que corresponde ao fechamento do exercício [20]. ↵ - O recorte usa o bloco…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L358",
+   "trecho": "…verificado] - 10-14 anos: 3 [4] ↵ - 15-19 anos: 71 [10] ↵ - 20-24 anos: 97 [7] ↵ - 25-⟦29⟧ anos: 103 [8] ↵ - 30-34 anos: 51 [9] ↵ - 35-39 anos: 20 [12] ↵ - 40-49 anos: 10 [13] [não…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L325",
+   "trecho": "…aquelas com `DIAG_PRINC` iniciado em \"O\" (Cap. [não verificado] XV da CID-10) [3][⟦20⟧] e com município de residência igual a Palmas (`MUNIC_RES` = 172100) [2][15][20].…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L096",
+   "trecho": "…do RREO, Anexo 02 (Demonstrativo da Execução das Despesas por Função/Subfunção), ⟦6⟧º bimestre, que corresponde ao fechamento do exercício [19][11]. ↵ - O recorte é o…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L065",
+   "trecho": "…resultado depende muito dos anos escolhidos. Por exemplo, a diferença de 2017 a ⟦2024⟧ é de R$ 12.166.982,03 [4], e a de 2020 a 2024 é de R$ 8.868.358,33 [6]. ↵ - A trajetória…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L351",
+   "trecho": "…2018 como base mudam de sinal: −R$ 364.412,96 até 2019 [12], +R$ 2.290.830,59 até ⟦2020⟧ [13] e −R$ 1.335.620,52 até 2021 [14]. ↵ - Os dados descrevem apenas a variação e…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L322",
+   "trecho": "…diferenças registradas indicam que o liquidado foi zero em 2018 [15] e também em 2019 [⟦9⟧]. [não verificado] Em 2021 ficou em R$ 50.000,00 [10][14], e em 2022 voltou a zero…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L092",
+   "trecho": "…internações mensais, obtemos o total de 74 internações na faixa etária de 40-49 anos em ⟦2014⟧. Portanto, a resposta é ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L067",
+   "trecho": "Em 2013, a faixa etária **35-⟦39⟧ (idade avançada)** registrou **363 internações** [1]. ↵ ↵ **Detalhamento mensal disponível:**…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L028",
+   "trecho": "…a diferença total entre 2018 e 2020, somamos as diferenças dos dois períodos: ↵ R$ ⟦17.600.053,48⟧ + R$ 171.298. [não verificado] ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L238",
+   "trecho": "…epidemiológico. ↵ ↵ **Meses de 2018** ↵ - De janeiro a agosto, os valores ficam entre 194 e ⟦474⟧ [8–15]. ↵ - Depois caem para 90 em setembro [16], 53 em outubro [17] e 24 em novembro…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L293",
+   "trecho": "…internações com diagnóstico principal iniciando em \"O\" (Capítulo XV da CID-10) [3][⟦20⟧] e residentes de Palmas (código 172100) [2][15]. **Limites da evidência:** os dados…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L370",
+   "trecho": "…internações para a faixa etária de 20-24 anos em 2010, somamos os valores mensais: ↵ ↵ ⟦106⟧ + 120 + 119 + 135 + 136 + 118 + 74 + 99 + 126 + 134 + 104 = 1268 ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L257",
+   "trecho": "…evidências fornecidas, a diferença específica entre os exercícios 2019 e 2024 é de R$ ⟦49.02⟧ ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L025",
+   "trecho": "…contagem:** ↵ - Internações do SIH/SUS com diagnóstico principal no Capítulo XV da CID-⟦10⟧, ou seja, código iniciado em \"O\" [2][3]. ↵ - Pacientes residentes em Palmas/TO, com…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L095",
+   "trecho": "…diferença diminui de 2020 para 2021 [5][6]. Também muda de sinal em 2025: passa de +R$ ⟦48,0⟧ milhões em 2024 [9] para −R$ 26,0 milhões [10]. Qualquer projeção seria uma suposição…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L395",
+   "trecho": "…número de internações obstétricas. [não verificado] 4. As evidências [8] e [10]-[⟦20⟧] fornecem dados mensais sobre as internações em Palmas em 2015, totalizando 4 [não…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L030",
+   "trecho": "…somamos os valores mensais: ↵ ↵ 88 + 83 + 68 + 92 + 80 + 77 + 39 + 30 + 66 + 71 + 65 = ⟦719⟧ ↵ ↵ Portanto, foram 719 internações na faixa etária de 2 ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L376",
+   "trecho": "Segundo o arquivo `internacoes_anual.csv`, a diferença de internações entre 2016 e ⟦2017⟧ foi de **−954** [1]. O valor negativo indica que houve 954 internações a menos em…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L103",
+   "trecho": "…que houve um aumento de 413 internações no geral em Palmas entre os anos de 2008 e ⟦2009⟧, mas não é possível determinar quantas dessas internações foram específicamente…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L091",
+   "trecho": "…verificado] **Limites da evidência:** ↵ - A soma dos meses de janeiro a novembro de ⟦2025⟧ no arquivo mensal por faixa etária é 3.985 [10]–[20]. ↵ - O mês de dezembro não consta…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L292",
+   "trecho": "…`internacoes_anual.csv` [9]. Esse valor corresponde ao escopo do estudo: SIH/SUS, Capítulo XV da CID-⟦10⟧ (diagnóstico principal iniciado em \"O\"), residentes de Palmas/TO (`MUNIC_RES` =…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L286",
+   "trecho": "De acordo com o arquivo `internacoes_anual.csv`, a diferença de internações entre ⟦2008⟧ e 2009 foi de **+413 internações**, ou seja, houve 413 internações a mais em 2009…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L055",
+   "trecho": "…liquidada na função Assistência Social entre 2017 e 2023 em Palmas/TO foi de R$ ⟦5,569.656,21⟧. ↵ ↵ Esta conclusão é baseada nas seguintes evidências: ↵ ↵ - [2] despesa_funcao_anual.csv:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L313",
+   "trecho": "…mensais disponíveis vão de janeiro a novembro de 2017 [10–20]. Somados, chegam a ⟦3.760⟧ internações. ↵ - O mês de dezembro não aparece nas evidências. Por isso, a soma mensal…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L018",
+   "trecho": "…[5][6]. Também muda de sinal em 2025: passa de +R$ 48,0 milhões em 2024 [9] para −R$ ⟦26,0⟧ milhões [10]. Qualquer projeção seria uma suposição sem respaldo nos dados. ↵ ↵ **O…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L319",
+   "trecho": "…possível tirar dessa variação conclusões sobre causa. ↵ - A dotação de 2021 foi de R$ ⟦30,4⟧ milhões, bem acima do que foi liquidado [10]. As evidências não dizem por que a…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L089",
+   "trecho": "…Portanto, com base nas informações fornecidas, é possível afirmar que houve um total de ⟦4.1⟧ [não verificado] ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L295",
+   "trecho": "…despesa empenhada na função \"Trabalho\" em 2022 no município de Palmas/TO foi de R$⟦1,593.454,01⟧. ↵ ↵ Esta informação pode ser extraída diretamente do arquivo `despesa_funcao_anual.csv`,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L304",
+   "trecho": "…o exercício final ou inicial em todos os casos: [não verificado] - 2017 a 2022: ⟦6.801.135,08⟧ ↵ - 2018 a 2022: 5.793.341,97 ↵ - 2019 a 2022: 6.157.754,93 ↵ - 2020 a 2022: 3.502.511,38…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L016",
+   "trecho": "…para essa faixa. ↵ ↵ A partir das evidências: ↵ - [2] internacoes_mensal_faixa.csv: ano=⟦2008⟧ faixa_etaria=10-14 (adolesc. precoce) internacoes=35 ↵ - [3] internacoes_mensal_faixa.csv:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L072",
+   "trecho": "…mostram (descrição, não causa):** ↵ - O total anual de internações foi 2729 em 2018 [⟦5⟧] e 5042 em 2019 [6], com diferença de 2313 [2]. ↵ - Os dados mensais disponíveis para…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L265",
+   "trecho": "…`IDADE`/`COD_IDADE`, com conversão para anos [14][18]. ↵ - **Linha de [13]:** os números \"4878\" e \"⟦4881⟧\" provavelmente se referem a contagens gerais da extração de 2013, e não a esta faixa.…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L022",
+   "trecho": "…empenhada da função Segurança Pública no exercício de 2020 em Palmas/TO foi de R$ ⟦42.448.927,38⟧. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L300",
+   "trecho": "…2025 na função \"Desporto e Lazer\" apresenta o campo `empenhado` com o valor de R$⟦7,816.135,32⟧. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L038",
+   "trecho": "…especificados na metodologia de coleta descrita em metodologia-colec.md (evidências [2], [⟦3⟧] e [19]), onde as internações são filtradas por diagnóstico principal iniciando…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L228",
+   "trecho": "…por exemplo, uma diferença de −1.382 entre 2017 e 2018 [13] e de 931 entre 2017 e ⟦2019⟧ [14]. ↵ - Os dados não permitem atribuir causas a essa variação. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L129",
+   "trecho": "…valor: ↵ - janeiro: 1 [2] ↵ - fevereiro: 1 [3] ↵ - junho: 2 [4] ↵ - agosto: 4 [5] Total: ⟦1⟧ + 1 + 2 + 4 = 8. [não verificado] **Limites da evidência:** ↵ - Não há registros mensais…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L338",
+   "trecho": "…Além disso, as internações mensais por faixa etária somam 370 no mês de setembro e ⟦3240⟧ entre janeiro e setembro de 2025 (evidências [1], [5]). ↵ ↵ A metodologia descrita…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L066",
+   "trecho": "…atualizada, de R$ 2.991.018,50 [12]. [não verificado] O dado vem do RREO, Anexo ⟦02⟧, bimestre 6, no bloco de despesas exceto intraorçamentárias, em nível de função…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L118",
+   "trecho": "…17.600.053,48. ↵ - Entre os exercícios de 2018 e 2019, a diferença liquidada foi R$ 171.298.16,⟦09⟧. [não verificado] Para calcular a diferença total entre 2018 e 2020, somamos as…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L186",
+   "trecho": "…informação está presente no arquivo resumo_extracao.txt (evidência [13]). ↵ ↵ Afirmações: ↵ ⟦1⟧. A faixa etária de interesse é 30-34 anos. ↵ 2. O período analisado é o ano de 2012.…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L045",
+   "trecho": "…exercício de 2017 foi de R$ 245.161.679,53. Essa informação é extraída da linha ⟦12⟧ do arquivo despesa_funcao_anual.csv, que apresenta os dados para a função Educação…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L090",
+   "trecho": "…**Outubro de 2016:** 1 internação em 10–14 [2], 63 em 15–19 [8], 113 em 20–24 [3], 86 em ⟦25⟧–29 [4] e 56 em 30–34 [5]. ↵ - **Totais:** 361 internações em outubro de 2016 [1]…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L306",
+   "trecho": "A dotação atualizada da função Educação em 2018 em Palmas/TO foi de ⟦284,588512⟧,52 milhões de reais. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L298",
+   "trecho": "…diferença entre 2019 e 2020 foi negativa (−R$ 22.056.784,79) [12], e a entre 2019 e ⟦2021⟧ também (−R$ 4.925.671,20) [13]. ↵ - As evidências não permitem identificar as causas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L386",
+   "trecho": "…Energia, os valores de liquidado que aparecem nas evidências são de outros anos: ↵ - ⟦2018⟧: liquidado de 0 [14] ↵ - 2019: liquidado de 0 [15] ↵ - 2021: liquidado de 50.000 [16]…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L270",
+   "trecho": "…Portanto, com base nas informações fornecidas, é possível afirmar que houve um total de ⟦4.1⟧ [não verificado] ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L389",
+   "trecho": "…O próprio texto menciona diferenças atribuíveis a reprocessamentos do DATASUS (−⟦0,4⟧% em relação ao TABNET) [6], o que mostra que os números podem sofrer ajustes de…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L161",
+   "trecho": "De acordo com a evidência fornecida na linha [⟦7⟧] do arquivo `despesa_funcao_anual.csv`, o total da despesa liquidada do município…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L225",
+   "trecho": "…17.600.053,48. ↵ - Entre os exercícios de 2018 e 2019, a diferença liquidada foi R$ 171.298.16,⟦09⟧. ↵ ↵ Para calcular a diferença total entre 2018 e 2020, somamos as diferenças dos dois…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L204",
+   "trecho": "…enca_liquidado=17477722,35 ↵ ↵ A diferença entre esses dois valores (35.175.179,65 - 17.477.722,35) é de R$ ⟦35,175.179,65⟧. ↵ ↵ Observação: Este cálculo considera a despesa liquidada no período de 2021 a ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L291",
+   "trecho": "…liquidada na função Habitação teve diferença de **−R$ 30.879.306,85** entre 2022 e ⟦2023⟧ [3]. **Fonte e recorte dos dados** ↵ - Os dados vêm do RREO, Anexo 02 (despesas por…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L120",
+   "trecho": "…As evidências trazem os meses de janeiro a novembro de 2010 [10]–[20]. Eles somam ⟦4.049⟧ internações. ↵ - O registro de dezembro de 2010 não foi fornecido. Por isso, não é…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L010",
+   "trecho": "…da despesa liquidada para Palmas em 2019 como R$ 1023584425,58. [não verificado] ⟦2⟧. Esse valor está na coluna \"liquidado\" do arquivo CSV. 3. Não há informações adicionais…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L344",
+   "trecho": "…**Limite das evidências** ↵ No resumo de extração, a linha de 2010 traz os valores ⟦4437⟧ e 4441 [3]. O total anual de 4437 aparece também nos arquivos anual e mensal [5][17].…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L372",
+   "trecho": "…Anexo 02 (Demonstrativo da Execução das Despesas por Função/Subfunção), bimestre ⟦6⟧, que corresponde ao fechamento do exercício [20][15]. ↵ - O recorte é o bloco \"Total…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L302",
+   "trecho": "…1 a 2 internações por ano [3][5][7][10][14], e a faixa \"50+\" tem de 1 a 8 [4][6][⟦8⟧][9][11][12][13]. [não verificado] Números tão pequenos são instáveis e inadequados…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L266",
+   "trecho": "Segundo a evidência [⟦1⟧], foram **853 internações** na faixa etária 25-29 em 2022. **Limites da evidência:**…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L234",
+   "trecho": "…consta nas evidências a direção explícita do cálculo (por exemplo, se é 2011 menos ⟦2010⟧), nem os totais absolutos de cada ano. [não verificado] Pela convenção dos demais…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L263",
+   "trecho": "A diferença registrada entre 2013 e 2014 foi de **⟦306⟧ internações** [1]. ↵ ↵ Alguns limites sobre essa informação: ↵ ↵ - **Sentido da diferença:**…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L020",
+   "trecho": "…exercício), no bloco de despesas exceto intraorçamentárias, em nível de função [15][⟦19⟧][20]. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L381",
+   "trecho": "…obstétricas são filtradas por `DIAG_PRINC` iniciando com \"O\" e `MUNIC_RES` igual a ⟦172100⟧ (Palmas). ↵ ↵ A tabela internacoes_mensal_faixa.csv fornece os dados detalhados de…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L355",
+   "trecho": "…evidências: ↵ - Para o exercício de 2022, a diferença liquidada até o bimestre 6 é de R$ ⟦14,227,476,36⟧ (despesa_funcao_anual.csv). ↵ - Para o exercício de 2025, a diferença liquidada é…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L311",
+   "trecho": "…linha anual nas evidências. Pelas diferenças registradas, o liquidado de 2020 ficou ⟦9.025.467,76⟧ acima de 2018 e de 2019 [10][11]. Como esses dois anos tiveram liquidado de 0, o…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L185",
+   "trecho": "…ano_inicial). [não verificado] Os valores negativos em outros pares, como 2011–2015 (-⟦372⟧) [9], sugerem essa convenção, sem confirmá-la. ↵ - Não há os totais absolutos de 2011…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L078",
+   "trecho": "…verificado] 2. Não há informações sobre o intervalo de confiança associado à projeção. ⟦3⟧. Não se sabe se a série histórica mensal 2008-2025 (EVIDÊNCIA [4]) foi usada como…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L194",
+   "trecho": "…com as evidências fornecidas, a quantidade de internações na faixa etária 50+ em ⟦2015⟧ é de 8. Essa informação pode ser extraída das seguintes referências: ↵ ↵ - [1] internacoes_mensal_faixa.csv…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L359",
+   "trecho": "…9.025.467,76 liquidados. ↵ - 2021: R$ 50.000,00 liquidados. ↵ - Diferença: 50.000,00 − ⟦9.025.467,76⟧ = −8.975.467,76, o mesmo valor registrado na base [2]. **Outros dados dos mesmos…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L230",
+   "trecho": "…soma de janeiro a novembro é 2.772 (316 + 322 + 225 + 336 + 302 + 256 + 186 + 135 + ⟦186⟧ + 260 + 248) [10]–[20]. Isso implicaria 371 internações em dezembro para chegar…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L237",
+   "trecho": "… ↵ [12] despesa_funcao_anual.csv: exercicio=2024 funcao=Habitação dotacao_inicial=⟦10810763⟧ dotacao_atualizada=8862816,21 empenhado=8626620,33 liquidado=8626620,33 ↵ ↵ O município…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L121",
+   "trecho": "…internações de Palmas (MUNIC_RES = 172100). [não verificado] 2. De acordo com a evidência [⟦3⟧], as internações obstétricas são aquelas iniciadas com um diagnóstico principal…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L148",
+   "trecho": "…[1] internacoes_anual.csv: diferenca_internacoes=-106 (ano_inicial=2009, ano_final=⟦2010⟧) ↵ [2] metodologia-coleta.md: F -->|\"MUNIC_RES = 172100<br/>(residentes de Palmas)\"|…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L170",
+   "trecho": "…novembro [11][12][13]. [não verificado] Como esses meses caem na janela da lacuna [⟦15⟧], esses valores não podem ser lidos como redução epidemiológica real. ↵ - As evidências…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L005",
+   "trecho": "…diferenças registradas, o liquidado de 2020 ficou 9.025.467,76 acima de 2018 e de 2019 [⟦10⟧][11]. Como esses dois anos tiveram liquidado de 0, o valor de 2020 seria de 9.025.467,76.…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L179",
+   "trecho": "…liquidada na função Previdência Social entre 2021 e 2022 em Palmas/TO foi de R$ ⟦35,175.179,65⟧. ↵ ↵ Esta conclusão é baseada diretamente nas evidências fornecidas: ↵ ↵ - [2] despesa_funcao_anual.csv:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L307",
+   "trecho": "A dotação atualizada da função Administração em 2024 em Palmas/TO foi de R$⟦165,79⟧ milhões. Este valor pode ser encontrado na evidência [1], que registra a seguinte…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L320",
+   "trecho": "…verificado] A diferença entre esses dois valores (35.175.179,65 - 17.477.722,35) é de R$ ⟦35,175.179,65⟧. [não verificado] Observação: Este cálculo considera a despesa liquidada no período…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L393",
+   "trecho": "…+2.545.399,43 [8]. ↵ - De 2018 para 2019, é de -1.103.654,23 [9]. ↵ - De 2018 para 2020, 2021, ⟦2022⟧, 2023 e 2024, as diferenças são, respectivamente, -682.034,28 [10], -903.769,29…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L229",
+   "trecho": "…`despesa_funcao_anual.csv`, o valor liquidado pela função Urbanismo no exercício de 2017 foi de R$ ⟦130,674,562.40⟧. ↵ ↵ Esta informação é extraída diretamente do seguinte registro: ↵ ``` ↵ exercicio=2017…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L145",
+   "trecho": "…fornecidos cobrem apenas de janeiro a novembro (363, 388, 421, 422, 410, 399, 399, 412, ⟦438⟧, 460 e 382) [10]–[20]. O mês de dezembro não aparece nas evidências, então não é…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L012",
+   "trecho": "…da despesa liquidada na função Agricultura entre 2021 e 2023 em Palmas/TO é de R$ ⟦11,039.550,69⟧. ↵ ↵ Esta conclusão é baseada nos dados fornecidos no arquivo `despesa_funcao_anual.csv`,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L282",
+   "trecho": "…de R$ 17,6 milhões em 2023 [10] e em 2024 [11]. Em 2025 ela cai para cerca de R$ ⟦2,6⟧ milhões [12]. Prolongar essa série para 2027 seria uma suposição sem base nas evidências.…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L112",
+   "trecho": "…de internações para a faixa etária de 30-34 anos em 2012 é: ↵ ↵ 81 + 76 + 66 + 62 + ⟦68⟧ + 55 + 68 + 56 + 44 + 70 + 67 = 719 internações ↵ ↵ É importante notar que a evidência…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L155",
+   "trecho": "…**diferença** do valor liquidado entre dois exercícios. Por exemplo, de 2017 para ⟦2018⟧ a diferença foi de −5.225.460,91 [4], e de 2017 para 2025 foi de 28.356.324,69 [11].…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L247",
+   "trecho": "…R$ 268.453.565,83 [1]. [não verificado] Os dados correspondem ao RREO Anexo 02, ⟦6⟧º bimestre, no nível de função, excluídas as despesas intraorçamentárias [15][19][20]. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L173",
+   "trecho": "…entre exercícios, sem o valor absoluto de 2018: ↵ - 2017 → 2018: +2.545.399,43 [8] ↵ - ⟦2018⟧ → 2019: −1.103.654,23 [9] ↵ - 2018 → 2020: −682.034,28 [10] ↵ - 2018 → 2021: −903.769,29…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L184",
+   "trecho": "…principal inicie em \"O\" (Capítulo XV do CID-10), conforme mencionado nas evidências [⟦3⟧] e [9]. No entanto, as evidências fornecidas não contêm detalhes sobre quantas dessas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L111",
+   "trecho": "…ele foi omitido do recorte ou se não existe no arquivo. ↵ - A soma dos meses 1 a 11 (⟦3.985⟧) é menor que o total anual de 2025 (4.301) [9]. [não verificado] Isso é compatível…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L371",
+   "trecho": "…evidências, a diferença de internações obstétricas entre 2015 e 2016 em Palmas foi de **⟦837⟧ internações** (ano_inicial=2015, ano_final=2016, diferenca_internacoes=837) [1].…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L060",
+   "trecho": "…diminuição na despesa liquidada, com uma diferença negativa de R$ 1.103.654,23. ↵ - Entre ⟦2018⟧ e 2020, houve outra redução no valor das despesas liquidadas, dessa vez em R$ 682.034,28.…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L236",
+   "trecho": "…trazem os valores de janeiro a novembro [2]–[12]: ↵ ↵ | Mês | Internações | ↵ |---|---| ↵ | ⟦1⟧ | 72 | ↵ | 2 | 88 | ↵ | 3 | 75 | ↵ | 4 | 77 | ↵ | 5 | 96 | ↵ | 6 | 72 | ↵ | 7 | 91 | ↵ | 8 | 78…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L308",
+   "trecho": "…verificado] Em 2018 o liquidado foi zero [15]. [não verificado] As diferenças em relação a ⟦2020⟧ indicam o seguinte: ↵ - 2019: liquidado zero [9][4] ↵ - 2021: R$ 50.000,00 [10][5] ↵ -…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L168",
+   "trecho": "…adotado), o total 2008–2025 é 78.403 [3][6]. Pelo local de internação, seria 109.129 (+⟦38,7⟧%) [10]. Uma projeção de 2030 só vale para a definição escolhida. ↵ - Mesmo com…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L397",
+   "trecho": "…evidências [8] e [10]-[20] fornecem dados mensais sobre as internações em Palmas em ⟦2016⟧, totalizando 5 ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L197",
+   "trecho": "…não explica o que cada coluna representa. O total anual de 4437 aparece em [5] e [⟦17⟧], o que sugere que esse valor é o acumulado do ano, não o de dezembro. Não é possível…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L239",
+   "trecho": "…421 internações ↵ - Abril: 422 internações ↵ - Maio: 410 internações ↵ - Junho: ⟦399⟧ internações ↵ - Julho: 399 internações ↵ - Agosto: 412 internações ↵ - Setembro:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L262",
+   "trecho": "…5][6][7][8][9][10][11][1][12]: jan=2, fev=4, mar=1, abr=5, mai=1, jun=3, jul=7, ago=3, set=2, out=4, nov=⟦2⟧. Isso dá 34, e não 35. ↵ ↵ **Limite da evidência:** não há registro para dezembro de…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L159",
+   "trecho": "…17.600.053,48. ↵ - Entre os exercícios de 2018 e 2019, a diferença liquidada foi R$ ⟦171.298.16⟧,09. ↵ ↵ Para calcular a diferença total entre 2018 e 2020, somamos as diferenças dos…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L226",
+   "trecho": "…dados mensais ↵ ↵ O arquivo mensal fornecido tem valores de janeiro a novembro de 2023 [⟦10⟧–20]. A soma desses meses é **3.898**. Dezembro não aparece nas evidências, então…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L074",
+   "trecho": "…`internacoes_mensal_faixa.csv`, nem o período de coleta definido na metodologia [1], [4], [⟦7⟧]. Por isso, não é possível afirmar que *não existem* dados após 2025. O que se pode…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L342",
+   "trecho": "…exercício específico. [não verificado] Além disso, conforme mencionado no ponto ⟦17⟧ do manifest.json, as retificações possíveis por parte da prefeitura não são consideradas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L326",
+   "trecho": "…responder, seria necessário o registro de `internacoes_mensal_faixa.csv` com `ano=⟦2016⟧` e `faixa_etaria=<10`, somado nos 12 meses, ou o valor anual já agregado dessa faixa. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L246",
+   "trecho": "A despesa empenhada da função Legislativa em 2025 em Palmas/TO foi de R$⟦68,431,111,81⟧. Isso pode ser verificado no arquivo `despesa_funcao_anual.csv`, onde a linha [12]…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L214",
+   "trecho": "…Portanto, com base nas informações fornecidas, é possível afirmar que houve um total de ⟦4.8⟧ ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L174",
+   "trecho": "…atualizada é especificada como R$ 13.158.008,38. [não verificado] Evidências utilizadas: [⟦1⟧] despesa_funcao_anual.csv [não verificado] ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L059",
+   "trecho": "…17.600.053,48. ↵ - Entre os exercícios de 2018 e 2019, a diferença liquidada foi R$ ⟦171.298.16⟧,09. ↵ ↵ Para calcular a diferença total entre 2018 e 2020, somamos as diferenças dos…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L321",
+   "trecho": "…12 5065 5086 ↵ ↵ Estas evidências fornecem o total de internações em ⟦2016⟧, mas não detalham as internações por faixa etária. Além disso: ↵ ↵ - [7] internacoes_mensal_faixa.csv:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L267",
+   "trecho": "…é possível mostrar a decomposição do total por função. ↵ - O valor corresponde ao ⟦6⟧º bimestre, que acumula o exercício [6]. As evidências não dizem se houve retificações…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L108",
+   "trecho": "…(despesa_funcao_anual.csv). ↵ - Para o exercício de 2025, a diferença liquidada é de R$ ⟦749,459,77⟧ (despesa_funcao_an ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L093",
+   "trecho": "A despesa empenhada da função Legislativa em 2021 em Palmas/TO foi de R$ ⟦35,848,326,91⟧. Este valor pode ser encontrado no arquivo `despesa_funcao_anual.csv`, na linha…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L324",
+   "trecho": "A despesa empenhada da função Legislativa em 2021 em Palmas/TO foi de R$ ⟦35,848,326,91⟧. Este valor pode ser encontrado no arquivo `despesa_funcao_anual.csv`, na linha…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L332",
+   "trecho": "…nas evidências fornecidas, foram registradas 24 internações na faixa etária de 10-⟦14⟧ anos (adolescentes precoces) no ano de 2017. Isso pode ser verificado através do…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L176",
+   "trecho": "…diferenças entre 2017–2020 e 2022 ficam todas positivas, na faixa de cerca de R$ ⟦27,6⟧ milhões a R$ 32,3 milhões [11][12][13][14]. ↵ - Já as diferenças entre esses mesmos…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L305",
+   "trecho": "…`despesa_funcao_anual.csv`, o valor liquidado para a função Habitação no exercício de 2022 foi de R$ ⟦38,897.835,55⟧. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L354",
+   "trecho": "…verificado] **Limites:** ↵ - Há outro valor para 2025: 3.240 internações entre os meses 1 e ⟦9⟧ [5]. Isso é um acumulado parcial (janeiro a setembro), não o total do ano, e é coerente…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L165",
+   "trecho": "…longo dos exercícios, conforme apresentado no arquivo `despesa_funcao_anual.csv`. ↵ ⟦2⟧. Em 2017, a diferença liquidada foi de R$ 4.784.393,57; em 2018, R$ 4.518 ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L233",
+   "trecho": "…[1] indica que a coleta de dados se concentra em residentes de Palmas (MUNIC_RES = ⟦172100⟧). A evidência [3] afirma que DIAG_PRINC inicia em 'O' no Capítulo XV CID-10, o que…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L201",
+   "trecho": "…`despesa_funcao_anual.csv`, o valor liquidado para a função Habitação no exercício de 2022 foi de R$ ⟦38,897.835,55⟧. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L152",
+   "trecho": "…estimativa com margem, não como valor certo. ↵ - Há também uma série histórica mensal ⟦2008⟧–2025, com tendência e o efeito da pandemia [4]. Isso indica que a série contém uma…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L002",
+   "trecho": "…de residência em vez de internação altera o total: por internação seria 109.129 (+⟦38,7⟧%) [10]. Os números dependem, portanto, de decisões metodológicas. ↵ - As decisões…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L349",
+   "trecho": "…despesa empenhada na função \"Trabalho\" em 2024 no município de Palmas/TO foi de R$⟦1,885.261,56⟧. Isso pode ser verificado no arquivo `despesa_funcao_anual.csv`, onde está listado…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L040",
+   "trecho": "…evidências fornecidas, a diferença específica entre os exercícios 2019 e 2024 é de R$ ⟦49.02⟧ ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L216",
+   "trecho": "…classificadas por DIAG_PRINC iniciando em 'O', que corresponde ao Capítulo XV da CID-⟦10⟧, caracterizando internações obstétricas. ↵ 3. A evidência [2] afirma que o estudo…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L076",
+   "trecho": "…para 24 em novembro [8][18]. [não verificado] Não há dados mensais de dezembro de ⟦2018⟧ nem de 2019 nas evidências fornecidas. ↵ - A checagem de sanidade lista 12 meses tanto…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L004",
+   "trecho": "…`DIAG_PRINC` (Diagnóstico Principal) inicia com \"O\", referindo-se ao Capítulo XV da CID-⟦10⟧, que trata de complicações na gravidez, parto e puerpério. ↵ ↵ 2. A evidência [5] indica…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L273",
+   "trecho": "…liquidada na função Assistência Social entre 2017 e 2023 em Palmas/TO foi de R$ ⟦5,569.656,21⟧. ↵ ↵ Esta conclusão é baseada nas seguintes evidências: ↵ ↵ - [2] despesa_funcao_anual.csv:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L255",
+   "trecho": "…para 2021 a diferença foi de +199.884,94 [12], e de 2020 para 2021, −221.735,01 [⟦13⟧]. ↵ - De 2017 para 2018 a diferença foi de +2.545.399,43 [4], de modo que 2018 partiu…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L172",
+   "trecho": "**Não.** A base não permite atribuir causa à diferença entre 2018 e ⟦2019⟧, por três motivos. ↵ ↵ **1. Regra explícita do projeto.** O manifesto determina que…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L361",
+   "trecho": "…71 + 65 = 719 [não verificado] Portanto, foram 719 internações na faixa etária de ⟦2⟧ [não verificado] ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L193",
+   "trecho": "…indica que a coleta de dados se concentra nas internações de Palmas (MUNIC_RES = ⟦172100⟧). [não verificado] 2. De acordo com a evidência [3], as internações obstétricas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L043",
+   "trecho": "…empenhada na função Desporto e Lazer em 2025 no município de Palmas/TO foi de R$⟦7,816.135,32⟧. ↵ ↵ Esta informação pode ser extraída diretamente do arquivo `despesa_funcao_anual.csv`,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L210",
+   "trecho": "…empenhada na função Desporto e Lazer em 2025 no município de Palmas/TO foi de R$⟦7,816.135,32⟧. ↵ ↵ Esta informação pode ser extraída diretamente do arquivo `despesa_funcao_anual.csv`,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L398",
+   "trecho": "…etária [2]. ↵ ↵ **Por que a pergunta causal não pode ser respondida com esses dados:** ↵ ↵ ⟦1⟧. **Não há medida de risco clínico.** A base registra quantas internações ocorreram,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L222",
+   "trecho": "…valor consta no registro do exercício de 2021, que também traz dotação inicial de R$ ⟦31.446.803⟧, dotação atualizada de R$ 35.854.717,58 e despesa liquidada de R$ 32.325.376,15…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L128",
+   "trecho": "…2025 na função \"Desporto e Lazer\" apresenta o campo `empenhado` com o valor de R$⟦7,816.135,32⟧. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L138",
+   "trecho": "…364.412,96 até 2019 [12], +R$ 2.290.830,59 até 2020 [13] e −R$ 1.335.620,52 até ⟦2021⟧ [14]. ↵ - Os dados descrevem apenas a variação e não explicam suas causas. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L134",
+   "trecho": "…ocorreram em Palmas em junho de 2009, precisamos seguir a metodologia descrita: ↵ ↵ ⟦1⟧. A evidência [3] indica que as internações obstétricas são aquelas onde `DIAG_PRINC`…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L166",
+   "trecho": "# Internações obstétricas de residentes de Palmas em ⟦2023⟧ ↵ ↵ Em 2023 foram registradas **4.303 internações** [8]. ↵ ↵ ## Escopo do dado ↵ ↵ - **Fonte:**…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L105",
+   "trecho": "…XV da CID-10 (`DIAG_PRINC` iniciando em \"O\") e residentes de Palmas (`MUNIC_RES = ⟦172100⟧`) [1][2][3][5]. O escopo é descrito na metodologia e no manifesto, mas o arquivo…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L054",
+   "trecho": "…recorte é o bloco \"Total das Despesas Exceto Intra-Orçamentárias\", no nível de função [⟦19⟧]. [não verificado] Para comparação, no mesmo registro: ↵ - a dotação inicial foi de…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L008",
+   "trecho": "…As idades são convertidas para anos e classificadas nas faixas <10, 10–14, 15–19, ⟦20⟧–24, 25–29, 30–34, 35–39, 40–49 e 50+ [17]. ↵ - Nenhum dos registros fornecidos traz…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L327",
+   "trecho": "…liquidada na função Comunicações entre 2020 e 2022 no município de Palmas/TO foi de R$ ⟦6,516.080,70⟧. ↵ ↵ Esta conclusão é baseada nos dados fornecidos em [3], que indica a diferença de…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L227",
+   "trecho": "…Portanto, com base nas informações fornecidas, é possível afirmar que houve um total de ⟦4.8⟧ [não verificado] ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L123",
+   "trecho": "…fornecidos na evidência [1], a diferença de internações entre 2013 e 2014 foi de ⟦306⟧ internações. No entanto, essa informação é geral e não especifica se todas essas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L205",
+   "trecho": "# Não, as evidências não sustentam o total de ⟦9.999⟧ internações em 2025 ↵ ↵ O arquivo anual registra **4.301 internações** obstétricas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L379",
+   "trecho": "…variaram de 90 em setembro a 364 em junho. ↵ - Em 2019, as internações variaram de ⟦53⟧ em outubro a 5042. ↵ ↵ A diferença anual entre os dois períodos é de 2313 internações…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L077",
+   "trecho": "…nível de função [18][11]. ↵ - No mesmo registro, a dotação atualizada também é de R$ ⟦60.623.029,59⟧, a dotação inicial é de R$ 59.021.292,00 e o valor liquidado é de R$ 60.519.997,20…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L068",
+   "trecho": "A dotação atualizada da função Educação em 2018 em Palmas/TO foi de ⟦284,588512⟧,52 milhões de reais. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L049",
+   "trecho": "…dados se concentra nas internações de Palmas (MUNIC_RES = 172100). [não verificado] ⟦2⟧. De acordo com a evidência [3], as internações obstétricas são aquelas iniciadas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L278",
+   "trecho": "…2017–2020 e 2022 ficam todas positivas, na faixa de cerca de R$ 27,6 milhões a R$ ⟦32,3⟧ milhões [11][12][13][14]. ↵ - Já as diferenças entre esses mesmos anos e 2023 ficam…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L347",
+   "trecho": "…fornecidos cobrem apenas janeiro a novembro [2]–[12]. A soma desses onze meses é **⟦759⟧**. Se o total anual de 853 estiver correto, dezembro teria 94 internações, mas não…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L150",
+   "trecho": "…[não verificado] 4. **Ano 2008**: ↵ - O arquivo internacoes_anual.csv registra ⟦4130⟧ internações em 2008. ↵ - Os arquivos internacoes_mensal_faixa.csv mostram o número…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L017",
+   "trecho": "…despesas liquidadas, com uma diferença positiva de R$ 2.545.399,43. ↵ - No ano seguinte (⟦2018⟧ a 2019), ocorreu uma diminuição na despesa liquidada, com uma diferença negativa…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L232",
+   "trecho": "…[não verificado] Por isso, não é possível usá-las para validar o número da faixa 15-⟦19⟧. ↵ - A faixa etária foi calculada depois de converter `IDADE`/`COD_IDADE` para anos…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L202",
+   "trecho": "…[19][20]. ↵ - Para 2016, porém, as evidências trazem apenas estes dados por faixa: ↵ - ⟦10⟧–14 anos: 35 internações no ano [7]. ↵ - Outubro de 2016: 10–14 (1), 15–19 (63),…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L191",
+   "trecho": "…internações em Palmas, conforme registrado nos dados do `internacoes_anual.csv`: 2729 em ⟦2018⟧ e 5042 em 2019, representando um aumento de 2313 internações. [não verificado] 2.…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L156",
+   "trecho": "…verificado] A diferença entre esses dois valores (35.175.179,65 - 17.477.722,35) é de R$ ⟦35,175.179,65⟧. [não verificado] Observação: Este cálculo considera a despesa liquidada no período…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L340",
+   "trecho": "…49.023.045,63 + 76.107.620,59 + 47.203.144,26 + 55.945.943,41 + 51.908.108,68 + ⟦42.902.667,89⟧ + 37.548.116,74 + 35.885.420,25 = **345.026.367,95** ↵ ↵ Portanto, a diferença da despesa…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L283",
+   "trecho": "…empenhada para a função \"Direitos da Cidadania\" no município de Palmas/TO (código IBGE ⟦1721000⟧) em 2020 foi de R$ 272.675,38. Essa informação é extraída do arquivo despesa_funcao_anual.csv,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L356",
+   "trecho": "…3.740.423,84 desde 2021 [6]; 2.157.416,10 desde 2022 [7]. ↵ - Após 2023: 659.852,09 até ⟦2024⟧ [8] e 5.222.628,64 até 2025 [9]. ↵ ↵ Os trechos fornecidos não indicam o sinal (aumento…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L223",
+   "trecho": "…17.600.053,48. ↵ - Entre os exercícios de 2018 e 2019, a diferença liquidada foi R$ 171.298.16,⟦09⟧. ↵ ↵ Para calcular a diferença total entre 2018 e 2020, somamos as diferenças dos dois…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L296",
+   "trecho": "…inferência. [não verificado] **Limite adicional:** a contagem obtida tem diferença de −⟦0,4⟧% em relação à tabulação do TABNET (78.702), atribuída a reprocessamentos do DATASUS…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L279",
+   "trecho": "…pelos dados mensais:** as evidências trazem apenas janeiro a novembro de 2016 [10]–[⟦20⟧]. Esses meses somam 4.679 internações. Dezembro não aparece nas evidências, então…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L115",
+   "trecho": "…- Liquidado: R$ 105.348.294,01 ↵ ↵ **Fonte e recorte:** os dados vêm do RREO, Anexo ⟦02⟧ (Demonstrativo da Execução das Despesas por Função/Subfunção), do 6º bimestre, que…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L240",
+   "trecho": "…internações obstétricas, isto é, com diagnóstico principal no Capítulo XV da CID-⟦10⟧ (O00–O99) [15][16]. O universo é o SIH/SUS, para residentes de Palmas/TO, por competência…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L235",
+   "trecho": "…indica que para a função \"Energia\" no exercício de 2020, o valor liquidado foi de R$ ⟦9.025.467,76⟧. ↵ ↵ Portanto, o município de Palmas liquidou R$ 9.025.467,76 na função Energia em…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L019",
+   "trecho": "…inicial de 2021 era de R$ 7.749.699 [1]. A dotação atualizada ficou cerca de R$ ⟦5,41⟧ milhões acima desse valor. ↵ ↵ Limite: as evidências não informam por que a dotação…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L133",
+   "trecho": "…-267. Isso significa que houve uma redução de 267 internações obstétricas no ano de ⟦2013⟧ em comparação com o ano de 2012. ↵ ↵ Esta informação é extraída diretamente do arquivo…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L373",
+   "trecho": "…Despesas por Função/Subfunção), bimestre 6, que corresponde ao fechamento do exercício [⟦20⟧], obtido via API do SICONFI [16][17]. ↵ - Recorte: \"Total das Despesas Exceto Intra-Orçamentárias\",…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L187",
+   "trecho": "…somam o mesmo total: jan=2 [3], fev=4 [4], mar=1 [5], abr=5 [6], mai=1 [7], jun=⟦3⟧ [8], jul=7 [9], ago=3 [10], set=2 [11], out=4 [1] e nov=2 [12]. [não verificado]…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L384",
+   "trecho": "…Também inclui apenas residentes de Palmas, ou seja, `MUNIC_RES` = 172100 [2][15][⟦20⟧]. O critério é o município de residência, não o local onde a internação ocorreu.…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L256",
+   "trecho": "…recusados [20]. [não verificado] Limite: as evidências trazem o valor empenhado de ⟦2020⟧ apenas nesse registro [11]. [não verificado] As diferenças entre exercícios disponíveis…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L099",
+   "trecho": "…verificado] Há dados apenas para outras faixas, como 10–14 (35 internações no ano) [⟦7⟧], e para alguns meses de faixas específicas [2–5, 8–12]. [não verificado] Limites:…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L117",
+   "trecho": "…[não verificado] 2. O valor liquidado para a função Trabalho em Palmas em 2020 é R$ ⟦1912774,30⟧. 3. Não há evidências adicionais que possam alterar ou contextualizar esse valor…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L171",
+   "trecho": "…bimestre 6, com despesas exceto intraorçamentárias, no nível de função [11][18][⟦19⟧]. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L070",
+   "trecho": "…57 ↵ - Junho: 33 ↵ - Julho: 41 ↵ - Agosto: 41 ↵ - Setembro: 57 ↵ - Outubro: ⟦60⟧ ↵ - Novembro: 28 [não verificado] Portanto, a resposta à pergunta \"Quantas internações…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L114",
+   "trecho": "…que os dados são organizados por competência de processamento e cobrem 2008–2025 [⟦17⟧]. [não verificado] Não há informação sobre se 2025 está completo, e isso pode influenciar…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L269",
+   "trecho": "…17.600.053,48. ↵ - Entre os exercícios de 2018 e 2019, a diferença liquidada foi R$ 171.298.16,⟦09⟧. ↵ ↵ Para calcular a diferença total entre 2018 e 2020, somamos as diferenças dos dois…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L083",
+   "trecho": "…**Limites** ↵ - Os dados mensais de 2009 vão de janeiro a novembro [10–20] e somam ⟦4.183⟧ internações. [não verificado] Dezembro não aparece nas evidências, então não é possível…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L146",
+   "trecho": "…9.781.129,27. ↵ ↵ **Origem e recorte dos dados** ↵ - Os valores vêm do SICONFI, no RREO Anexo ⟦02⟧ (Demonstrativo da Execução das Despesas por Função/Subfunção), 6º bimestre, que…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L333",
+   "trecho": "…172100) [2][16]. ↵ ↵ **Limites da evidência:** ↵ ↵ - O registro mostra apenas a diferença (−⟦243⟧), sem os valores absolutos de 2024 e 2025. Por isso, não é possível calcular a variação…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L069",
+   "trecho": "…evidência registra também dotação inicial de R$ 24.907.839, dotação atualizada de R$ ⟦39.071.012,58⟧ e empenhado de R$ 32.206.548,75 [11]. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L051",
+   "trecho": "…5.963.847,19** entre os exercícios de 2017 e 2019 [3]. Ou seja, o valor liquidado em ⟦2019⟧ foi menor que o de 2017 nesse montante. ↵ ↵ **Escopo dos dados:** ↵ - A fonte é o RREO…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L190",
+   "trecho": "…Portanto, com base nas informações fornecidas, é possível afirmar que houve um total de ⟦4.1⟧ ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L032",
+   "trecho": "The evidence does not explain *why*; only the magnitude. Answer: decreased by R$ ⟦903.769,29⟧ between 2018 and 2021; path: 2019 -1.103.654,23 vs 2018, 2020 -682.034,28, 2021…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L277",
+   "trecho": "…[3]. ↵ - **Critério de residência:** município de residência igual a Palmas (código ⟦172100⟧), pela variável `MUNIC_RES` [1][4]. O local onde a internação ocorreu não entra…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L177",
+   "trecho": "Segundo a evidência [1], foram **780 internações** na faixa etária 30-⟦34⟧ em 2012. ↵ ↵ **Limites da evidência:** ↵ - Os registros mensais fornecidos [2]-[12] cobrem…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L252",
+   "trecho": "A despesa empenhada da função Legislativa em 2024 em Palmas/TO foi de R$ ⟦60,623,029,59⟧. Isso pode ser verificado na evidência [12], que especificamente registra esses…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L208",
+   "trecho": "…aumento, queda, mínimo, máximo ou causalidade [15]. Os meses baixos de 2018 (setembro: ⟦90⟧ [11]; outubro: 53 [12]; novembro: 24 [13]) estão dentro dessa janela, de modo que…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L353",
+   "trecho": "…outubro, outras faixas: 15–19 = 63 [8], 20–24 = 113 [3], 25–29 = 86 [5], 30–34 = ⟦56⟧ [5]; ↵ - outubro, total: 361 internações [1]. ↵ ↵ **Limites:** ↵ - A ausência da faixa…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L365",
+   "trecho": "…Palmas. [não verificado] A evidência [1] especifica que o período de setembro de ⟦2018⟧ a setembro de 2019 não sustenta afirmações epidemiológicas sobre tendência, aumento,…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L399",
+   "trecho": "…que resultam em 487 internações (42 + 29 + 26 + 42 + 57 + 33 + 41 + 41 + 57 + 60 + ⟦28⟧ = 487). Como o dado para dezembro não foi especificamente fornecido, a soma das…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L006",
+   "trecho": "…[7]. ↵ ↵ Esse valor tem o seguinte recorte: ↵ - **Fonte:** RREO Anexo 02 do SICONFI, ⟦6⟧º bimestre, exercício 2019 [6][20]. ↵ - **Escopo:** bloco \"Total das Despesas Exceto…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L213",
+   "trecho": "…diferenças registradas mostram que o liquidado em 2022 foi cerca de R$ 27,6 milhões a R$ ⟦32,3⟧ milhões maior que em cada exercício de 2017 a 2021 [3]–[7]. Também foi cerca de…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L101",
+   "trecho": "Sum of faixas: 121+107+57+72+⟦4⟧+20+4 = 385. Matches. ↵ ↵ Em junho de 2009, foram registradas **385 internações obstétricas**…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L258",
+   "trecho": "…Faixa etária | Internações | ↵ |---|---| ↵ | 10-14 (adolescência precoce) | 3 [4] | ↵ | ⟦15⟧-19 (adolescente) | 71 [10] | ↵ | 20-24 | 97 [7] | ↵ | 25-29 | 103 [8] | ↵ | 30-34 | 51…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L169",
+   "trecho": "…despesa_funcao_anual.csv). ↵ 2. A fonte das informações é o manifest.json com o escopo RREO Anexo ⟦02⟧ para Palmas/TO (IBGE 1721000) (evidência [16] metodologia-coleta.md). ↵ 3. As evidências…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L130",
+   "trecho": "…Despesas Exceto Intra-Orçamentárias\", em nível de função, consultados no SICONFI [15][⟦19⟧][20][16][17]. **Limites** [não verificado] - As evidências trazem apenas diferenças…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L001",
+   "trecho": "…milhões abaixo do de 2017. ↵ ↵ **Contexto da fonte** ↵ - Os dados vêm do RREO Anexo 02, ⟦6⟧º bimestre, do município de Palmas/TO (código IBGE 1721000). Consideram as despesas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L124",
+   "trecho": "…[3][20]. Também considera apenas residentes de Palmas, com `MUNIC_RES` = 172100 [⟦2⟧][15]. Isso sugere que o valor se refere a esse recorte, embora o registro [1] não…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L310",
+   "trecho": "…de residentes de Palmas/TO [8]. ↵ ↵ **Critérios da contagem** ↵ ↵ - **Fonte:** SIH/SUS [⟦2⟧]. ↵ - **Diagnóstico:** diagnóstico principal no Capítulo XV da CID-10, ou seja, código…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L318",
+   "trecho": "…2018 [15] e também em 2019 [9]. [não verificado] Em 2021 ficou em R$ 50.000,00 [⟦10⟧][14], e em 2022 voltou a zero [11][13]. O valor de 2020 é, portanto, bem diferente…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L369",
+   "trecho": "…liquidou **R$ 8.626.620,33** na função Habitação, segundo o registro do exercício ⟦2024⟧ em despesa_funcao_anual.csv [12]. O mesmo registro mostra, para a função, dotação…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L261",
+   "trecho": "…residência** (`MUNIC_RES` = 172100, Palmas), não pelo local onde ocorreu a internação [⟦1⟧][6][20]. Os 355 casos são, portanto, de residentes de Palmas e podem incluir internações…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L126",
+   "trecho": "…número de internações entre 2012 e 2013 foi de **−267** [1]. Ou seja, 2013 teve ⟦267⟧ internações a menos do que 2012. ↵ ↵ Pela metodologia descrita, essas internações correspondem…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L394",
+   "trecho": "…que a coleta de dados se concentra nas internações de Palmas (MUNIC_RES = 172100). ↵ ⟦2⟧. De acordo com a evidência [3], as internações obstétricas são aquelas iniciadas…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L345",
+   "trecho": "…exercício), no bloco de despesas exceto intraorçamentárias, em nível de função [⟦11⟧][18][19]. Portanto, o valor não inclui despesas intraorçamentárias. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L042",
+   "trecho": "…| ↵ | 15–19 (adolescente) | 71 [10] | ↵ | 20–24 | 97 [7] | ↵ | 25–29 | 103 [8] | ↵ | 30–⟦34⟧ | 51 [9] | ↵ | 35–39 (idade avançada) | 20 [12] | ↵ | 40–49 (idade avançada) | 10 [13]…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L352",
+   "trecho": "…precoce) internacoes=2 ↵ - [4] internacoes_mensal_faixa.csv: ano=2008 mes=2 faixa_etaria=⟦10⟧-14 (adolesc. precoce) internacoes=4 ↵ - [5] internacoes_mensal_faixa.csv: ano=2008…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L071",
+   "trecho": "…2021 em relação a 2020. Em 2025 o liquidado ficou abaixo do de 2017 e cerca de R$ ⟦74⟧ milhões abaixo de 2024 (diferença entre [9] e [10]). Essa ruptura recente impede…",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L231",
+   "trecho": "…fornecidos na evidência [12], a despesa empenhada da função Legislativa no exercício de ⟦2021⟧ em Palmas/TO foi de R$ 35.848.326,91. ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  },
+  {
+   "id": "L350",
+   "trecho": "…também foi negativa (−R$ 2.885.063,05) [14]. Portanto, a diferença entre 2019 e ⟦2024⟧ não representa uma trajetória contínua de crescimento. [não verificado] ⟨fim da resposta⟩",
+   "valor_medido": "",
+   "valor": "",
+   "observacao": ""
+  }
+ ]
+}

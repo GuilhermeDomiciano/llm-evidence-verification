@@ -1,13 +1,17 @@
 """Palmas municipal spending by function, SICONFI RREO Anexo 02 (domain 2)."""
 
 import json
+import os
 from pathlib import Path
 
 from evidence_governance.derivation import DerivedFact, SourceRow, difference_facts, sum_facts
 from evidence_governance.domains.base import DomainPack
 
 MEASURE = "liquidado"
-QUESTIONS = Path(__file__).parents[3] / "evaluation" / "questions" / "siconfi-v1" / "questions.json"
+QUESTIONS_ROOT = Path(__file__).parents[3] / "evaluation" / "questions"
+DEFAULT_QUESTIONS = "siconfi-v1"
+# D-161: a rodada confirmatória (protocolo v3) declara outro conjunto de perguntas.
+QUESTIONS_ENV = "EG_SICONFI_QUESTIONS"
 
 
 def derive(rows: list[SourceRow]) -> list[DerivedFact]:
@@ -38,7 +42,10 @@ def needed_unit(question: dict[str, object]) -> str | None:
 
 
 def questions() -> list[dict[str, object]]:
-    return json.loads(QUESTIONS.read_text(encoding="utf-8"))
+    """The question set in use: the v2 one unless a declared protocol names another."""
+    version = os.environ.get(QUESTIONS_ENV, DEFAULT_QUESTIONS)
+    path = QUESTIONS_ROOT / version / "questions.json"
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 PACK = DomainPack(
@@ -50,4 +57,25 @@ PACK = DomainPack(
     identifier_columns=frozenset({"exercicio", "exercicio_inicial", "exercicio_final"}),
     needed_unit=needed_unit,
     questions=questions,
+    measure_labels=(
+        (
+            (
+                r"dotac\w+[ _]inicial\w*|orcament\w+ inicial\w*|\w+ inicialmente"
+                r"|credito\w* inicia\w+|previst\w+ inicial\w*|inicialmente previst\w+"
+                r"|orcad\w+ no inicio|antes de (?:qualquer )?alterac\w+"
+            ),
+            frozenset({"dotacao_inicial"}),
+        ),
+        (
+            (
+                r"dotac\w+[ _]atualizad\w+|orcament\w+ atualizad\w+|credito\w* autorizad\w+"
+                r"|apos (?:as )?alterac\w+|apos (?:os )?creditos adicionais"
+            ),
+            frozenset({"dotacao_atualizada"}),
+        ),
+        (r"dotac\w+", frozenset({"dotacao_inicial", "dotacao_atualizada"})),
+        (r"empenh\w+", frozenset({"empenhado"})),
+        (r"liquid\w+", frozenset({"liquidado"})),
+    ),
+    text_identifier_columns=frozenset({"funcao"}),
 )

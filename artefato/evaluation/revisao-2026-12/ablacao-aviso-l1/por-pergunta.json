@@ -1,0 +1,30 @@
+{
+  "internacoes-v2": {
+    "perguntas_com_aviso_x_sem_aviso": {
+      "L1+L2+": 2,
+      "L1+L2-": 6,
+      "L1-L2+": 4,
+      "L1-L2-": 48
+    },
+    "mcnemar_p": 0.75390625,
+    "diferenca_com_menos_sem": 0.033333333333333326,
+    "ic95_bootstrap": [
+      -0.06666666666666667,
+      0.1333333333333333
+    ]
+  },
+  "siconfi": {
+    "perguntas_com_aviso_x_sem_aviso": {
+      "L1+L2+": 8,
+      "L1+L2-": 3,
+      "L1-L2+": 6,
+      "L1-L2-": 43
+    },
+    "mcnemar_p": 0.5078125,
+    "diferenca_com_menos_sem": -0.05000000000000002,
+    "ic95_bootstrap": [
+      -0.1388888888888889,
+      0.033333333333333354
+    ]
+  }
+}

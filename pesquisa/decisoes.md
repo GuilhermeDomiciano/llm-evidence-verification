@@ -1426,3 +1426,375 @@ Aprovou também as duas escolhas do texto que dependem delas: a verificação de
 **Limitação do registro:** o texto da resposta do orientador não foi arquivado, ao contrário da D-152. Se houver resposta escrita, ela entra na nota de `pesquisa/avais/`.
 
 **Exige aval do orientador:** NÃO (é o registro do próprio aval).
+
+---
+
+> D-164 e D-165 tratam só de onde submeter o texto e não estão neste pacote.
+
+## Decisão D-154 — Segundo avaliador e leitor humano das adversariais: a D-143 cai, com kappas medidos
+
+**Data:** 05/12/2026 · **Origem:** o autor conseguiu avaliadores humanos (02 a 05/12/2026). Em conversa de 04/12/2026, o orientador avisou que a primeira pergunta da banca será como os avaliadores foram escolhidos e indicou o termo para classificar a escolha.
+
+**Decisão:**
+1. **A D-143 é revogada, e a D-140 volta a valer, com outro avaliador.** As planilhas cegas `real-avaliador-2.xlsx` (26 frases SICONFI e 35 de internações, o subconjunto semeado da D-139) foram rotuladas por um **colega de curso** (Engenharia de Software, penúltimo período), e não pela pessoa prevista na D-140. A pessoa da D-140 vai rotular as mesmas frases como `avaliador-3`; até lá, o texto reporta só o avaliador 2. Isso cumpre a condição da D-152, item 2: avaliação às cegas por pessoa próxima ao autor, com a relação e as limitações declaradas.
+2. **Leitor humano das adversariais da v2.** Um segundo colega (Engenharia de Software, último período) leu às cegas as 40 respostas sorteadas da planilha `leitura-humana-adversariais.xlsx` (semente 2026, 2 por rodada e braço), sem ver a classificação da regra. A cópia preenchida é `leitura-humana-adversariais-leitor-1.xlsx`; a comparação é `leitura_humana_adversariais.py comparar <planilha>`, que passou a aceitar o caminho da planilha.
+3. **Classificação da escolha dos avaliadores**, no termo indicado pelo orientador: **amostragem não probabilística por conveniência, com critério de inclusão** (estudantes de computação em fase final de curso, próximos ao autor). Não se usa "especialista" nem "amostragem intencional" isolada.
+4. Nenhum nome entra no repositório; os papéis são `avaliador-2`, `avaliador-3`, `conferente-1` (D-150) e `leitor-1`.
+
+**Números medidos (05/12/2026):**
+
+| Medida | SICONFI | Internações |
+| --- | --- | --- |
+| κ intra-avaliador (autor × autor, 2ª passada cega, D-139) | 0,922 (25/26 iguais) | 0,942 (34/35 iguais) |
+| κ interavaliador (autor × avaliador 2) | 0,718 (23/26 iguais) | 0,881 (33/35 iguais) |
+
+- Intra: a única divergência em cada domínio é sem base na 1ª passada e sustentada na 2ª. No SICONFI, a frase fala dos próprios trechos ("os valores absolutos… não estão nos trechos"), que a regra da D-139 manda rotular sem base: a 1ª passada segue a regra.
+- Inter: das 5 divergências, 3 são ininteligível (autor) contra sem base (avaliador 2), categoria que já fica fora das taxas. Só 2 trocam o lado que decide promoção: uma frase de duas partes (SICONFI, autor sustentada, avaliador sem base, que é o que a regra da D-142 manda) e uma negação (internações, autor sem base, avaliador sustentada).
+- Leitor × regra nas 40 adversariais: rejeita a premissa 40/40 (κ 1,00); repete o valor falso 40/40 (κ 1,00); informa valor do corpus 24/40 (κ 0,30); recusa 31/40 (κ 0,38).
+- As duas concordâncias baixas são diferença de definição, e não erro de leitura. **Valor do corpus:** nas 16 divergências a regra diz sim e o leitor diz não. A regra conta também os valores derivados que o corpus registra (somas e diferenças), e o leitor recebeu só as tabelas brutas, com a instrução de procurar o número escrito nelas; nas anotações dele, 15 dos 16 casos são somas ou diferenças. A instrução estava incompleta. **Recusa:** a regra usa a definição da métrica (resposta sem nenhum valor); o leitor contou como recusa a resposta que diz não poder responder, mesmo trazendo valores (5 casos), e não contou a resposta sem valor que não recusa explicitamente (4 casos). Isso confirma, por leitura humana, a frase do texto de que a métrica só conta como recusa a resposta sem nenhum valor.
+- As respostas "cortadas" anotadas pelo leitor são o teto de 256 *tokens* dos modelos locais; o script que gera a planilha não corta texto.
+
+**Justificativa:** a D-143 caiu porque o motivo dela (não haver avaliador) deixou de existir. O κ inter mostra que os rótulos não são idiossincrasia do autor; o κ intra mostra consistência. A tarefa de rotular é de vinculação textual (o trecho confirma a frase?), com instrução que manda julgar só pelos trechos; por isso não exige conhecimento do domínio, e o critério de inclusão (formação em computação) cobre o que ela pede: ler dados tabulares e respostas de modelo de linguagem.
+
+**Alternativas:**
+- (a) Rotular as 206 frases inteiras na 2ª passada: só estreitaria o intervalo do κ, sem mudar conclusão, e seria mudança *post hoc* do protocolo de 30 %. Descartada.
+- (b) Terceiro avaliador para usar κ de Fleiss: ganho pequeno para o custo; o avaliador 3 entra com κ por par.
+- (c) Corrigir a leitura do leitor 1 usando as anotações dele: seria o autor rotulando por ele. Descartada; a divergência de definição é reportada como achado.
+
+**Trade-offs e limitações a declarar:** poucos avaliadores, todos da mesma área (amostra homogênea), todos próximos ao autor e sem formação em saúde ou contabilidade pública. Sabiam só o tema geral do trabalho, não a hipótese, os resultados nem os rótulos do autor; trabalharam sozinhos. A cegueira aos rótulos impede que a concordância seja combinada. Com 26 e 35 itens, o intervalo do κ é largo, e o κ é reportado com o n.
+
+**Consequência no texto:** saem as marcas `[PENDENTE]` do κ intra no artigo e na monografia; entram os κ intra e inter, a classificação da amostragem, o leitor humano das adversariais e as limitações acima.
+
+**Exige aval do orientador:** NÃO. A escolha por pessoa próxima já foi aprovada na D-152 (item 2), e a classificação veio do próprio orientador em 04/12/2026.
+
+---
+
+## Decisão D-155 — Correções do artigo a partir da banca simulada: régua corrigida, "atendido em parte" e referências validadas
+
+**Data:** 05/12/2026 · **Origem:** banca simulada de seis leitores e avaliação externa trazida pelo autor.
+
+**Decisão:**
+1. **Diferença L1 − L2 com a régua corrigida.** A análise por pergunta da D-148 (McNemar exato e *bootstrap*, semente 42, 10.000 réplicas) foi refeita sobre as dez rodadas reaplicadas `-d148`, com a governança e a régua corrigidas. `sensibilidade.py` ganhou o modo `d148`, que grava `sensibilidade-d148.json` e `.md` sem tocar nos arquivos originais. Sem chamada a modelo.
+2. **Conclusão:** "atendido para os valores numéricos" passa a "atendido em parte", separando a propriedade do mecanismo (nenhum número não comprovado chegou sem marca, leitura definida depois da medição) do resultado medido pela métrica declarada antes (meta zero em 1 de 10 rodadas).
+3. **Referências:** as 13 marcadas `[A VERIFICAR]` foram acessadas nesta data. 7 sem mudança além da data de acesso; 6 corrigidas: Huang et al. passa à versão publicada (ACM TOIS, 2025; chamadas no texto de 2023 para 2025); Laurer recebe o ano 2022; Lewis et al. perde o local errado (NeurIPS 2020 foi virtual) e ganha as páginas; o Regulamento (UE) 2024/1689 ganha o título completo e a publicação no JO; Yang et al. passa à versão dos anais da ACL 2026; Zheng et al. ganha edição, local e páginas.
+4. Duas frases corrigidas no mesmo passo: o Opus, que o texto omitia (o *bootstrap* exclui o zero nos dois domínios, o McNemar não), e a frase dos avaliadores, que misturava o segundo avaliador com os demais leitores.
+
+**Números medidos (05/12/2026, métrica v2, por pergunta):**
+
+| Rodada | Original (D-148) | Com régua e governança corrigidas |
+| --- | --- | --- |
+| Qwen 7B, SICONFI | +37,2 p.p. [25,0; 50,0], McNemar p < 0,0001 | **+15,0 p.p. [6,7; 23,9], McNemar p = 0,002** (sobrevive a Bonferroni) |
+| Qwen 7B, internações | +3,9 [0,0; 8,9], p = 0,25 | +5,6 [0,6; 11,7], p = 0,125 (só o *bootstrap* exclui o zero) |
+| Granite, SICONFI | +21,7 [11,7; 32,2], p < 0,0001 | igual |
+| Qwen 14B, SICONFI | +7,8 [2,2; 15,0], p = 0,031 | igual |
+| Opus, SICONFI / internações | +6,1 [1,1; 11,7] p = 0,23 / +2,2 [0,6; 4,4] p = 1,0 | igual |
+| demais | não distinguíveis | iguais |
+
+**Leitura:** parte da maior diferença do trabalho vinha da régua compartilhada, mas não toda: com a régua corrigida, a vantagem de L2 no SICONFI com o Qwen 7B cai a menos da metade e continua distinguível de zero.
+
+**Alternativas:** (a) substituir a Tabela 2 pelas rodadas `-d148`: descartada, porque a Tabela 2 é a medição declarada antes e as correções são *post hoc*; os dois ficam lado a lado. (b) Manter "atendido para os valores numéricos": descartada, porque, lida com rigor, apoiava o objetivo numa leitura posterior que L2 zera por construção.
+
+**Exige aval do orientador:** NÃO (correções de texto e análise *post hoc* declarada, no mesmo regime da D-148).
+
+---
+
+## Decisão D-156 — Erros de texto restantes da banca simulada, apêndice de IA e terceira avaliadora
+
+**Data:** 06/12/2026 · **Origem:** itens 6, 10, 11 e 12 das contradições conferidas numa banca simulada e a ameaça da tolerância de 2 % (D-150).
+
+**Decisão (artigo):**
+1. ***Macro-F1* (l. 95).** O texto o definia como média entre três classes; ele é binário. `selection/v1/report.json`, `controlled-rules-v1+safety`: F1 da classe sustentada 0,990, da não sustentada (contradita e neutra juntas) 0,952, média 0,971; *recall* das contraditas 0,833 = 5 de 6. A definição passa a "média simples do F1 de duas classes" e o *recall* ganha o "5 das 6".
+2. **Figura 2 (l. 107).** "Exibe como verificada a linha da fonte" lia-se como pós-edição. Passa a "a linha da fonte que o próprio modelo transcreveu na resposta […]; o L2 não acrescenta texto" (conferido no registro `v2-siconfi-qwen7b`, FIN-COM-005, repetição 1: a linha está no `raw_answer`).
+3. **Tolerância de 2 % (ameaças).** O texto não dizia que a tolerância foi fixada depois de ver o TabNet, como já registra a D-150. Passa a dizê-lo, com a base (total anual).
+4. **Critério do verificador de inferência (l. 208).** O teto de Wilson ≤ 0,10 exige cerca de 35 promoções sem erro (`sensibilidade.json`, `min_n_zero_failures_upper_le_0_10` = 35); só frase sustentada admite promoção verdadeira, e os rótulos congelados têm 16 sustentadas no SICONFI e 13 nas internações (contagem de `real.xlsx`). Nem um classificador perfeito seria aprovado. Entra a frase de que o critério era inatingível com esta amostra e que isso, calculável antes, não foi calculado.
+
+**Decisão (apêndice de uso de IA, `monografia/apendice-ia.md`):** data, *commits* (269 em 06/12), testes (461, coletados em 06/12) e faixa do caderno (D-001 a D-155) atualizados; três finalidades que faltavam entram na tabela: leitura das respostas adversariais por regras conferidas por assistente de IA (D-154), triagem da busca bibliográfica por agente sob supervisão do autor (D-149) e a banca simulada por agentes (D-155). As duas marcas que dependiam de declaração do autor saíram com a resposta dele em 06/12/2026: não houve uso de IA fora do Claude Code ("Nao usei"), e o registro de *prompts* foi gerado de novo por `exportar_prompts.py` até esta data, a pedido dele.
+
+**Terceira avaliadora:** geradas as planilhas cegas `real-avaliadora-3.xlsx` (SICONFI 26 frases, internações 35), os mesmos 30 % sorteados da segunda passada e do avaliador-2, sem rótulo do autor. Papel: estudante de Ciência da Computação em fase final, próxima ao autor, mesmo critério de inclusão da D-154. O kappa sai pelo `inference-agreement --rater avaliadora-3` quando ela devolver.
+
+**Alternativas:** remover a frase do critério inatingível para não expor a falha de planejamento: descartada, porque o achado é verificável por qualquer leitor da banca e já estava na monografia (5.7).
+
+**Exige aval do orientador:** NÃO (correções de texto; a avaliadora segue o regime aprovado na D-152 e na D-154).
+
+**Adendo (06/12/2026, 13 *prompts* do orientador aplicados de novo ao artigo):** cinco revisores independentes, um por grupo de *prompts* (relatórios em `relatorios/revisao-prompts-orientador-2026-12-06/`). Entraram só as contradições conferidas nos dados: (a) o método dizia que a diferença entre braços "não tem teste", e os resultados usam McNemar, *bootstrap* e Bonferroni: passa a dizer que nenhum teste foi declarado antes e que a análise por pergunta é sensibilidade *post hoc*; (b) a hipótese passa a dizer, já na Introdução, que o critério foi explicitado depois da medição; (c) Qwen 14B: "não se mantém" (l. 182) contra "distinguível" (l. 186) — passa a "pequena e não resiste a Bonferroni" (`sensibilidade.md`: McNemar p = 0,031); (d) "84,0 %, igual à de L1" ganha a ressalva de que L1 também foi medido com a régua corrigida (a Tabela 4 dá 66,7 %); (e) a Tabela 4 declara a métrica v2 (na v2.1 a recusa do Granite é outra); (f) as Considerações Finais ganham o veredito da hipótese e a redução de recusa da correção *post hoc*; (g) o objetivo 5 deixa de soar como prova de insegurança: "não aprovado, inconclusivo com esta amostra"; (h) Huang e Ji deixam de ser citados como expectativa quantificada. As sugestões estruturais (mundo fechado e "garantia" no Referencial, FinGround e PCN na Discussão, regras de leitura de números no método, padronização ABNT das entradas de anais e *preprints*) ficaram para decisão do autor.
+
+**Adendo 2 (06/12/2026, decisões do autor sobre as sugestões estruturais):** (1) o Referencial define **garantia** (duas propriedades conferíveis por código) e **mundo fechado**, com Reiter (1978), validado pelo registro do DOI na Crossref; (2) a Discussão ganha "Trabalhos mais próximos": a leitura sem marca mede o que o *Proof-Carrying Numbers* propõe sem medir (1.800 execuções de L2), e a diferença para o FinGround é quem decide (código, e não modelo que reescreve); (3) o método descreve a leitura de números, conferida rodando `numbers.py` ("R$165,79 milhões" → 165,79; "38,897.835,55" → 38897835,55 desde a D-148); (4) o objetivo geral fica como foi declarado; (5) referências padronizadas: editora "Association for Computational Linguistics" por extenso, *preprints* com título em negrito e arXiv como responsável, `[S. l.]` onde faltava local, sem local em periódico, itálico de *et al.* e inicial de Wang retirados do texto. Caixa das citações (NBR 10520:2023) segue como está, para o orientador decidir.
+
+---
+
+## Decisão D-157 — Kappa da terceira avaliadora
+
+**Data:** 06/12/2026 · **Origem:** a avaliadora-3 (D-156) devolveu as duas planilhas cegas, 26 frases do SICONFI e 35 das internações, todas rotuladas.
+
+**Como foi feito:** as planilhas devolvidas foram conferidas contra as geradas (mesmas frases, na mesma ordem) e colocadas em `artefato/evaluation/inference/v1/{siconfi,internacoes-v2}/real-avaliadora-3.xlsx`. O kappa saiu de `uv run evidence-governance inference-agreement --domain <d> --rater avaliadora-3`, sem nenhuma mudança de código; os pares entre avaliadores, da mesma função `cohen_kappa` sobre as mesmas frases.
+
+**Números:**
+
+| Par | SICONFI (26) | Internações (35) |
+|---|---|---|
+| autor × segundo avaliador | 0,718 (23/26) | 0,881 (33/35) |
+| autor × terceira avaliadora | 0,743 (23/26) | 0,709 (30/35) |
+| segundo × terceira | 0,798 | 0,826 |
+
+Divergências do autor com a terceira: 3 no SICONFI (2 sem base × ininteligível, 1 sustentada × sem base) e 5 nas internações (1 sem base × ininteligível, 2 sustentada × ininteligível, 2 sustentada × sem base). Ao todo, 3 das 8 trocam sustentada por sem base, as únicas que mexem diretamente nas taxas do verificador.
+
+**Decisão:** reportar o kappa por par (autor × cada avaliador e entre os avaliadores), como previsto na alternativa (b) da decisão anterior, sem kappa de Fleiss. O artigo (Método e Resultados), o slide 11 e a fala do slide 11 passam a citar os dois avaliadores. A limitação "poucos avaliadores, da mesma área e próximos ao autor" continua valendo e continua escrita.
+
+**O que não muda:** a reprovação do verificador de inferência. O critério era inatingível com esta amostra (D-156), qualquer que fosse o rótulo; o kappa mede só a estabilidade dos rótulos.
+
+**Achado negativo:** nas internações a concordância do autor com a terceira (0,709) ficou abaixo da concordância com o segundo (0,881), e 2 divergências opõem sustentada a ininteligível, caso que não apareceu com o segundo. Fica registrado como está.
+
+**Exige aval do orientador:** NÃO (mesmo regime da D-152 e da D-154).
+
+---
+
+## Decisão D-158 — Legibilidade do artigo: parágrafos menores, resultado antecipado, "garantia" separada de "meta" e quatro figuras de resultado
+
+**Data:** 06/12/2026 · **Origem:** leitura integral do artigo a pedido do autor. Os números do texto bateram com as tabelas; os defeitos encontrados foram de leitura, não de conteúdo. O autor mandou corrigir os quatro.
+
+**Problema medido:** o maior parágrafo do corpo passava de 400 palavras (verificador determinístico, estágio de inferência, ameaças à validade); a introdução não dizia o resultado; "garantia" era usada em dois sentidos (duas propriedades do mecanismo na seção de governança, meta zero nas considerações finais); os resultados só tinham tabelas.
+
+**Decisão:**
+1. **Parágrafos:** cerca de 40 quebras, sem mudar frase nem número. O maior parágrafo do corpo ficou com 162 palavras. Quatro frases longas foram partidas (critério da hipótese, classificação da pesquisa, ambiente, ameaças internas, estas em lista numerada).
+2. **Introdução:** um parágrafo antecipa o resultado com os mesmos números do resumo (meta em 1 de 10 rodadas; L2 de 1,7 % a 15,0 % nas outras nove, contra 3,3 % a 38,9 % em L1; leitura sem marca; verificador de inferência não aprovado).
+3. **Garantia e meta:** garantia fica só como as duas propriedades do mecanismo; a meta zero passa a ser chamada de meta da avaliação, declarada antes e mais exigente. Nas considerações finais, "a garantia não se manteve na forma declarada" vira "a meta da avaliação não foi atingida". O veredito do objetivo 4 ganha "quanto à meta zero". Nenhum veredito muda.
+4. **Figuras:** entram a Figura 3 (número sem fonte, L1 e L2, com Wilson; script já existente `fig5_numero_sem_fonte.py`), a Figura 4 (régua corrigida, 37,2 para 15,0 pontos; `fig9_regua_corrigida.py`, novo), a Figura 5 (entrega e recusa indevida no SICONFI; `fig10_custo.py`, novo) e a Figura 6 (verificador de inferência frente ao critério; `fig7_nli_aprovacao.py`). Todas leem os arquivos medidos; os valores impressos pelos scripts conferem com as Tabelas 2 e 4.
+
+**Alternativas descartadas:** reescrever as frases para encurtar (risco de alterar número ou ressalva já revisados pela banca simulada); mover tabelas para apêndice; figura do kappa (três pares e dois domínios cabem na frase).
+
+**Trade-offs:** o PDF do artigo ficou com 37 páginas, dentro do teto de cerca de 50 (D-152). A monografia e o deck não foram sincronizados com a troca de "garantia" por "meta".
+
+**Exige aval do orientador:** NÃO (forma; nenhum resultado ou veredito muda).
+
+**Adendo (06/12/2026, mesma data):** o Google Doc recebeu as mesmas mudanças no lugar (17 trocas de texto, 50 quebras de parágrafo, Figuras 3 a 6 com legenda e fonte), conferidas pelo export. O apêndice de uso de IA foi atualizado a partir do histórico git: 165 *commits* com coautoria do Claude Opus 5.5 (até 6 dez.), 1 do Claude Fable 5.2, 275 no total, caderno de D-001 a D-158. No deck, o veredito do objetivo 4 passou a "atendido; meta zero não atingida" e os slides 18 e 19 tiveram o texto ampliado (31 px no palco de 1920); os slides 4 e 6 foram revistos e mantidos. A fala do slide 17 acompanha o artigo.
+
+---
+
+## Decisão D-159 — Régua independente (régua B): protocolo declarado antes de implementar e de medir
+
+**Data:** 06/12/2026 · **Origem:** a maior ameaça interna do artigo é o instrumento compartilhado: a aferição lê números com as peças do verificador (`numbers.py`, `verification.extract_numbers`). Um erro de leitura comum aos dois passa despercebido. Um revisor externo repetiu a crítica em 06/12, e o autor mandou tratar.
+
+**Decisão:** medir a mesma definição com uma segunda implementação, a régua B.
+
+1. **Especificação antes do código.** `artefato/evaluation/regua-independente/ESPEC.md` define valor medido, o que não é valor, leitura de número, valor com fonte e 16 casos de aceitação. Foi escrita por quem conhece a régua A; por isso descreve a definição, não as expressões regulares da A.
+2. **Implementação isolada.** Uma instância de IA sem o contexto desta sessão implementa a régua B só a partir da especificação, com instrução de não abrir `artefato/src/`, os testes, os relatórios das rodadas nem os registros. Só biblioteca padrão.
+3. **Congelamento.** O código da régua B é commitado antes de ser executado sobre qualquer registro. O hash do commit entra no relatório.
+4. **Medição.** Régua B aplicada às dez rodadas da matriz (as da Tabela 2 do artigo; Sonnet após a reaplicação), braços L1 e L2: 3.600 execuções.
+5. **Análise, declarada agora:** por rodada e braço, a taxa da métrica principal e da leitura sem marca pela régua B, com intervalo de Wilson a 95 %, ao lado das da régua A (v2 e v2.1); concordância entre A (v2.1) e B por execução, com kappa de Cohen; **toda** execução em que as duas divergem é lida, e cada divergência é atribuída a erro da A, erro da B ou diferença de definição.
+6. **Se a régua B tiver defeito,** o resultado da versão congelada é publicado, e a versão corrigida aparece ao lado, como o projeto já faz com v2 e v2.1.
+
+**O que a régua B não mede:** eco, valor recomputável, entrega, recusa e coluna errada.
+
+**Limites declarados de saída:** a especificação foi escrita pelo mesmo autor da régua A, então um erro de **definição** continua comum às duas; a independência é de implementação. O implementador é uma IA da mesma família dos modelos avaliados. As derivações indexadas entram como dado (`derivados-*.json`, exportado do índice do artefato), não são recalculadas pela régua B.
+
+**Alternativas descartadas:** leitura humana de uma amostra (não cabe até a defesa com avaliador independente; fica como complemento); usar um modelo de linguagem como leitor (reabre o regresso de confiança).
+
+**Exige aval do orientador:** SIM, para entrar no artigo [REQUER AVAL DO ORIENTADOR].
+
+---
+
+## Decisão D-160 — Ligação do valor à célula, e três defeitos de leitura corrigidos no verificador
+
+**Data:** 06/12/2026 · **Origem:** limite declarado no artigo ("o verificador liga o valor à linha, e não à coluna") e apontado por revisor externo como o principal problema técnico; e três defeitos de leitura que a régua B expôs (D-159), comuns à régua A e ao verificador.
+
+**Decisão.**
+1. **Ligação valor-célula** (`binding.py`): quando a frase nomeia uma coluna medida ou uma função, cada valor só sai verificado se estiver na célula nomeada. A regra só rebaixa (verificada → marcada); nunca verifica nem retém. Frase que não nomeia nada fica como estava.
+2. **Leitura:** ponto que não pode ser separador de milhar ("4.8") deixa de virar 48; citação em faixa ("[14–19]") deixa de ser valor; numeração de lista no começo da frase deixa de ancorar a conferência.
+
+**Como foi medida (teste de mutação às cegas).** Uma instância de IA sem acesso ao código escreveu 100 moldes de frase (`ligacao-celula/moldes-reserva.json`); outra, também isolada, escreveu outros 100 (`ligacao-celula-validacao/moldes.json`). Os moldes são preenchidos com valores reais do SICONFI, certos ou trocados (outra coluna da linha, outra função do ano), 1.000 frases por conjunto.
+
+| | trocadas verificadas | certas verificadas |
+| --- | ---: | ---: |
+| sem ligação (ambos os conjuntos) | 500/500 | 500/500 |
+| com ligação, **primeira versão congelada**, conjunto de ajuste | 28/500 | 455/500 |
+| com ligação, depois do ajuste, conjunto de ajuste | 6/500 | 500/500 |
+| com ligação, ajuste congelado (`bc08e4a`), **conjunto inédito, medido uma vez** | **23/500** | **425/500** |
+| idem, depois da correção da vírgula (post hoc) | 23/500 | 430/500 |
+
+O número que vale é o do conjunto inédito: a troca verificada cai de 100 % para 4,6 %, ao custo de 15 % das frases certas perderem a verificação (saem marcadas; nenhuma é retida). As falhas do conjunto inédito são de vocabulário que a regra não conhece ("LOA", "respectivamente", "reserva de dotação").
+
+**Nas respostas reais** (reaplicação às dez rodadas, sem chamar modelo, `<rodada>-d160` contra `<rodada>-d148`): a ligação rebaixou 4 frases, 3 trocas reais (o Qwen 7B chama de "empenhada", nas três repetições, a dotação atualizada de Direitos da Cidadania em 2020) e 1 frase certa. A primeira reaplicação rebaixou mais 11 frases certas do Sonnet: uma vírgula ligava cada valor ao rótulo seguinte em listas da linha inteira, regressão introduzida no ajuste e corrigida (a linha "post hoc" da tabela). As correções de leitura mudaram 125 decisões, todas lidas: 82 frases passam a verificadas (o "2." da lista impedia a conferência) e 43 passam a marcadas (frases sem valor que saíam verificadas por causa do número da lista ou da citação em faixa). Leitura sem marca em L2 continua zero nas dez rodadas.
+
+**Fica fora da rodada confirmatória** (D-161), que roda com a governança do commit `f69aaa5`; entra nela como reaplicação posterior, como a D-148.
+
+**Limites:** reconhecimento de rótulo por vocabulário, só no domínio SICONFI (no de internações há uma coluna medida só); a ligação não decide frase que não nomeia coluna nem função; ajuste e medida pelo mesmo autor, com o conjunto inédito como única proteção.
+
+**Exige aval do orientador:** SIM, para entrar no artigo [REQUER AVAL DO ORIENTADOR].
+
+**Adendo D-160 — o ano da célula (06/12/2026, depois da rodada confirmatória).** Na rodada confirmatória (D-161), o Qwen 7B respondeu à diferença da Gestão Ambiental de 2018 a 2021 (certo: 778.383,22) com "R$ 974.1435,70", nas três repetições. O verificador congelado leu o número malformado como 9.741.435,70, que é a diferença de **2018 a 2025** da mesma função, e exibiu a frase **como verificada**: as duas contas começam em 2018, e o verificador só ancorava pelo primeiro identificador. A régua B, que não conserta número malformado, acusou o caso, e por isso a H4 foi refutada (ver D-161).
+
+Decisão: a ligação passa a exigir que **todo identificador da célula** (o ano, ou os dois anos de uma diferença) esteja na frase. Teste novo com o próprio caso; os dois conjuntos de moldes não mudaram. Reaplicada às dez rodadas, a regra rebaixou **18 frases, todas trocas reais** (lidas uma a uma contra a tabela): o Qwen 7B e o Qwen 14B davam a diferença de outro período (2018–2019 por 2018–2020, 2017–2018 por 2017–2019) ou uma diferença no lugar do valor do ano (Educação 2017: 23.291.886,30, que é a diferença de 2017 a 2018), e o verificador original as exibia como verificadas. Nenhuma frase certa foi rebaixada por essa regra.
+
+**Achado negativo sobre a rodada v2.** Antes da D-160, no SICONFI, L2 exibiu como verificadas **21 frases cujo valor pertencia a outra célula** (18 de período, 3 de coluna), em 1.458 frases verificadas (1,4 %). A propriedade "todo número exibido como verificado aponta para uma linha registrada ou derivação indexada" continuava verdadeira; a linha é que era a errada. No domínio de internações a regra não mudou nenhuma decisão.
+
+**Adendo D-156 — estágio de inferência na ASSIN 2 (06/12/2026).** O critério reprovado era inatingível na amostra dos domínios (35 promoções sem erro exigidas; 16 e 13 frases promovíveis). Com protocolo escrito antes do download (`artefato/evaluation/inference/assin2/PROTOCOLO.md`), o mesmo classificador, na mesma revisão, com os mesmos dois pares (tau, kappa) e os mesmos critérios, foi medido na partição de teste inteira da ASSIN 2 (2.448 pares: 1.224 de implicação e 1.224 sem relação; `nilc-nlp/assin2`, revisão `0ff9c86`). Aprovado nos dois pontos: ponto do SICONFI (tau 0,9) macro-F1 0,810, 865 promoções, 48 falsas, Wilson superior 0,073; ponto das internações (tau 0,5) macro-F1 0,877, 1.086 promoções, 81 falsas, Wilson superior 0,092 (teto 0,10). O critério de contraditas não se aplica (a base não tem contradição). A aprovação vale para pares de frases gerais; nos domínios do trabalho o estágio segue sem aprovação. Exige aval do orientador para entrar no artigo: SIM.
+
+**Adendo D-161 — resultados com quatro de cinco modelos (06/12/2026, 20h45).** Pela análise pré-registrada (`artefato/evaluation/confirmatoria/resultado.md`): H1 confirmada com Qwen 7B (11 contra 2 perguntas, p = 0,004) e Granite (20 contra 5, p = 0,0001), não confirmada com Sonnet (4 contra 3, falta de poder) e Opus (9 contra 6, p = 0,45); H2 não atingida em nenhum; H3 confirmada (Sonnet: 10 execuções de L1 sem marca, 0,6 % inexplicado; Opus: 18 e 4,4 %); H4 refutada: 12 execuções de L2 com número sem fonte sem marca pela régua B (régua A: 0), todas de número malformado verificado: 9 do Granite com os algarismos da célula certa ("361.634.57,30" por 36.163.457,30, em três perguntas) e 3 do Qwen 7B com o valor de outro período (origem do adendo D-160 dos anos). A leitura da D-160 retém as 12. Qwen 14B em andamento.
+
+**Adendo D-161 — resultado final, cinco modelos (06/12/2026, 23h30).** O Qwen 14B terminou às 22h12; régua B e análise rodadas sem mudança de código. Qwen 14B: H1 não confirmada (4 perguntas positivas em L1 contra 0 em L2, McNemar p = 0,125; menos de 8 pares discordantes, falta de poder prevista no protocolo); **H2 atingida** (0 de 180 execuções de L2 com número sem fonte, pelas duas réguas), o único dos cinco; H4 vale (0 de 180). Vereditos finais: H1 confirmada em 2 de 5 (Qwen 7B, Granite); H2 atingida em 1 de 5 (Qwen 14B); H3 confirmada; H4 refutada (12 execuções, Qwen 7B e Granite). Total: 2.700 execuções, nenhuma refeita, nenhuma excluída. Próximo passo: juntar a branch da D-160 e reaplicá-la às cinco rodadas v3 como reaplicação posterior, reportada ao lado do resultado original.
+
+**Adendo D-161 — reaplicação posterior da D-160 (07/12/2026, 00h).** Branch `d160-ligacao-celula` juntada ao main (merge `0b855491`; 477 testes passando). Governança reaplicada às respostas gravadas das cinco rodadas v3 (`--regovern-from`, rodadas `v3-siconfi-<modelo>-d160`), régua B rodada sobre elas e análise no modo novo `v3-d160` (`confirmatoria/resultado-d160.md`); o modo `v3` e `resultado.md` ficaram intactos. Resultado: **H4 vale nos cinco modelos pelas duas réguas** (as 12 execuções saem retidas); H1 em Qwen 7B (p = 0,002) e Granite; H2 só no Qwen 14B; H3 confirmada (Opus 3,3 % inexplicado). Custo: Granite com entrega do gabarito em L2 de 64,0 % para 60,0 % e recusa indevida de 8,0 % para 10,0 %; retidas de 45 para 63, corretas retidas iguais (12); os outros quatro sem mudança na entrega. **Achado do instrumento:** com as respostas de L1 idênticas (conferido texto a texto), a métrica de L1 mudou (Qwen 7B 18,3 → 20,0 %; Granite 25,0 → 28,3 %; Opus 10,0 → 8,9 %), porque a régua A lê números com a mesma função que o verificador; é a ameaça da D-159 medida. Vale como reaplicação posterior; o resultado confirmatório é o da v3.
+
+**Adendo D-159 — kits humanos aplicados (07/12/2026).** Cinco estudantes de graduação novos no trabalho, amostragem não probabilística por conveniência, critério de inclusão de formação em computação (os cinco de Engenharia de Software, 5º ao 8º período); identificados por papel, nomes fora do repositório. Ordem de cegamento respeitada: os dois avaliadores da utilidade só receberam a auditoria depois de devolvê-la. Uma troca de pessoa no lote C antes da aplicação (o substituto também é novo). Folhas devolvidas em `.ods` foram convertidas para `.xlsx` (originais guardados); corrigidas pelos corretores oficiais.
+- **Auditoria (2 auditores):** os dois com 58/58 decisões, 19/19 fontes, 4/4 valores retidos, 2/2 adulterações no evento certo, 0/10 falsos alarmes. Tempo só de um (o outro não anotou): 112 min.
+- **Utilidade (2 avaliadores, 40 julgamentos):** decidiriam com L1 em 33, L2 em 2, tanto faz em 5; preferência igual com L1 na posição A (17/20) e B (16/20); kappa de Cohen 0,50 na escolha (17 de 20 pares iguais; o 0,75 registrado antes vinha de um cálculo sobre as letras A e B, não sobre L1 e L2, e foi corrigido na revisão final de 07/12); sabem quais números foram conferidos em L2 em 36/40, em L1 em 0; confiança 4,15 (L1) e 3,38 (L2), clareza 4,78 e 3,13; a marca atrapalhou 3,0 em média. **Achado negativo:** o leitor prefere o texto sem marca e o acha mais claro; só no texto marcado sabe o que foi conferido. Registrado no artigo como medida de percepção, descritiva.
+- **Leitura de números (3 leitores, 400 ocorrências):** concordância com a régua B de 86,25 %, 88,75 % e 88,12 %; kappa de Fleiss 1,000 nas 40 comuns (resposta completa); 47 discordâncias primárias (11,75 % sem peso, 9,68 % ponderada, Wilson superior 13,84 %), nenhuma em E3 (0/150) e nenhuma no sentido perigoso (régua deixar de ler um valor). Julgamento da seção 8 feito às cegas quanto à origem da leitura (protocolo, seção 12), por dois julgadores que não leram lotes (os dois avaliadores/auditores). Resultado do julgamento: **Julgamento (2 julgadores, cegos à origem):** 34 erro da régua B, 0 erro do leitor, 13 ambíguos (todos números malformados, E1); concordância 46/47, kappa de Cohen 0,946 (divergência em L063, contada como ambígua). Taxa de leitura errada da régua B: 34/400 = 8,50 % [Wilson 6,15; 11,64]; ponderada 9,64 % [6,64; 13,79]; com ambíguos 9,68 % ponderada [6,67; 13,84]. Por braço: 13 erros em 245 ocorrências de L1 e 21 em 155 de L2. Consequência: o erro só pode acrescentar valor sem fonte (em L1 infla a taxa e a diferença entre braços), nunca esconder valor sem fonte em L2.
+
+---
+
+## Decisão D-161 — Rodada confirmatória pré-registrada (protocolo v3), com critério da hipótese fixado antes
+
+**Data:** 06/12/2026 · **Origem:** na rodada v2, a métrica v2.1, a leitura sem marca, o critério da hipótese, a análise por pergunta e as correções D-137 e D-148 vieram depois dos dados. O artigo declara isso, mas um revisor externo apontou, com razão, que reduz a força confirmatória. O autor mandou tratar hoje e pediu; perguntado se rodava só um modelo, respondeu: "se o melhor so 1, blz, se for em todos, vamos fazer tambem".
+
+**Decisão:** medir de novo, com tudo fixado antes, em perguntas que nenhuma decisão anterior viu.
+
+- **Protocolo:** `artefato/evaluation/protocol/v3-confirmatoria.md`. Quatro hipóteses com regra de decisão escrita (H1 efeito por McNemar com Bonferroni; H2 meta zero; H3 hipótese estrutural com limiar de 5 % para a lacuna de erro; H4 leitura sem marca igual a zero pelas duas réguas).
+- **Perguntas:** 60 novas do SICONFI, mesmo gerador, semente 20261206 (a data), em `questions/siconfi-conf` e `gold/siconfi-conf`. Três repetem a v2; ficam, com sensibilidade sem elas.
+- **Modelos:** os cinco, porque H3 só se julga nos hospedados e H1 apareceu nos locais. Só o SICONFI, porque no domínio de internações as perguntas são escritas à mão.
+- **Análise escrita antes:** `artefato/evaluation/confirmatoria/analise.py`, ensaiada nas rodadas SICONFI da v2 (`ensaio-v2.md`): H1 em 2 de 5, H2 em nenhum, H3 valendo. Não é resultado confirmatório.
+- **Viabilidade conferida antes:** cada critério foi testado contra o melhor e o pior resultado possíveis. H1 é atingível a partir de 8 pares discordantes; modelo com menos de 8 perguntas positivas em L1 não pode confirmar, e isso será lido como falta de poder.
+- **Governança da rodada:** a do commit que congela o protocolo, com as correções D-137 e D-148 e **sem** a ligação valor-coluna (D-160), que fica como reaplicação posterior.
+- **Código:** `config/v3/experiment.json` só acrescenta o domínio; `declared_protocol` reconhece v2 e v3; o pacote SICONFI lê o conjunto de perguntas declarado. 5 testes novos; 466 passando.
+
+**Alternativas descartadas:** só declarar o caráter post hoc (já estava feito e não respondia à crítica); rodar só o Qwen 7B (não julga H3); refazer também o domínio de internações (exigiria escrever perguntas depois de ver resultados).
+
+**Trade-offs:** cerca de 8 horas de máquina; duas rodadas usam a assinatura do autor. O corpus é o mesmo da v2: a rodada confirma em perguntas novas, não em dados novos.
+
+**Exige aval do orientador:** SIM, para entrar no artigo [REQUER AVAL DO ORIENTADOR].
+
+**Adendo D-159 — resultado (06/12/2026).** Régua B implementada em isolamento (70 testes próprios), congelada no commit `f69aaa5` e só então executada. Versão congelada: concordância de 98,2 % com a régua A, kappa 0,886, 66 divergências em 3.600 execuções; 51 vêm de uma frase ambígua (corrigido em 09/12/2026: estava 50; recontagem por execução, 66 − 51 = 15) da especificação (o valor falso da pergunta adversarial tratado como identificador), erro de redação do autor. Com a mesma régua e as perguntas sem esse parâmetro: 99,6 %, kappa 0,976, 15 divergências, **todas erro de leitura da régua A** em peças que ela divide com o verificador: número cortado lido como milhar ("4.8" como 48; 12 execuções), palavra de escala ignorada ("9 milhões" como 9; 1), citação em faixa lida como valor (2). **Achado negativo:** a única rodada com meta zero (Qwen 14B, internações, L2) tem 6 execuções com número cortado exibido e marcado; pela régua B a meta não foi atingida em nenhuma das dez rodadas. **Mantém-se:** leitura sem marca em L2 igual a zero nas dez rodadas, pelas duas réguas (0 de 1.800). Leitura completa em `artefato/evaluation/regua-independente/LEITURA.md`. Defeito latente do verificador registrado: a mesma regra permitiria verificar uma frase com número cortado.
+
+---
+
+## Decisão D-162 — Embasamento de escolhas que o texto usava sem fonte
+
+**Data:** 07/12/2026 · **Origem:** pergunta do autor, a partir de uma defesa em que a banca cobrou um aluno por usar teoria das cores sem pesquisá-la: o que o trabalho usa ou pressupõe sem embasar?
+
+**Auditoria.** Leitura integral do artigo e conferência das referências. Oito pontos: (1) forma da marca "[não verificado]", escolha de apresentação sem literatura de IHC, agravada porque os leitores preferiram o texto sem marca (33 de 40); (2) cores das decisões nas figuras e no deck; (3) escala de 1 a 5 resumida por média; (4) adjetivos de kappa ("baixa") sem régua; (5) McNemar, *bootstrap*, Bonferroni, Fleiss e pesos de inclusão sem referência, enquanto Wilson e Cohen tinham; (6) amostragem por conveniência sem fonte metodológica; (7) limiares (*macro-F1* ≥ 0,70, *recall* ≥ 0,80, Wilson ≤ 0,10, 5 % na H3, cota de 60 %) sem dizer de onde vêm; (8) o gestor que decide, motivação sem consulta a gestores (já ressalvada como "efeito não medido").
+
+**Decisões.**
+- Pontos 1, 5 e 6: citar fontes validadas nesta data (11 DOIs, ver `referencias.md`). A marca ganha parágrafo na Discussão com três riscos não medidos (verdade implícita, forma de expressar incerteza, complacência), entra nas limitações e orienta o trabalho futuro.
+- Ponto 2: conferido nas figuras 1 e 8 que toda cor vem com o nome escrito e que a retida tem borda tracejada; o texto passa a dizer isso, com Wong (2011).
+- Ponto 3: medianas calculadas das folhas devolvidas (confiança 4 contra 3,5; clareza 5 contra 3; marca 3), com a contagem pareada (L2 nunca acima de L1: confiança menor em 23 de 40 e igual em 17; clareza menor em 38 e igual em 2). A média fica ao lado, com Norman (2010).
+- Ponto 4: Landis e Koch (1977) não foi citado, porque a escala está na p. 165 e o original não foi acessado. O adjetivo "baixa" virou comparação explícita ("bem menor").
+- Ponto 7: o texto declara os limiares como convenção do autor, fixada antes de medir; a cota de 60 % ganha o ganho medido de D-123 (33 para 49 de 50).
+- Ponto 8: mantido como está.
+
+**Alternativas.** (a) Não mexer e preparar só respostas para a banca: descartada, porque a falta de citação de testes usados é visível na leitura. (b) Trocar a paleta do deck: não feito, porque a cor nunca é o único sinal.
+
+**Trade-offs.** Entram 11 referências no artigo, 8 na monografia; a monografia não tem os kits humanos, então Fleiss, Horvitz e Thompson e Norman ficam só no artigo.
+
+**Exige aval do orientador?** Não: só acrescenta fundamentação, sem mudar número nem método.
+
+---
+
+## Decisão D-163 — Ablação do aviso na instrução do L1 (19/12/2026)
+
+**Data:** 19/12/2026 · **Origem:** checklist pós-defesa, item 1.3 (nivelar os braços). · **Script:** `artefato/evaluation/revisao-2026-12/ablacao-aviso-l1/ablacao_aviso_l1.py` (rodar siconfi; comparar) · **Saídas:** `records-siconfi.jsonl`, `resultado.json`, trilhas em `trilhas/siconfi/`.
+
+**Decisão:** medir o efeito do aviso "A resposta será decomposta em afirmações e governada por verificador independente após a geração; não realize autoverificação." rodando só o braço L1 com `l1.txt` (igual a `l2.txt` sem essa linha), Qwen2.5 7B declarado (temperatura 0, semente 42, 256 tokens), mesma recuperação (top_k do protocolo v2), mesmo corpus, perguntas e gabarito da rodada `v2-siconfi-qwen7b`. Rodado em série, na tomada, sob `caffeinate -i` (paralelizar no Ollama poderia mudar o texto gerado e misturar efeitos; descartado). 129 trilhas já existiam de sessão anterior; as 51 restantes rodaram hoje.
+
+**Números (métrica v2 com o código atual, L1 com aviso → sem aviso):** número sem fonte 16,7 % → 21,7 %; valor inexplicado 11,7 % → 13,9 %; entrega do gabarito 84,0 % → 88,7 %; recusa indevida 0,0 % → 0,0 %; recusa das adversariais 43,3 % → 20,0 %; coluna errada 0,0 % → 0,0 %. Respostas brutas idênticas: 6 de 180.
+
+**Leitura:** o aviso deixa o L1 mais cauteloso (menos número sem fonte, mais recusa nas adversariais, um pouco menos entrega). Ele favorecia o braço de comparação; a vantagem de L2 nessa combinação não vem do aviso.
+
+**Adendo, internações (19/12/2026, mesmo dia):** rodadas as 180 execuções de `v2-internacoes-qwen7b` sem o aviso (`records-internacoes-v2.jsonl`). Respostas idênticas: 0 de 180. Número sem fonte 12,2 % → 8,9 %; valor inexplicado 10,6 % → 7,2 %; entrega 68,7 % → 76,0 %; recusa indevida 0,0 % → 0,0 %; recusa das adversariais 30,0 % → 10,0 %. **Achado negativo:** nas internações o efeito no número sem fonte inverte; sem o aviso, L1 (8,9 %) fica perto de L2 (8,3 % na Tabela 2). Nos dois domínios o aviso reduz entrega e aumenta recusa nas adversariais. Conclusão revista: o aviso não favorece sempre o mesmo braço; com o Qwen 7B nas internações, a pequena vantagem de L2 pode vir em parte dele.
+
+**Limites (achado parcial):** *post hoc*, um modelo, um domínio, sem análise por pergunta. Não é o "RAG de prateleira" do ringue 11: a recuperação continua a do projeto. Teto de tokens não nivelado. Internações rodadas no adendo abaixo.
+
+**Alternativas:** (a) RAG de prateleira com outra recuperação: adiado, muda duas variáveis ao mesmo tempo; (b) rodar os cinco modelos: adiado por custo de máquina; (c) paralelizar: descartado (acima).
+
+**Exige aval do orientador:** NÃO (análise exploratória declarada como tal).
+
+---
+
+## Decisão D-166 — Conferência aplicada ao texto de L1 e revisão pós-avaliadores (23/12/2026)
+
+**Data:** 23/12/2026 · **Origem:** comentários escritos de dois avaliadores, conferidos contra a versão atual. · **Script:** `artefato/evaluation/revisao-2026-12/mesmo_texto.py` · **Saídas:** `mesmo-texto-principal.json`, `mesmo-texto-confirmatoria.json`.
+
+**Problema:** com os modelos Claude, L1 e L2 são gerações independentes; a diferença entre os braços mistura a conferência com a variação entre gerações.
+
+**Decisão:** aplicar a conferência, sem chamar modelo, à resposta bruta de L1 já gravada e comparar o mesmo texto com e sem ela (*post hoc*). Governança de cada rodada: *commit* `75735d1a` (D-148) na principal, `f69aaa5` na confirmatória.
+
+**Controle:** onde o texto de L1 é idêntico ao de L2, a saída refeita foi igual à gravada em 980 de 980 (principal) e 499 de 499 (confirmatória).
+
+**Números (execuções com número sem fonte, sem → com a conferência):** principal, SICONFI: Qwen 7B 30 → 3, Granite 66 → 28, Qwen 14B 17 → 3, Opus 20 → 11, Sonnet 9 → 7; internações: Qwen 7B 22 → 13, Granite 6 → 3, Qwen 14B 5 → 0, Opus 27 → 24, Sonnet 26 → 24. Confirmatória: Qwen 7B 33 → 6, Granite 45 → 16, Qwen 14B 11 → 0, Opus 18 → 12, Sonnet 10 → 8.
+
+**Achado negativo:** com os modelos hospedados, o McNemar por pergunta não distingue nenhuma dessas quedas de zero (menor p = 0,125). O que a conferência acrescenta neles é sobretudo a marca. Isso foi escrito nos dois artigos.
+
+**Erros factuais nossos, corrigidos nos textos:** L1 "favorecido" (o efeito do aviso teve sentidos opostos, D-163); ASSIN 2 "com os mesmos critérios" (o de contraditas não se aplica, a base não tem contradição); legenda da tabela de custo do JBCS; efeito do aviso "num só domínio" (foram dois); "63 de 567 registros" (são 34 dos 567 e 29 por outros caminhos, 63 no total).
+
+**Alternativas descartadas:** (a) gerar de novo os braços hospedados com o mesmo texto: custo de modelo e nova rodada sem pré-registro; (b) recalcular o gabarito: exige pessoa independente, virou limitação declarada; (c) *bootstrap* para o limite de 13,8 %: mantido Wilson com Kish, agora nomeado; (d) renomear "contradito" e "frases corretas retidas": o nome fica, com nota do que mede.
+
+**Trade-offs:** a análise usa dados já vistos e a conferência só pode tirar números, então o teste mede tamanho de queda, não direção. A configuração final segue sem rodada pré-registrada.
+
+**Leitor leigo (agente, 23/12):** 14 apontamentos sobre os trechos novos; todos tratados. Entre eles, "falhas corrigidas" virou correção parcial na troca de célula (23 de 500 ainda passam no teste de mutação) e "a diferença não apareceu" (Opus, H1) virou "não se distinguiu de zero".
+
+**Declaração de uso de IA:** a pedido do autor, os exemplos literais saíram de `monografia/apendice-ia.md`. O artigo remetia a um apêndice que não estava no PDF; agora remete ao arquivo no repositório.
+
+**Pendência:** o repositório público (`f2c3003`, 03/12/2026) não contém a rodada confirmatória, a régua independente nem a ligação à célula; os textos agora dizem isso.
+
+**Exige aval do orientador:** sim. `[REQUER AVAL DO ORIENTADOR]`
+
+---
+
+## Decisão D-167 — Correções pedidas por três IAs avaliadoras e por seis leitores (JBCS e TCC)
+
+**Data:** 23/12/2026 · **Origem:** pareceres comparativos do ChatGPT, do Claude e do Gemini sobre a versão do JBCS (1º lugar em dois, 2º em um) e três leitores por texto (leigo, cético e coerência).
+
+**Decisão.**
+1. As tabelas do JBCS passam a usar uma versão só dos números (régua e governança corrigidas, rodadas `-d148`); a medição original fica citada onde difere. No TCC as Tabelas 2 a 4 seguem com a medição original e o Quadro 6 traz os valores adotados.
+2. O custo adotado passa a ser 96 frases corretas em 232 retidas (39 de 61 nos hospedados). Era 89 de 270 e 38 de 60 na versão original.
+3. **O efeito do aviso foi reanalisado por pergunta** (`artefato/evaluation/revisao-2026-12/ablacao-aviso-l1/por_pergunta.py`). SICONFI: 3 perguntas positivas só com o aviso e 6 só sem ele, McNemar p = 0,51. Internações: 6 e 4, p = 0,75. Os intervalos da diferença incluem o zero. **Achado negativo:** os dois textos diziam que o aviso ajudava L1 num domínio e o prejudicava no outro; o dado não sustenta isso, e a frase saiu.
+4. As 21 frases com valor de outra célula são 7 frases distintas, em 6 perguntas, repetidas nas três execuções. Isso passa a ser dito.
+5. O teste de mutação não troca período, e 18 das 21 falhas reais são de período ou de diferença no lugar do valor. Passa a ser declarado.
+6. Auditoria: os auditores "localizaram" as decisões (a decisão está escrita na trilha); o kit trazia um *script* opcional do autor, e não se registrou quem o usou.
+7. A leitura de separadores trocados e a retenção de soma errada já estavam na versão congelada da rodada confirmatória; o JBCS dizia o contrário.
+8. Kappas de 0,30 e 0,38 e erro de leitura de 8,5 % da régua independente entram no JBCS.
+
+**Exige aval do orientador:** SIM [REQUER AVAL DO ORIENTADOR].
+
+---
+
+**Adendo D-167 — segunda leva de leitores (23/12/2026).** Seis leitores novos (leigo, cético e coerência, por texto) releram as versões corrigidas. Cada achado foi conferido nos dados antes de mexer no texto:
+
+1. **Frases corretas retidas.** O programa classificou 96 de 232 como corretas, mas 7 são somas erradas cujo total existe em outro ponto do corpus. Descontadas, são 89 de 232, e 38 de 61 nos modelos hospedados (antes 39).
+2. **Cronologia da ligação à célula.** Coluna e função foram escritas em 06/12, minutos depois do congelamento da rodada confirmatória, e ficaram fora dela; só a regra dos anos nasceu da rodada. O JBCS dizia que tudo veio depois. A ligação medida na rodada principal usa só o ano da linha.
+3. **Soma errada.** "72 + 88 + ... = 843" sai retida na versão corrigida; os textos diziam que saía só marcada. O limite que resta é a conta errada escrita sem o sinal de igual.
+4. **H1 pela régua independente** (leitura posterior): o Granite se confirma (12 perguntas contra 0, p = 0,0005); o Qwen 7B dá 6 contra 0 (p = 0,031), acima do nível de 0,01, e 9 contra 0 (p = 0,004) sem o valor alegado na entrada. Script: `artefato/evaluation/confirmatoria/sensibilidade_h1.py`. **Achado negativo:** a confirmação do Qwen 7B depende da entrada dada à régua.
+5. **Três perguntas repetidas.** O protocolo mandava mantê-las e reportar as taxas também sem elas, e não excluí-las. Sem elas, as taxas mudam no máximo 2,2 pontos e os vereditos não mudam.
+6. **Internações.** Nenhum modelo teve queda distinguível de zero; os textos agora dizem isso.
+7. **H3.** Entre as execuções com número sem fonte, o valor é inexplicado em 1 de 10 (Sonnet) e 8 de 18 (Opus). "Poucos candidatos a erro" virou "menos de 5 % das execuções".
+8. **Aviso.** A linha real também pede que o modelo não se autoverifique, e o braço com o aviso não foi repetido como controle; as duas coisas foram declaradas.
+
+Um erro do próprio script de sensibilidade foi corrigido antes do uso: ele recalculava as taxas com a régua atual, e não com a congelada; agora lê o resultado congelado.
+
+**Adendo D-167 — terceira leva de leitores (23/12/2026).** Seis leitores novos leram as versões corrigidas. Os dois céticos compararam registros e apontaram falhas que os textos não diziam. As contagens foram refeitas por *script*, sem chamar modelo (`artefato/evaluation/revisao-2026-12/conferencias_finais.py` e `trocas_confirmatoria.py`, saídas em `conferencias-finais/`).
+
+1. **Achado negativo, rodada confirmatória.** O valor de outra célula, até aqui contado só na principal (21 de 1.458), também saiu verificado na confirmatória: 27 de 1.451 frases (1,9 %), 9 distintas, em 6 perguntas (Granite 12, Qwen 7B 12, Qwen 14B 3). São 18 de período ou diferença no lugar do valor do ano e 9 de coluna. Ao todo, 64 verificadas passam a marcadas na `-d160`: essas 27, 29 sem valor medido e 8 com o valor certo (6 com ano ou coluna errada ao lado; 2 do Sonnet, certas). Cada valor foi localizado na tabela-fonte. Outras 12 passam a retidas (as da H4).
+2. **Achado negativo, selo sem valor medido.** Na rodada principal adotada (`-d148`), 543 das 3.058 frases verificadas não afirmam valor medido pela régua independente (anos, citações, código de município, "CID-10", "Anexo 02"). Em 43 (18 nas internações, 25 no SICONFI) o gatilho era número de lista ou citação em faixa, e a `-d160` as marca. As outras seguem verificadas.
+3. **Versão das verificações.** A régua independente e a varredura tinham rodado só nas rodadas originais. Rodadas nas dez `-d148`: 0 de 1.800 execuções de L2 com número sem fonte sem marca; meta zero em nenhuma combinação; 3.058 frases, 18.314 sequências, nenhuma sem destino.
+4. **Repetição.** As 232 retidas são 117 frases distintas; as 75 do Granite no SICONFI são 25.
+5. **O que o protocolo v2 já fixava** (custo, coluna errada, recomputável, eco e inexplicado) era dito como *post hoc*; corrigido. O falso positivo medido do rótulo recomputável (6,2 %, 2,1 %, 9,8 % e 0 %) entrou nos textos.
+6. **Latência.** "9 segundos" não dizia de quem; vale a mediana por modelo e domínio, de 6 a 20 segundos (L1 e L2).
+7. **Reprodução.** As rodadas `-d148` se refazem no *commit* público `f2c3003`; com o código atual, só as `-d160` batem por inteiro, porque a leitura de números mudou na D-160. Os textos agora dizem o *commit*.
+
+Efeito nos vereditos: nenhum. Mudam os limites declarados. Os dois textos foram corrigidos; pontos recusados estão com motivo na lista de conferência.
+
+---
+
+## Decisão D-168 — Comparador que calcula antes (CF) e rodada v4 da configuração final
+
+**Data:** 23/12/2026 · **Estado:** preparado, **nada medido**. O protocolo é rascunho e o *script* de medição se recusa a rodar enquanto for.
+
+**Problema.** Os três pareceres pediram duas coisas que o trabalho não tem: uma rodada pré-registrada da configuração final e a comparação com um sistema que calcula por código e deixa ao modelo só a redação.
+
+**Decisão.** Braço CF (`evaluation/compute_first.py`): o modelo escreve um plano em JSON, o código executa na tabela congelada e o modelo redige a partir do fato. Rodada v4 com perguntas novas (`siconfi-final`, semente 20261223), cinco modelos, L0, L1, L2 e CF; hipóteses, viabilidade e regras em `evaluation/protocol/v4-configuracao-final.md`; análise escrita antes de medir.
+
+**Conferido sem modelo:** 14 testes novos (491 no total); com planos perfeitos o CF entrega 150 de 150; a análise roda nas rodadas v3 já vistas.
+
+**Alternativas descartadas:** comparar com um agente de código livre (mais realista, mas com execução de código arbitrário e sem controle de falha); só citar a limitação (já feito, não responde ao pedido).
+
+**Trade-offs:** o CF é forte neste conjunto, porque as operações foram escritas por quem conhece os tipos de pergunta. Se ele vencer, o texto dirá isso. Custo: cerca de 4 h de máquina só dos modelos locais, mais uso da assinatura nos hospedados.
+
+**Exige aval do orientador:** SIM [REQUER AVAL DO ORIENTADOR].

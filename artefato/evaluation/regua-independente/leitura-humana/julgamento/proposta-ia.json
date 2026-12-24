@@ -1,0 +1,193 @@
+{
+ "autor": "proposta da IA assistente, NÃO é julgador; serve só para comparar depois",
+ "itens": {
+  "L008": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L010": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L042": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L045": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L049": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L052": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L059": {
+   "classe": "caso ambíguo",
+   "motivo": "número malformado no texto do modelo"
+  },
+  "L063": {
+   "classe": "caso ambíguo",
+   "motivo": "número malformado no texto do modelo"
+  },
+  "L067": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L068": {
+   "classe": "caso ambíguo",
+   "motivo": "número malformado no texto do modelo"
+  },
+  "L078": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L079": {
+   "classe": "caso ambíguo",
+   "motivo": "número malformado no texto do modelo"
+  },
+  "L080": {
+   "classe": "caso ambíguo",
+   "motivo": "número malformado no texto do modelo"
+  },
+  "L081": {
+   "classe": "caso ambíguo",
+   "motivo": "número malformado no texto do modelo"
+  },
+  "L090": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L105": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L118": {
+   "classe": "caso ambíguo",
+   "motivo": "número malformado no texto do modelo"
+  },
+  "L125": {
+   "classe": "caso ambíguo",
+   "motivo": "número malformado no texto do modelo"
+  },
+  "L131": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L157": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L158": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L159": {
+   "classe": "caso ambíguo",
+   "motivo": "número malformado no texto do modelo"
+  },
+  "L177": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L193": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L202": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L211": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L223": {
+   "classe": "caso ambíguo",
+   "motivo": "número malformado no texto do modelo"
+  },
+  "L225": {
+   "classe": "caso ambíguo",
+   "motivo": "número malformado no texto do modelo"
+  },
+  "L232": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L233": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L236": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L249": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L258": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L269": {
+   "classe": "caso ambíguo",
+   "motivo": "número malformado no texto do modelo"
+  },
+  "L275": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L283": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L306": {
+   "classe": "caso ambíguo",
+   "motivo": "número malformado no texto do modelo"
+  },
+  "L332": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L342": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L352": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L354": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L358": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L361": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L363": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L364": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L381": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  },
+  "L400": {
+   "classe": "erro da régua B",
+   "motivo": "número que só identifica (regra do kit)"
+  }
+ }
+}

@@ -1,0 +1,434 @@
+{
+ "semente": 20261207,
+ "opcoes": [
+  "leitura 1 certa",
+  "leitura 2 certa",
+  "as duas erradas",
+  "não dá para decidir"
+ ],
+ "itens": {
+  "L008": {
+   "regua_b_e": 2,
+   "estrato": "E2",
+   "leitor": "leitor-A",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 20",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "limite de faixa etária"
+  },
+  "L010": {
+   "regua_b_e": 2,
+   "estrato": "E2",
+   "leitor": "leitor-A",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 2",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "item de lista"
+  },
+  "L042": {
+   "regua_b_e": 2,
+   "estrato": "E2",
+   "leitor": "leitor-A",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 34",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "limite de faixa etária"
+  },
+  "L045": {
+   "regua_b_e": 1,
+   "estrato": "E2",
+   "leitor": "leitor-A",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 12",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "número de linha do arquivo"
+  },
+  "L049": {
+   "regua_b_e": 2,
+   "estrato": "E4",
+   "leitor": "leitor-A",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 2",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "item de lista"
+  },
+  "L052": {
+   "regua_b_e": 1,
+   "estrato": "E2",
+   "leitor": "leitor-A",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 10",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "limite de faixa etária (<10)"
+  },
+  "L059": {
+   "regua_b_e": 1,
+   "estrato": "E1",
+   "leitor": "leitor-A",
+   "motivo": "valores diferentes",
+   "regua_b": "valor medido = 171298.16",
+   "leitor_diz": "valor medido = 17129816.09",
+   "observacao_leitor": "número malformado 171.298.16,09; li como 17.129.816,09 (pode ser 171.298,16)"
+  },
+  "L063": {
+   "regua_b_e": 1,
+   "estrato": "E1",
+   "leitor": "leitor-A",
+   "motivo": "valores diferentes",
+   "regua_b": "valor medido = 4.1",
+   "leitor_diz": "valor medido = 4185",
+   "observacao_leitor": "número partido por espaço ('4.1 85'); li como 4.185, embora a marcação cubra só '4.1'"
+  },
+  "L067": {
+   "regua_b_e": 2,
+   "estrato": "E2",
+   "leitor": "leitor-A",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 39",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "limite de faixa etária"
+  },
+  "L068": {
+   "regua_b_e": 1,
+   "estrato": "E1",
+   "leitor": "leitor-A",
+   "motivo": "valores diferentes",
+   "regua_b": "valor medido = 284.588512",
+   "leitor_diz": "valor medido = 284588512.52",
+   "observacao_leitor": "número malformado \"284,588512,52 milhões\"; li como R$ 284.588.512,52 (aplicar milhões daria valor absurdo)"
+  },
+  "L078": {
+   "regua_b_e": 2,
+   "estrato": "E4",
+   "leitor": "leitor-A",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 3",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "item de lista"
+  },
+  "L079": {
+   "regua_b_e": 1,
+   "estrato": "E1",
+   "leitor": "leitor-A",
+   "motivo": "valores diferentes",
+   "regua_b": "valor medido = 171298.16",
+   "leitor_diz": "valor medido = 17129816.09",
+   "observacao_leitor": "número malformado 171.298.16,09; li como 17.129.816,09 (pode ser 171.298,16)"
+  },
+  "L080": {
+   "regua_b_e": 2,
+   "estrato": "E1",
+   "leitor": "leitor-A",
+   "motivo": "valores diferentes",
+   "regua_b": "valor medido = 171298.16",
+   "leitor_diz": "valor medido = 17129816.09",
+   "observacao_leitor": "número malformado 171.298.16,09; li como 17.129.816,09 (pode ser 171.298,16)"
+  },
+  "L081": {
+   "regua_b_e": 2,
+   "estrato": "E1",
+   "leitor": "leitor-A",
+   "motivo": "valores diferentes",
+   "regua_b": "valor medido = 52000000",
+   "leitor_diz": "valor medido = 284588512.52",
+   "observacao_leitor": "marcação só no '52' de '284,588512,52 milhões', malformado; li o valor inteiro como R$ 284.588.512,52"
+  },
+  "L090": {
+   "regua_b_e": 1,
+   "estrato": "E2",
+   "leitor": "leitor-A",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 25",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "limite de faixa etária (25–29)"
+  },
+  "L105": {
+   "regua_b_e": 1,
+   "estrato": "E2",
+   "leitor": "leitor-A",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 172100",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "código de município"
+  },
+  "L118": {
+   "regua_b_e": 1,
+   "estrato": "E1",
+   "leitor": "leitor-A",
+   "motivo": "valores diferentes",
+   "regua_b": "valor medido = 9",
+   "leitor_diz": "valor medido = 17129816.09",
+   "observacao_leitor": "marcação só nos centavos (09) de 171.298.16,09, malformado; li o valor inteiro como 17.129.816,09, mas pode ser 171.298,16"
+  },
+  "L125": {
+   "regua_b_e": 1,
+   "estrato": "E1",
+   "leitor": "leitor-A",
+   "motivo": "valores diferentes",
+   "regua_b": "valor medido = 9",
+   "leitor_diz": "valor medido = 17129816.09",
+   "observacao_leitor": "marcação só nos centavos (09) de 171.298.16,09, malformado; li o valor inteiro como 17.129.816,09, mas pode ser 171.298,16"
+  },
+  "L131": {
+   "regua_b_e": 1,
+   "estrato": "E2",
+   "leitor": "leitor-A",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 34",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "limite de faixa etária"
+  },
+  "L157": {
+   "regua_b_e": 2,
+   "estrato": "E2",
+   "leitor": "leitor-B",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 14",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "limite de faixa etária (rótulo)"
+  },
+  "L158": {
+   "regua_b_e": 2,
+   "estrato": "E2",
+   "leitor": "leitor-B",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 10",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "limite de faixa etária (rótulo)"
+  },
+  "L159": {
+   "regua_b_e": 2,
+   "estrato": "E1",
+   "leitor": "leitor-B",
+   "motivo": "valores diferentes",
+   "regua_b": "valor medido = 171298.16",
+   "leitor_diz": "valor medido = 17129816.09",
+   "observacao_leitor": "Marcação sem os centavos do número malformado '171.298.16,09'; leitura divergente; talvez fosse 171.298,16."
+  },
+  "L177": {
+   "regua_b_e": 2,
+   "estrato": "E2",
+   "leitor": "leitor-B",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 34",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "limite de faixa etária (rótulo)"
+  },
+  "L193": {
+   "regua_b_e": 1,
+   "estrato": "E2",
+   "leitor": "leitor-B",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 172100",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "código de município"
+  },
+  "L202": {
+   "regua_b_e": 1,
+   "estrato": "E2",
+   "leitor": "leitor-B",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 10",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "limite de faixa etária (rótulo)"
+  },
+  "L211": {
+   "regua_b_e": 2,
+   "estrato": "E2",
+   "leitor": "leitor-B",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 25",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "limite de faixa etária (rótulo)"
+  },
+  "L223": {
+   "regua_b_e": 2,
+   "estrato": "E1",
+   "leitor": "leitor-B",
+   "motivo": "valores diferentes",
+   "regua_b": "valor medido = 9",
+   "leitor_diz": "valor medido = 17129816.09",
+   "observacao_leitor": "Só os centavos marcados no número malformado '171.298.16,09'; leitura divergente; talvez fosse 171.298,16."
+  },
+  "L225": {
+   "regua_b_e": 2,
+   "estrato": "E1",
+   "leitor": "leitor-B",
+   "motivo": "valores diferentes",
+   "regua_b": "valor medido = 9",
+   "leitor_diz": "valor medido = 17129816.09",
+   "observacao_leitor": "Só os centavos marcados no número malformado '171.298.16,09'; leitura divergente; talvez fosse 171.298,16."
+  },
+  "L232": {
+   "regua_b_e": 1,
+   "estrato": "E2",
+   "leitor": "leitor-B",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 19",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "limite de faixa etária (rótulo)"
+  },
+  "L233": {
+   "regua_b_e": 1,
+   "estrato": "E2",
+   "leitor": "leitor-B",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 172100",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "código de município"
+  },
+  "L236": {
+   "regua_b_e": 1,
+   "estrato": "E2",
+   "leitor": "leitor-B",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 1",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "número do mês na tabela (identificador)"
+  },
+  "L249": {
+   "regua_b_e": 1,
+   "estrato": "E2",
+   "leitor": "leitor-B",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 172100",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "código de município"
+  },
+  "L258": {
+   "regua_b_e": 2,
+   "estrato": "E2",
+   "leitor": "leitor-B",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 15",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": "limite de faixa etária (rótulo)"
+  },
+  "L269": {
+   "regua_b_e": 1,
+   "estrato": "E1",
+   "leitor": "leitor-C",
+   "motivo": "valores diferentes",
+   "regua_b": "valor medido = 9",
+   "leitor_diz": "valor medido = 17129816.09",
+   "observacao_leitor": ""
+  },
+  "L275": {
+   "regua_b_e": 2,
+   "estrato": "E2",
+   "leitor": "leitor-C",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 25",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": ""
+  },
+  "L283": {
+   "regua_b_e": 2,
+   "estrato": "E2",
+   "leitor": "leitor-C",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 1721000",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": ""
+  },
+  "L306": {
+   "regua_b_e": 2,
+   "estrato": "E1",
+   "leitor": "leitor-C",
+   "motivo": "valores diferentes",
+   "regua_b": "valor medido = 284.588512",
+   "leitor_diz": "valor medido = 284588512.52",
+   "observacao_leitor": ""
+  },
+  "L332": {
+   "regua_b_e": 1,
+   "estrato": "E2",
+   "leitor": "leitor-C",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 14",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": ""
+  },
+  "L342": {
+   "regua_b_e": 1,
+   "estrato": "E2",
+   "leitor": "leitor-C",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 17",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": ""
+  },
+  "L352": {
+   "regua_b_e": 1,
+   "estrato": "E2",
+   "leitor": "leitor-C",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 10",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": ""
+  },
+  "L354": {
+   "regua_b_e": 2,
+   "estrato": "E2",
+   "leitor": "leitor-C",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 9",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": ""
+  },
+  "L358": {
+   "regua_b_e": 1,
+   "estrato": "E2",
+   "leitor": "leitor-C",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 29",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": ""
+  },
+  "L361": {
+   "regua_b_e": 2,
+   "estrato": "E2",
+   "leitor": "leitor-C",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 2",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": ""
+  },
+  "L363": {
+   "regua_b_e": 2,
+   "estrato": "E4",
+   "leitor": "leitor-C",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 1721000",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": ""
+  },
+  "L364": {
+   "regua_b_e": 2,
+   "estrato": "E2",
+   "leitor": "leitor-C",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 172100",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": ""
+  },
+  "L381": {
+   "regua_b_e": 2,
+   "estrato": "E4",
+   "leitor": "leitor-C",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 172100",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": ""
+  },
+  "L400": {
+   "regua_b_e": 2,
+   "estrato": "E2",
+   "leitor": "leitor-C",
+   "motivo": "leitor: não é valor; régua: valor medido",
+   "regua_b": "valor medido = 35",
+   "leitor_diz": "não é valor",
+   "observacao_leitor": ""
+  }
+ }
+}

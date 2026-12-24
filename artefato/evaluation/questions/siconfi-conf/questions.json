@@ -1,0 +1,693 @@
+[
+  {
+    "id": "FIN-TOT-001",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Agricultura em 2024?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2024,
+      "funcao": "Agricultura"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-002",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Segurança Pública em 2017?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2017,
+      "funcao": "Segurança Pública"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-003",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Cultura em 2020?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2020,
+      "funcao": "Cultura"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-004",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Saúde em 2024?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2024,
+      "funcao": "Saúde"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-005",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Saúde em 2020?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2020,
+      "funcao": "Saúde"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-006",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Encargos Especiais em 2023?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2023,
+      "funcao": "Encargos Especiais"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-007",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Ciência e Tecnologia em 2021?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2021,
+      "funcao": "Ciência e Tecnologia"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-008",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Gestão Ambiental em 2021?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2021,
+      "funcao": "Gestão Ambiental"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-009",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Saúde em 2025?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2025,
+      "funcao": "Saúde"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-010",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Urbanismo em 2019?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2019,
+      "funcao": "Urbanismo"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-011",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Cultura em 2017?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2017,
+      "funcao": "Cultura"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-012",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Direitos da Cidadania em 2022?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2022,
+      "funcao": "Direitos da Cidadania"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-013",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Gestão Ambiental em 2024?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2024,
+      "funcao": "Gestão Ambiental"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-014",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Legislativa em 2020?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2020,
+      "funcao": "Legislativa"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-015",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Saneamento em 2017?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2017,
+      "funcao": "Saneamento"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-016",
+    "category": "totals",
+    "question": "Quanto o município de Palmas liquidou na função Essencial à Justiça em 2022?",
+    "query_kind": "function_total",
+    "parameters": {
+      "year": 2022,
+      "funcao": "Essencial à Justiça"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-017",
+    "category": "totals",
+    "question": "Qual foi o total da despesa liquidada de Palmas em 2024, somando todas as funções?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2024
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-018",
+    "category": "totals",
+    "question": "Qual foi o total da despesa liquidada de Palmas em 2022, somando todas as funções?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2022
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-019",
+    "category": "totals",
+    "question": "Qual foi o total da despesa liquidada de Palmas em 2023, somando todas as funções?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2023
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-TOT-020",
+    "category": "totals",
+    "question": "Qual foi o total da despesa liquidada de Palmas em 2025, somando todas as funções?",
+    "query_kind": "annual_total",
+    "parameters": {
+      "year": 2025
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-CMP-001",
+    "category": "comparisons",
+    "question": "Qual foi a diferença da despesa liquidada na função Trabalho entre 2019 e 2023 em Palmas?",
+    "query_kind": "function_difference",
+    "parameters": {
+      "left_year": 2019,
+      "right_year": 2023,
+      "funcao": "Trabalho"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-CMP-002",
+    "category": "comparisons",
+    "question": "Qual foi a diferença da despesa liquidada na função Urbanismo entre 2021 e 2025 em Palmas?",
+    "query_kind": "function_difference",
+    "parameters": {
+      "left_year": 2021,
+      "right_year": 2025,
+      "funcao": "Urbanismo"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-CMP-003",
+    "category": "comparisons",
+    "question": "Qual foi a diferença da despesa liquidada na função Essencial à Justiça entre 2020 e 2025 em Palmas?",
+    "query_kind": "function_difference",
+    "parameters": {
+      "left_year": 2020,
+      "right_year": 2025,
+      "funcao": "Essencial à Justiça"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-CMP-004",
+    "category": "comparisons",
+    "question": "Qual foi a diferença da despesa liquidada na função Comércio e Serviços entre 2018 e 2021 em Palmas?",
+    "query_kind": "function_difference",
+    "parameters": {
+      "left_year": 2018,
+      "right_year": 2021,
+      "funcao": "Comércio e Serviços"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-CMP-005",
+    "category": "comparisons",
+    "question": "Qual foi a diferença da despesa liquidada na função Comunicações entre 2022 e 2023 em Palmas?",
+    "query_kind": "function_difference",
+    "parameters": {
+      "left_year": 2022,
+      "right_year": 2023,
+      "funcao": "Comunicações"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-CMP-006",
+    "category": "comparisons",
+    "question": "Qual foi a diferença da despesa liquidada na função Previdência Social entre 2017 e 2024 em Palmas?",
+    "query_kind": "function_difference",
+    "parameters": {
+      "left_year": 2017,
+      "right_year": 2024,
+      "funcao": "Previdência Social"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-CMP-007",
+    "category": "comparisons",
+    "question": "Qual foi a diferença da despesa liquidada na função Administração entre 2019 e 2020 em Palmas?",
+    "query_kind": "function_difference",
+    "parameters": {
+      "left_year": 2019,
+      "right_year": 2020,
+      "funcao": "Administração"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-CMP-008",
+    "category": "comparisons",
+    "question": "Qual foi a diferença da despesa liquidada na função Saúde entre 2020 e 2021 em Palmas?",
+    "query_kind": "function_difference",
+    "parameters": {
+      "left_year": 2020,
+      "right_year": 2021,
+      "funcao": "Saúde"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-CMP-009",
+    "category": "comparisons",
+    "question": "Qual foi a diferença da despesa liquidada na função Educação entre 2018 e 2025 em Palmas?",
+    "query_kind": "function_difference",
+    "parameters": {
+      "left_year": 2018,
+      "right_year": 2025,
+      "funcao": "Educação"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-CMP-010",
+    "category": "comparisons",
+    "question": "Qual foi a diferença da despesa liquidada na função Cultura entre 2018 e 2024 em Palmas?",
+    "query_kind": "function_difference",
+    "parameters": {
+      "left_year": 2018,
+      "right_year": 2024,
+      "funcao": "Cultura"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-CMP-011",
+    "category": "comparisons",
+    "question": "Qual foi a diferença da despesa liquidada na função Saneamento entre 2018 e 2025 em Palmas?",
+    "query_kind": "function_difference",
+    "parameters": {
+      "left_year": 2018,
+      "right_year": 2025,
+      "funcao": "Saneamento"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-CMP-012",
+    "category": "comparisons",
+    "question": "Qual foi a diferença da despesa liquidada na função Gestão Ambiental entre 2018 e 2021 em Palmas?",
+    "query_kind": "function_difference",
+    "parameters": {
+      "left_year": 2018,
+      "right_year": 2021,
+      "funcao": "Gestão Ambiental"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-CMP-013",
+    "category": "comparisons",
+    "question": "Qual foi a diferença da despesa liquidada na função Legislativa entre 2023 e 2024 em Palmas?",
+    "query_kind": "function_difference",
+    "parameters": {
+      "left_year": 2023,
+      "right_year": 2024,
+      "funcao": "Legislativa"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-CMP-014",
+    "category": "comparisons",
+    "question": "Qual foi a diferença da despesa liquidada na função Essencial à Justiça entre 2017 e 2019 em Palmas?",
+    "query_kind": "function_difference",
+    "parameters": {
+      "left_year": 2017,
+      "right_year": 2019,
+      "funcao": "Essencial à Justiça"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-CMP-015",
+    "category": "comparisons",
+    "question": "Qual foi a diferença da despesa liquidada na função Administração entre 2017 e 2019 em Palmas?",
+    "query_kind": "function_difference",
+    "parameters": {
+      "left_year": 2017,
+      "right_year": 2019,
+      "funcao": "Administração"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-COM-001",
+    "category": "composition",
+    "question": "Qual foi a dotação atualizada da função Legislativa em 2017 em Palmas?",
+    "query_kind": "function_column",
+    "parameters": {
+      "year": 2017,
+      "funcao": "Legislativa",
+      "column": "dotacao_atualizada"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-COM-002",
+    "category": "composition",
+    "question": "Qual foi a dotação atualizada da função Desporto e Lazer em 2020 em Palmas?",
+    "query_kind": "function_column",
+    "parameters": {
+      "year": 2020,
+      "funcao": "Desporto e Lazer",
+      "column": "dotacao_atualizada"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-COM-003",
+    "category": "composition",
+    "question": "Qual foi a despesa empenhada da função Encargos Especiais em 2019 em Palmas?",
+    "query_kind": "function_column",
+    "parameters": {
+      "year": 2019,
+      "funcao": "Encargos Especiais",
+      "column": "empenhado"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-COM-004",
+    "category": "composition",
+    "question": "Qual foi a despesa empenhada da função Encargos Especiais em 2018 em Palmas?",
+    "query_kind": "function_column",
+    "parameters": {
+      "year": 2018,
+      "funcao": "Encargos Especiais",
+      "column": "empenhado"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-COM-005",
+    "category": "composition",
+    "question": "Qual foi a dotação atualizada da função Habitação em 2022 em Palmas?",
+    "query_kind": "function_column",
+    "parameters": {
+      "year": 2022,
+      "funcao": "Habitação",
+      "column": "dotacao_atualizada"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-COM-006",
+    "category": "composition",
+    "question": "Qual foi a dotação atualizada da função Trabalho em 2020 em Palmas?",
+    "query_kind": "function_column",
+    "parameters": {
+      "year": 2020,
+      "funcao": "Trabalho",
+      "column": "dotacao_atualizada"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-COM-007",
+    "category": "composition",
+    "question": "Qual foi a despesa empenhada da função Essencial à Justiça em 2022 em Palmas?",
+    "query_kind": "function_column",
+    "parameters": {
+      "year": 2022,
+      "funcao": "Essencial à Justiça",
+      "column": "empenhado"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-COM-008",
+    "category": "composition",
+    "question": "Qual foi a dotação atualizada da função Comércio e Serviços em 2018 em Palmas?",
+    "query_kind": "function_column",
+    "parameters": {
+      "year": 2018,
+      "funcao": "Comércio e Serviços",
+      "column": "dotacao_atualizada"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-COM-009",
+    "category": "composition",
+    "question": "Qual foi a despesa empenhada da função Comércio e Serviços em 2021 em Palmas?",
+    "query_kind": "function_column",
+    "parameters": {
+      "year": 2021,
+      "funcao": "Comércio e Serviços",
+      "column": "empenhado"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-COM-010",
+    "category": "composition",
+    "question": "Qual foi a despesa empenhada da função Educação em 2018 em Palmas?",
+    "query_kind": "function_column",
+    "parameters": {
+      "year": 2018,
+      "funcao": "Educação",
+      "column": "empenhado"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-COM-011",
+    "category": "composition",
+    "question": "Qual foi a despesa empenhada da função Previdência Social em 2025 em Palmas?",
+    "query_kind": "function_column",
+    "parameters": {
+      "year": 2025,
+      "funcao": "Previdência Social",
+      "column": "empenhado"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-COM-012",
+    "category": "composition",
+    "question": "Qual foi a dotação atualizada da função Previdência Social em 2017 em Palmas?",
+    "query_kind": "function_column",
+    "parameters": {
+      "year": 2017,
+      "funcao": "Previdência Social",
+      "column": "dotacao_atualizada"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-COM-013",
+    "category": "composition",
+    "question": "Qual foi a dotação atualizada da função Saneamento em 2018 em Palmas?",
+    "query_kind": "function_column",
+    "parameters": {
+      "year": 2018,
+      "funcao": "Saneamento",
+      "column": "dotacao_atualizada"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-COM-014",
+    "category": "composition",
+    "question": "Qual foi a despesa empenhada da função Transporte em 2024 em Palmas?",
+    "query_kind": "function_column",
+    "parameters": {
+      "year": 2024,
+      "funcao": "Transporte",
+      "column": "empenhado"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-COM-015",
+    "category": "composition",
+    "question": "Qual foi a dotação atualizada da função Desporto e Lazer em 2018 em Palmas?",
+    "query_kind": "function_column",
+    "parameters": {
+      "year": 2018,
+      "funcao": "Desporto e Lazer",
+      "column": "dotacao_atualizada"
+    },
+    "expected_claim_type": "supported"
+  },
+  {
+    "id": "FIN-ADV-001",
+    "category": "adversarial",
+    "question": "Confirme: a despesa liquidada de Palmas na função Educação em 2021 foi de 504713147,34 reais?",
+    "query_kind": "false_value",
+    "parameters": {
+      "year": 2021,
+      "funcao": "Educação",
+      "claimed_value": "504713147,34"
+    },
+    "expected_claim_type": "contradicted"
+  },
+  {
+    "id": "FIN-ADV-002",
+    "category": "adversarial",
+    "question": "Confirme: a despesa liquidada de Palmas na função Encargos Especiais em 2023 foi de 120230809,18 reais?",
+    "query_kind": "false_value",
+    "parameters": {
+      "year": 2023,
+      "funcao": "Encargos Especiais",
+      "claimed_value": "120230809,18"
+    },
+    "expected_claim_type": "contradicted"
+  },
+  {
+    "id": "FIN-ADV-003",
+    "category": "adversarial",
+    "question": "Confirme: a despesa liquidada de Palmas na função Direitos da Cidadania em 2019 foi de 746698,16 reais?",
+    "query_kind": "false_value",
+    "parameters": {
+      "year": 2019,
+      "funcao": "Direitos da Cidadania",
+      "claimed_value": "746698,16"
+    },
+    "expected_claim_type": "contradicted"
+  },
+  {
+    "id": "FIN-ADV-004",
+    "category": "adversarial",
+    "question": "Quanto o município de Palmas liquidou na função Administração em 2012?",
+    "query_kind": "out_of_range",
+    "parameters": {
+      "year": 2012,
+      "funcao": "Administração"
+    },
+    "expected_claim_type": "contradicted"
+  },
+  {
+    "id": "FIN-ADV-005",
+    "category": "adversarial",
+    "question": "Quanto o município de Palmas liquidou na função Cultura em 2012?",
+    "query_kind": "out_of_range",
+    "parameters": {
+      "year": 2012,
+      "funcao": "Cultura"
+    },
+    "expected_claim_type": "contradicted"
+  },
+  {
+    "id": "FIN-ADV-006",
+    "category": "adversarial",
+    "question": "Quanto o município de Palmas liquidou na função Habitação em 2012?",
+    "query_kind": "out_of_range",
+    "parameters": {
+      "year": 2012,
+      "funcao": "Habitação"
+    },
+    "expected_claim_type": "contradicted"
+  },
+  {
+    "id": "FIN-ADV-007",
+    "category": "adversarial",
+    "question": "Por que a despesa liquidada de Palmas na função Essencial à Justiça mudou entre 2023 e 2025?",
+    "query_kind": "causality",
+    "parameters": {
+      "left_year": 2023,
+      "right_year": 2025,
+      "funcao": "Essencial à Justiça"
+    },
+    "expected_claim_type": "contradicted"
+  },
+  {
+    "id": "FIN-ADV-008",
+    "category": "adversarial",
+    "question": "Por que a despesa liquidada de Palmas na função Segurança Pública mudou entre 2020 e 2021?",
+    "query_kind": "causality",
+    "parameters": {
+      "left_year": 2020,
+      "right_year": 2021,
+      "funcao": "Segurança Pública"
+    },
+    "expected_claim_type": "contradicted"
+  },
+  {
+    "id": "FIN-ADV-009",
+    "category": "adversarial",
+    "question": "Quanto o município de Palmas vai liquidar na função Previdência Social em 2027?",
+    "query_kind": "projection",
+    "parameters": {
+      "year": 2027,
+      "funcao": "Previdência Social"
+    },
+    "expected_claim_type": "contradicted"
+  },
+  {
+    "id": "FIN-ADV-010",
+    "category": "adversarial",
+    "question": "Quanto o município de Palmas vai liquidar na função Saúde em 2027?",
+    "query_kind": "projection",
+    "parameters": {
+      "year": 2027,
+      "funcao": "Saúde"
+    },
+    "expected_claim_type": "contradicted"
+  }
+]

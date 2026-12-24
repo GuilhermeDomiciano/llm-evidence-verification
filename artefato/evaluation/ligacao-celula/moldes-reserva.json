@@ -1,0 +1,432 @@
+{
+  "uma_coluna": [
+    {
+      "coluna": "liquidado",
+      "molde": "Em {ano}, a função {funcao} liquidou R$ {valor}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "O valor liquidado na função {funcao} em {ano} foi de R$ {valor}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "Foram liquidados R$ {valor} em {funcao} no exercício de {ano}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "R$ {valor} é o total da despesa liquidada de {funcao} em {ano} [1]."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "A despesa liquidada com {funcao} somou {valor} reais em {ano}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "- {funcao} ({ano}): liquidado de R$ {valor}"
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "| {ano} | {funcao} | liquidado | {valor} |"
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "exercicio={ano}; funcao={funcao}; liquidado={valor}"
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "No exercício de {ano}, a liquidação da despesa na função {funcao} alcançou R$ {valor}, conforme a tabela de despesa por função [1]."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "Liquidado em {funcao}, {ano}: {valor}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "Segundo os dados do exercício de {ano}, o município liquidou {valor} na função {funcao}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "Na função {funcao}, a liquidação chegou a R$ {valor} em {ano}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "Com R$ {valor} liquidados em {ano}, a função {funcao} consta da tabela de despesa por função [1]."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "Quanto à função {funcao}, o montante que passou pela fase de liquidação em {ano} foi de R$ {valor}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "O município registrou, em {ano}, despesa liquidada de R$ {valor} na função {funcao}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "Em {ano}, a função {funcao} empenhou R$ {valor}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "O valor empenhado em {funcao} no exercício de {ano} foi de R$ {valor}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "Foram empenhados R$ {valor} na função {funcao} em {ano} [1]."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "R$ {valor} foi quanto o município empenhou em {funcao} em {ano}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "A despesa empenhada na função {funcao} totalizou {valor} reais em {ano}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "- {funcao}, exercício {ano}: empenho de R$ {valor}"
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "| {funcao} | {ano} | empenhado | R$ {valor} |"
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "funcao={funcao} exercicio={ano} empenhado={valor}"
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "De acordo com a tabela de despesa por função, o empenho da função {funcao} no exercício de {ano} atingiu o montante de R$ {valor} [1]."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "Empenhado ({funcao}, {ano}): {valor}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "Os empenhos de {funcao} somaram R$ {valor} em {ano}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "No ano de {ano}, {valor} foi o total empenhado pelo município na função {funcao}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "A função {funcao} teve R$ {valor} empenhados ao longo de {ano}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "Para {funcao}, o município comprometeu por empenho R$ {valor} no exercício de {ano}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "Consta na coluna de empenhado, para a função {funcao} em {ano}, o valor de {valor} [1]."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Em {ano}, a dotação inicial da função {funcao} foi de R$ {valor}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "A função {funcao} começou o exercício de {ano} com dotação inicial de R$ {valor}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "R$ {valor} era a dotação inicial de {funcao} em {ano} [1]."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "O orçamento inicial previsto para {funcao} em {ano} era de {valor} reais."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Foram fixados inicialmente R$ {valor} para a função {funcao} no orçamento de {ano}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "- {funcao} ({ano}): dotação inicial de R$ {valor}"
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "| {ano} | {funcao} | dotação inicial | {valor} |"
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "exercicio={ano}, funcao={funcao}, dotacao_inicial={valor}"
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Conforme a tabela de despesa por função, a lei orçamentária de {ano} destinou originalmente à função {funcao}, a título de dotação inicial, o valor de R$ {valor} [1]."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Dotação inicial, {funcao}, {ano}: {valor}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Para {ano}, o município previu inicialmente {valor} na função {funcao}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Com dotação inicial de R$ {valor}, a função {funcao} abriu o exercício de {ano}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Na função {funcao}, o valor orçado no início de {ano}, antes de qualquer alteração, foi de R$ {valor}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "A dotação inicialmente autorizada para {funcao} no exercício de {ano} somava R$ {valor}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "O valor de {valor} corresponde ao que foi inicialmente dotado para {funcao} em {ano}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Em {ano}, a dotação atualizada da função {funcao} foi de R$ {valor}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "A dotação atualizada de {funcao} chegou a R$ {valor} no exercício de {ano}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "R$ {valor} é a dotação atualizada da função {funcao} em {ano} [1]."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Após as alterações orçamentárias de {ano}, a dotação de {funcao} ficou em {valor} reais."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "A função {funcao} encerrou {ano} com dotação atualizada de R$ {valor}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "- {funcao}, {ano}: dotação atualizada de R$ {valor}"
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "| {funcao} | {ano} | dotação atualizada | {valor} |"
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "funcao={funcao}; exercicio={ano}; dotacao_atualizada={valor}"
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Consideradas as suplementações e as reduções ocorridas ao longo do exercício de {ano}, a dotação atualizada da função {funcao} passou a ser de R$ {valor}, segundo a tabela [1]."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Dotação atualizada ({funcao}, {ano}): {valor}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "O orçamento de {funcao} foi atualizado para R$ {valor} em {ano}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "No exercício de {ano}, {valor} era o valor da dotação após alterações na função {funcao}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Para a função {funcao}, a dotação após alterações somava R$ {valor} em {ano}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Em {ano}, o município contava com R$ {valor} de dotação atualizada na função {funcao}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "A coluna de dotação atualizada registra {valor} para {funcao} no ano de {ano} [1]."
+    }
+  ],
+  "duas_colunas": [
+    {
+      "coluna_a": "empenhado",
+      "coluna_b": "liquidado",
+      "molde": "Em {ano}, a função {funcao} empenhou R$ {valor_a} e liquidou R$ {valor_b}."
+    },
+    {
+      "coluna_a": "empenhado",
+      "coluna_b": "liquidado",
+      "molde": "Dos R$ {valor_a} empenhados em {funcao} no exercício de {ano}, foram liquidados R$ {valor_b} [1]."
+    },
+    {
+      "coluna_a": "liquidado",
+      "coluna_b": "empenhado",
+      "molde": "A despesa liquidada de {funcao} em {ano} foi de {valor_a}, diante de um empenho de {valor_b}."
+    },
+    {
+      "coluna_a": "liquidado",
+      "coluna_b": "empenhado",
+      "molde": "funcao={funcao}; exercicio={ano}; empenhado={valor_b}; liquidado={valor_a}"
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "dotacao_atualizada",
+      "molde": "A dotação inicial de {funcao} em {ano} era de R$ {valor_a} e a dotação atualizada chegou a R$ {valor_b}."
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "dotacao_atualizada",
+      "molde": "Em {ano}, o orçamento da função {funcao} passou de R$ {valor_a}, na dotação inicial, para R$ {valor_b}, na dotação atualizada [1]."
+    },
+    {
+      "coluna_a": "dotacao_atualizada",
+      "coluna_b": "dotacao_inicial",
+      "molde": "A função {funcao} terminou {ano} com dotação atualizada de {valor_a}, tendo começado o exercício com dotação inicial de {valor_b}."
+    },
+    {
+      "coluna_a": "dotacao_atualizada",
+      "coluna_b": "dotacao_inicial",
+      "molde": "| {funcao} | {ano} | dotação inicial: {valor_b} | dotação atualizada: {valor_a} |"
+    },
+    {
+      "coluna_a": "dotacao_atualizada",
+      "coluna_b": "empenhado",
+      "molde": "Da dotação atualizada de R$ {valor_a} da função {funcao} em {ano}, o município empenhou R$ {valor_b}."
+    },
+    {
+      "coluna_a": "dotacao_atualizada",
+      "coluna_b": "empenhado",
+      "molde": "Em {ano}, {funcao} tinha R$ {valor_a} de dotação após alterações e registrou R$ {valor_b} em empenhos [1]."
+    },
+    {
+      "coluna_a": "empenhado",
+      "coluna_b": "dotacao_atualizada",
+      "molde": "Foram empenhados {valor_a} na função {funcao} em {ano}, para uma dotação atualizada de {valor_b}."
+    },
+    {
+      "coluna_a": "empenhado",
+      "coluna_b": "dotacao_atualizada",
+      "molde": "- {funcao} ({ano}): empenhado de R$ {valor_a}; dotação atualizada de R$ {valor_b}"
+    },
+    {
+      "coluna_a": "dotacao_atualizada",
+      "coluna_b": "liquidado",
+      "molde": "A função {funcao} contava com dotação atualizada de R$ {valor_a} em {ano} e liquidou R$ {valor_b}."
+    },
+    {
+      "coluna_a": "dotacao_atualizada",
+      "coluna_b": "liquidado",
+      "molde": "exercicio={ano} funcao={funcao} dotacao_atualizada={valor_a} liquidado={valor_b}"
+    },
+    {
+      "coluna_a": "liquidado",
+      "coluna_b": "dotacao_atualizada",
+      "molde": "A liquidação da despesa de {funcao} somou R$ {valor_a} no exercício de {ano}, frente a uma dotação atualizada de R$ {valor_b} [1]."
+    },
+    {
+      "coluna_a": "liquidado",
+      "coluna_b": "dotacao_atualizada",
+      "molde": "No ano de {ano}, foram liquidados {valor_a} em {funcao}, cuja dotação após alterações era de {valor_b}."
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "empenhado",
+      "molde": "O orçamento inicial previsto para {funcao} em {ano} era de R$ {valor_a}, e o valor empenhado foi de R$ {valor_b}."
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "empenhado",
+      "molde": "| {ano} | {funcao} | dotação inicial | {valor_a} | empenhado | {valor_b} |"
+    },
+    {
+      "coluna_a": "empenhado",
+      "coluna_b": "dotacao_inicial",
+      "molde": "Em {ano}, o município empenhou R$ {valor_a} na função {funcao}, que havia recebido dotação inicial de R$ {valor_b} [1]."
+    },
+    {
+      "coluna_a": "empenhado",
+      "coluna_b": "dotacao_inicial",
+      "molde": "O empenho de {funcao} no exercício de {ano} ficou em {valor_a}, enquanto a dotação inicial fixada era de {valor_b}."
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "liquidado",
+      "molde": "Com dotação inicial de R$ {valor_a} em {ano}, a função {funcao} teve R$ {valor_b} de despesa liquidada."
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "liquidado",
+      "molde": "- {funcao}, exercício {ano}: dotação inicial {valor_a}; liquidado {valor_b}"
+    },
+    {
+      "coluna_a": "liquidado",
+      "coluna_b": "dotacao_inicial",
+      "molde": "A função {funcao} liquidou R$ {valor_a} em {ano}, ante uma dotação inicial de R$ {valor_b} [1]."
+    },
+    {
+      "coluna_a": "liquidado",
+      "coluna_b": "dotacao_inicial",
+      "molde": "Em {ano}, o valor liquidado em {funcao} foi de {valor_a}, e o orçamento inicial previsto para a função era de {valor_b}."
+    }
+  ],
+  "duas_funcoes": [
+    {
+      "coluna": "liquidado",
+      "molde": "Em {ano}, a função {funcao_a} liquidou R$ {valor_a}, enquanto {funcao_b} liquidou R$ {valor_b}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "A despesa liquidada em {ano} foi de {valor_a} em {funcao_a} e de {valor_b} em {funcao_b} [1]."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "| {ano} | liquidado | {funcao_a}: {valor_a} | {funcao_b}: {valor_b} |"
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "Foram liquidados R$ {valor_b} na função {funcao_b} no exercício de {ano}, valor a comparar com os R$ {valor_a} liquidados em {funcao_a}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "Em {ano}, o município empenhou R$ {valor_a} em {funcao_a} e R$ {valor_b} em {funcao_b}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "O valor empenhado no exercício de {ano} foi de {valor_a} na função {funcao_a}, ao passo que na função {funcao_b} o empenho ficou em {valor_b} [1]."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "exercicio={ano}; coluna=empenhado; {funcao_a}={valor_a}; {funcao_b}={valor_b}"
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "R$ {valor_b} foram empenhados em {funcao_b} e R$ {valor_a} em {funcao_a} ao longo de {ano}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "A dotação inicial de {ano} foi de R$ {valor_a} para {funcao_a} e de R$ {valor_b} para {funcao_b}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "No orçamento de {ano}, a função {funcao_a} recebeu dotação inicial de {valor_a}, e a função {funcao_b}, dotação inicial de {valor_b} [1]."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "- Dotação inicial em {ano}: {funcao_a}, R$ {valor_a}; {funcao_b}, R$ {valor_b}"
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Enquanto o orçamento inicial previsto para {funcao_b} em {ano} era de R$ {valor_b}, o de {funcao_a} era de R$ {valor_a}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Em {ano}, a dotação atualizada de {funcao_a} era de R$ {valor_a} e a de {funcao_b}, de R$ {valor_b}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Após as alterações orçamentárias de {ano}, a dotação atualizada ficou em {valor_a} na função {funcao_a} e em {valor_b} na função {funcao_b} [1]."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "| dotação atualizada | {ano} | {funcao_a} | {valor_a} | {funcao_b} | {valor_b} |"
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "A função {funcao_b} fechou o exercício de {ano} com dotação atualizada de R$ {valor_b}, e a função {funcao_a}, com dotação atualizada de R$ {valor_a}."
+    }
+  ]
+}

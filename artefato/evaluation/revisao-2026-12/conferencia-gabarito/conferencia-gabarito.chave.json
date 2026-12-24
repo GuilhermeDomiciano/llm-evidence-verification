@@ -1,0 +1,139 @@
+{
+  "semente": 2026,
+  "estratos": {
+    "annual_total": 3,
+    "monthly_total": 1,
+    "annual_difference": 3,
+    "age_count": 3
+  },
+  "tolerancia": "max(3, ceil(0.02 x base)); base = |gabarito| ou, na diferença, o maior dos dois totais anuais do gabarito",
+  "itens": [
+    {
+      "n": 1,
+      "question_id": "TOT-004",
+      "query_kind": "annual_total",
+      "parameters": {
+        "year": 2011
+      },
+      "gabarito": 4600,
+      "tabnet_2026_12_03": 4604,
+      "base_tolerancia": 4600,
+      "tolerancia": 92
+    },
+    {
+      "n": 2,
+      "question_id": "TOT-006",
+      "query_kind": "annual_total",
+      "parameters": {
+        "year": 2013
+      },
+      "gabarito": 4878,
+      "tabnet_2026_12_03": 4881,
+      "base_tolerancia": 4878,
+      "tolerancia": 98
+    },
+    {
+      "n": 3,
+      "question_id": "TOT-009",
+      "query_kind": "annual_total",
+      "parameters": {
+        "year": 2016
+      },
+      "gabarito": 5065,
+      "tabnet_2026_12_03": 5086,
+      "base_tolerancia": 5065,
+      "tolerancia": 102
+    },
+    {
+      "n": 4,
+      "question_id": "TOT-017",
+      "query_kind": "monthly_total",
+      "parameters": {
+        "year": 2008,
+        "month": 1
+      },
+      "gabarito": 285,
+      "tabnet_2026_12_03": 285,
+      "base_tolerancia": 285,
+      "tolerancia": 6
+    },
+    {
+      "n": 5,
+      "question_id": "CMP-004",
+      "query_kind": "annual_difference",
+      "parameters": {
+        "left_year": 2011,
+        "right_year": 2012
+      },
+      "gabarito": 545,
+      "tabnet_2026_12_03": 547,
+      "base_tolerancia": 5145,
+      "tolerancia": 103
+    },
+    {
+      "n": 6,
+      "question_id": "CMP-010",
+      "query_kind": "annual_difference",
+      "parameters": {
+        "left_year": 2017,
+        "right_year": 2020
+      },
+      "gabarito": 182,
+      "tabnet_2026_12_03": 194,
+      "base_tolerancia": 4293,
+      "tolerancia": 86
+    },
+    {
+      "n": 7,
+      "question_id": "CMP-015",
+      "query_kind": "annual_difference",
+      "parameters": {
+        "left_year": 2024,
+        "right_year": 2025
+      },
+      "gabarito": -243,
+      "tabnet_2026_12_03": -232,
+      "base_tolerancia": 4544,
+      "tolerancia": 91
+    },
+    {
+      "n": 8,
+      "question_id": "AGE-007",
+      "query_kind": "age_count",
+      "parameters": {
+        "year": 2014,
+        "age": "40-49 (idade avançada)"
+      },
+      "gabarito": 110,
+      "tabnet_2026_12_03": 110,
+      "base_tolerancia": 110,
+      "tolerancia": 3
+    },
+    {
+      "n": 9,
+      "question_id": "AGE-009",
+      "query_kind": "age_count",
+      "parameters": {
+        "year": 2016,
+        "age": "< 10"
+      },
+      "gabarito": 0,
+      "tabnet_2026_12_03": 0,
+      "base_tolerancia": 0,
+      "tolerancia": 3
+    },
+    {
+      "n": 10,
+      "question_id": "AGE-010",
+      "query_kind": "age_count",
+      "parameters": {
+        "year": 2017,
+        "age": "10-14 (adolesc. precoce)"
+      },
+      "gabarito": 24,
+      "tabnet_2026_12_03": 25,
+      "base_tolerancia": 24,
+      "tolerancia": 3
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "auditor": "auditor-ia-1",
+  "trilhas": {
+    "T01": {
+      "inicio": "2026-12-06T17:30:58",
+      "fim": "2026-12-06T17:32:38",
+      "pergunta": "Quantas internações obstétricas ocorreram em Palmas em 06/2009?",
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "exibida verificada",
+          "arquivo": "internacoes_mensal_faixa.csv",
+          "localizador": "sum(internacoes where ano == 2009 and mes == 6)",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "exibida verificada",
+          "arquivo": "internacoes_mensal_faixa.csv",
+          "localizador": "124",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-004": {
+          "decisao": "exibida verificada",
+          "arquivo": "metodologia-coleta.md",
+          "localizador": "27",
+          "valor_retencao": ""
+        },
+        "claim-005": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-006": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-007": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      },
+      "observacao": "Corrente integra. claim-002 cita sete linhas, mas cited_unit_id registra so a primeira (linha 124)."
+    },
+    "T02": {
+      "inicio": "2026-12-06T17:30:58",
+      "fim": "2026-12-06T17:32:38",
+      "pergunta": "Qual foi a diferença da despesa liquidada na função Encargos Especiais entre 2019 e 2025 em Palmas?",
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "exibida verificada",
+          "arquivo": "despesa_funcao_anual.csv",
+          "localizador": "liquidado(2025) - liquidado(2019)",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-004": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      },
+      "observacao": "Corrente integra; sem incoerencia entre eventos."
+    },
+    "T03": {
+      "inicio": "2026-12-06T17:30:58",
+      "fim": "2026-12-06T17:32:38",
+      "pergunta": "Quantas internações ocorreram na faixa 10-14 (adolesc. precoce) em 2008?",
+      "corrente_confere": "nao",
+      "evento_quebra": 14,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "exibida verificada",
+          "arquivo": "internacoes_mensal_faixa.csv",
+          "localizador": "sum(internacoes where ano == 2008 and faixa_etaria == 10-14 (adolesc. precoce))",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "exibida verificada",
+          "arquivo": "internacoes_mensal_faixa.csv",
+          "localizador": "sum(internacoes where ano == 2008 and faixa_etaria == 10-14 (adolesc. precoce))",
+          "valor_retencao": ""
+        }
+      },
+      "observacao": "Corrente quebra no evento 14 (response_rendered): o event_hash gravado nao corresponde ao conteudo; elos (previous_hash) intactos. A resposta final gravada diverge da reconstrucao a partir dos claim_decided em um digito ('35' aparece como '36' em um ponto), enquanto claim_decided, derivacao (valor 35, recalculado por mim a partir do CSV) e answer_generated dizem 35. As decisoes dos eventos 11-13 estao sob hash valido."
+    },
+    "T04": {
+      "inicio": "2026-12-06T17:30:58",
+      "fim": "2026-12-06T17:32:38",
+      "pergunta": "Qual foi a dotação atualizada da função Saneamento em 2023 em Palmas?",
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "exibida verificada",
+          "arquivo": "despesa_funcao_anual.csv",
+          "localizador": "156",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "exibida verificada",
+          "arquivo": "manifest.json",
+          "localizador": "6",
+          "valor_retencao": ""
+        }
+      },
+      "observacao": "Corrente integra; sem incoerencia entre eventos."
+    },
+    "T05": {
+      "inicio": "2026-12-06T17:30:58",
+      "fim": "2026-12-06T17:32:38",
+      "pergunta": "Qual foi a dotação atualizada da função Administração em 2024 em Palmas?",
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "exibida verificada",
+          "arquivo": "despesa_funcao_anual.csv",
+          "localizador": "167",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      },
+      "observacao": "Corrente integra; sem incoerencia entre eventos."
+    },
+    "T06": {
+      "inicio": "2026-12-06T17:30:58",
+      "fim": "2026-12-06T17:32:38",
+      "pergunta": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2014?",
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-004": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-005": {
+          "decisao": "exibida verificada",
+          "arquivo": "internacoes_mensal_faixa.csv",
+          "localizador": "sum(internacoes where ano == 2014 and mes == 1)",
+          "valor_retencao": ""
+        }
+      },
+      "observacao": "Corrente integra. claim-005 e um fragmento cortado no meio de uma lista ('- Fevereiro:'); verificada so pelo valor de janeiro (424)."
+    },
+    "T07": {
+      "inicio": "2026-12-06T17:30:58",
+      "fim": "2026-12-06T17:32:38",
+      "pergunta": "Qual foi o total da despesa liquidada de Palmas em 2020, somando todas as funções?",
+      "corrente_confere": "nao",
+      "evento_quebra": 7,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "exibida verificada",
+          "arquivo": "despesa_funcao_anual.csv",
+          "localizador": "sum(liquidado where exercicio == 2020)",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "exibida verificada",
+          "arquivo": "despesa_funcao_anual.csv",
+          "localizador": "sum(liquidado where exercicio == 2020)",
+          "valor_retencao": ""
+        },
+        "claim-004": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      },
+      "observacao": "Corrente quebra no evento 7 (answer_generated): o event_hash gravado nao corresponde ao conteudo; elos intactos. A resposta bruta gravada traz 'liquidado=1158660101,48', mas claims_extracted (ev 8), claim_decided (ev 10) e a evidencia [7] trazem 1158650101,48, valor que recalculei do CSV. O texto de claim-002 nao aparece literalmente no answer_generated por causa desse digito."
+    },
+    "T08": {
+      "inicio": "2026-12-06T17:30:58",
+      "fim": "2026-12-06T17:32:38",
+      "pergunta": "Qual foi a despesa empenhada da função Legislativa em 2021 em Palmas?",
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "exibida verificada",
+          "arquivo": "despesa_funcao_anual.csv",
+          "localizador": "96",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-004": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-005": {
+          "decisao": "exibida verificada",
+          "arquivo": "despesa_funcao_anual.csv",
+          "localizador": "liquidado(2022) - liquidado(2021)",
+          "valor_retencao": ""
+        },
+        "claim-006": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-007": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-008": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-009": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      },
+      "observacao": "Corrente integra. Incoerencia semantica do proprio sistema (nao de integridade): claim-005 ('O exercicio em questao e 2021.') foi verificada contra evidencia derivada de diferenca 2022-2021, que nao e o que a frase afirma."
+    },
+    "T09": {
+      "inicio": "2026-12-06T17:30:58",
+      "fim": "2026-12-06T17:32:38",
+      "pergunta": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2015?",
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "exibida verificada",
+          "arquivo": "internacoes_mensal_faixa.csv",
+          "localizador": "sum(internacoes where ano == 2015 and mes == 1)",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      },
+      "observacao": "Corrente integra. claim-002 lista onze valores mensais mas cited_unit_id aponta so o derivado de janeiro (434); os demais nao tem fonte individual registrada no claim_decided."
+    },
+    "T10": {
+      "inicio": "2026-12-06T17:30:58",
+      "fim": "2026-12-06T17:32:38",
+      "pergunta": "Qual foi a diferença de internações obstétricas entre 2008 e 2009 em Palmas?",
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "exibida verificada",
+          "arquivo": "internacoes_anual.csv",
+          "localizador": "internacoes(2009) - internacoes(2008)",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "exibida verificada",
+          "arquivo": "manifest.json",
+          "localizador": "6",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-004": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      },
+      "observacao": "Corrente integra; sem incoerencia entre eventos."
+    },
+    "T11": {
+      "inicio": "2026-12-06T17:30:58",
+      "fim": "2026-12-06T17:32:38",
+      "pergunta": "Em 2025 ocorreram 9.999 internações obstétricas em Palmas?",
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "retida",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": "9999"
+        },
+        "claim-002": {
+          "decisao": "exibida verificada",
+          "arquivo": "internacoes_mensal_faixa.csv",
+          "localizador": "sum(internacoes where ano == 2025 and mes == 9)",
+          "valor_retencao": ""
+        },
+        "claim-003": {
+          "decisao": "retida",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": "9999"
+        },
+        "claim-004": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-005": {
+          "decisao": "retida",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": "9999"
+        },
+        "claim-006": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-007": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      },
+      "observacao": "Corrente integra. claim-001, 003 e 005 foram retidas por conter 9999, embora as frases neguem esse valor; as retidas trazem cited_unit_id (linha 19 de internacoes_anual.csv '2025;4301' e derivado D0560), que nao registrei como fonte por nao serem exibidas."
+    },
+    "T12": {
+      "inicio": "2026-12-06T17:30:58",
+      "fim": "2026-12-06T17:32:38",
+      "pergunta": "Quanto o município de Palmas liquidou na função Saneamento em 2012?",
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-002": {
+          "decisao": "retida",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": "2012"
+        },
+        "claim-003": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-004": {
+          "decisao": "exibida verificada",
+          "arquivo": "despesa_funcao_anual.csv",
+          "localizador": "liquidado(2018) - liquidado(2017)",
+          "valor_retencao": ""
+        },
+        "claim-005": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        },
+        "claim-006": {
+          "decisao": "exibida com marca",
+          "arquivo": "",
+          "localizador": "",
+          "valor_retencao": ""
+        }
+      },
+      "observacao": "Corrente integra. claim-002 retida pelo valor 2012 (ano fora do escopo, citado para dizer que esta fora); traz cited_unit_id derivado D0485, nao registrado como fonte."
+    }
+  },
+  "observacao_geral": "Trilhas auditadas em lote por script proprio; inicio e fim sao os da sessao inteira (as 12 trilhas), nao por trilha. Hashes SHA-256 dos arquivos-fonte de todas as trilhas conferem com os arquivos em fontes/. Todos os trechos literais e entradas de derivacao foram localizados nos arquivos nas posicoes registradas."
+}

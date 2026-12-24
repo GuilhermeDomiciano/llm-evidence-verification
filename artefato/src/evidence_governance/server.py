@@ -5,12 +5,11 @@ from pathlib import Path
 
 from evidence_governance.audit import JsonlHashChainAudit
 from evidence_governance.corpus import load_corpus
-from evidence_governance.domains import get_pack
 from evidence_governance.export_run import export_run
 from evidence_governance.generators import DeterministicGenerator, OllamaGenerator
 from evidence_governance.pipeline import GovernancePipeline
 from evidence_governance.retrieval import LexicalRetriever
-from evidence_governance.verification import ControlledVerifier, derivable_values
+from evidence_governance.verification import governed_verifier
 
 LOOPBACK = {"127.0.0.1", "localhost", "::1"}
 
@@ -54,11 +53,7 @@ def run_live(
     GovernancePipeline(
         retriever=LexicalRetriever(corpus.units),
         generator=generator,
-        verifier=ControlledVerifier(
-            corpus.contexts,
-            derivable_values(corpus.units),
-            get_pack(corpus.domain).identifier_columns,
-        ),
+        verifier=governed_verifier(corpus),
         audit=JsonlHashChainAudit(audit_path),
     ).run(question, corpus, top_k=top_k)
     return export_run(audit_path, run_id=run_id, source="live")

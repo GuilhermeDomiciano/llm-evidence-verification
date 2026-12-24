@@ -25,6 +25,30 @@ def _grouped_amount(raw: str) -> str | None:
     return f"{sign}{re.sub(r'[.,]', '', body[:-3])}.{body[-2:]}"
 
 
+def _not_thousands(raw: str) -> str | None:
+    """Read a dotted token whose dots cannot be thousands separators (D-160).
+
+    "4.8" is what is left of "4.830" when the answer is cut by the token
+    limit; reading the dot as a thousands separator turned it into 48, a value
+    the corpus records. A dot is a thousands separator only when every group
+    after the first has three digits. Otherwise a single dot is a decimal point
+    ("4.8" is 4.8) and anything else ("1.2.3") is kept as written, so it never
+    equals a recorded value. None when the token is regular.
+    """
+    body = raw.strip().lstrip("-").rstrip(".")
+    whole, comma, _ = body.partition(",")
+    groups = whole.split(".")
+    if len(groups) == 1 or not all(group.isdigit() for group in groups):
+        return None
+    if 1 <= len(groups[0]) <= 3 and all(len(group) == 3 for group in groups[1:]):
+        return None
+    if len(groups) == 2 and not comma:
+        fraction = groups[1].rstrip("0")
+        integer = groups[0].lstrip("0") or "0"
+        return f"{integer}.{fraction}" if fraction else integer
+    return body
+
+
 def canonical_number(raw: str) -> str:
     """Normalise a numeric token so equal quantities compare equal.
 
@@ -39,6 +63,10 @@ def canonical_number(raw: str) -> str:
     change to either one.
     """
     grouped = _grouped_amount(raw)
+    if grouped is None:
+        malformed = _not_thousands(raw)
+        if malformed is not None:
+            return malformed
     cleaned = grouped if grouped is not None else raw.replace(".", "").replace(",", ".")
     cleaned = cleaned.rstrip(".")
     if cleaned.startswith("-") and cleaned[1:2].isdigit():

@@ -1,0 +1,4087 @@
+[
+{
+"id": "ctx-despesa-funcao-anual-csv#D0001",
+"formula": "sum(liquidado where exercicio == 2017)",
+"value": "899263918,91"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0002",
+"formula": "sum(liquidado where exercicio == 2018)",
+"value": "961264664,41"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0003",
+"formula": "sum(liquidado where exercicio == 2019)",
+"value": "1023584425,58"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0004",
+"formula": "sum(liquidado where exercicio == 2020)",
+"value": "1158650101,48"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0005",
+"formula": "sum(liquidado where exercicio == 2021)",
+"value": "1288100007,58"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0006",
+"formula": "sum(liquidado where exercicio == 2022)",
+"value": "1646659777,25"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0007",
+"formula": "sum(liquidado where exercicio == 2023)",
+"value": "1936342598,82"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0008",
+"formula": "sum(liquidado where exercicio == 2024)",
+"value": "2126460143,58"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0009",
+"formula": "sum(liquidado where exercicio == 2025)",
+"value": "2206544635,33"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0010",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "-1678169,61"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0011",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "-5963847,19"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0012",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "-3407166,36"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0013",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "-2342036,72"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0014",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "10588362,64"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0015",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "19454898,43"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0016",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "25852584,33"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0017",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "33471594,80"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0018",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "-4285677,58"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0019",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "-1728996,75"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0020",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "-663867,11"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0021",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "12266532,25"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0022",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "21133068,04"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0023",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "27530753,94"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0024",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "35149764,41"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0025",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "2556680,83"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0026",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "3621810,47"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0027",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "16552209,83"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0028",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "25418745,62"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0029",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "31816431,52"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0030",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "39435441,99"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0031",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "1065129,64"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0032",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "13995529"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0033",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "22862064,79"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0034",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "29259750,69"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0035",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "36878761,16"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0036",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "12930399,36"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0037",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "21796935,15"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0038",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "28194621,05"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0039",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "35813631,52"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0040",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "8866535,79"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0041",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "15264221,69"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0042",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "22883232,16"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0043",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "6397685,90"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0044",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "14016696,37"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0045",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "7619010,47"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0046",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "500753,13"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0047",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "-647188,64"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0048",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "2174685,45"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0049",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "-120107,35"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0050",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "1335680,26"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0051",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "4841084,10"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0052",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "16678061,28"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0053",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "4556941,26"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0054",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "-1147941,77"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0055",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "1673932,32"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0056",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "-620860,48"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0057",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "834927,13"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0058",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "4340330,97"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0059",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "16177308,15"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0060",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "4056188,13"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0061",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "2821874,09"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0062",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "527081,29"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0063",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "1982868,90"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0064",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "5488272,74"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0065",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "17325249,92"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0066",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "5204129,90"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0067",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "-2294792,80"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0068",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "-839005,19"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0069",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "2666398,65"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0070",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "14503375,83"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0071",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "2382255,81"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0072",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "1455787,61"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0073",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "4961191,45"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0074",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "16798168,63"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0075",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "4677048,61"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0076",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "3505403,84"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0077",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "15342381,02"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0078",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "3221261"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0079",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "11836977,18"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0080",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "-284142,84"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0081",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "-12121120,02"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0082",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "28904476,33"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0083",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "27084574,96"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0084",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "20161677,18"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0085",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "24199511,91"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0086",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "33204952,70"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0087",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "38559503,85"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0088",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "76107620,59"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0089",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "111993040,84"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0090",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "-1819901,37"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0091",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "-8742799,15"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0092",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "-4704964,42"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0093",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "4300476,37"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0094",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "9655027,52"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0095",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "47203144,26"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0096",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "83088564,51"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0097",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "-6922897,78"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0098",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "-2885063,05"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0099",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "6120377,74"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0100",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "11474928,89"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0101",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "49023045,63"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0102",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "84908465,88"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0103",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "4037834,73"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0104",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "13043275,52"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0105",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "18397826,67"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0106",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "55945943,41"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0107",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "91831363,66"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0108",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "9005440,79"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0109",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "14359991,94"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0110",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "51908108,68"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0111",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "87793528,93"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0112",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "5354551,15"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0113",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "42902667,89"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0114",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "78788088,14"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0115",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "37548116,74"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0116",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "73433536,99"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0117",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "35885420,25"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0118",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "5121051,91"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0119",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "9026524,05"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0120",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "15324741,47"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0121",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "11081231,35"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0122",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "22494269,09"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0123",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "46283653,73"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0124",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "48027214,69"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0125",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "-25981630,13"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0126",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "3905472,14"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0127",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "10203689,56"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0128",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "5960179,44"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0129",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "17373217,18"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0130",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "41162601,82"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0131",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "42906162,78"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0132",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "-31102682,04"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0133",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "6298217,42"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0134",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "2054707,30"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0135",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "13467745,04"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0136",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "37257129,68"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0137",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "39000690,64"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0138",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "-35008154,18"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0139",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "-4243510,12"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0140",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "7169527,62"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0141",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "30958912,26"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0142",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "32702473,22"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0143",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "-41306371,60"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0144",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "11413037,74"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0145",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "35202422,38"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0146",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "36945983,34"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0147",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "-37062861,48"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0148",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "23789384,64"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0149",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "25532945,60"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0150",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "-48475899,22"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0151",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "1743560,96"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0152",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "-72265283,86"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0153",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "-74008844,82"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0154",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "47830,31"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0155",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "5569656,21"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0156",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "7239404,51"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0157",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "14060587,83"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0158",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "17258227,42"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0159",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "21677950,35"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0160",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "25728801,51"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0161",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "26308684,98"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0162",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "5521825,90"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0163",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "7191574,20"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0164",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "14012757,52"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0165",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "17210397,11"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0166",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "21630120,04"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0167",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "25680971,20"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0168",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "26260854,67"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0169",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "1669748,30"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0170",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "8490931,62"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0171",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "11688571,21"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0172",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "16108294,14"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0173",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "20159145,30"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0174",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "20739028,77"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0175",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "6821183,32"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0176",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "10018822,91"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0177",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "14438545,84"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0178",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "18489397"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0179",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "19069280,47"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0180",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "3197639,59"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0181",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "7617362,52"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0182",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "11668213,68"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0183",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "12248097,15"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0184",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "4419722,93"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0185",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "8470574,09"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0186",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "9050457,56"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0187",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "4050851,16"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0188",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "4630734,63"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0189",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "579883,47"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0190",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "6560412,19"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0191",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "16601490,59"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0192",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "14393792,67"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0193",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "24160834,77"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0194",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "41858291,42"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0195",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "59336013,77"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0196",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "79695755,09"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0197",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "105636918,48"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0198",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "10041078,40"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0199",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "7833380,48"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0200",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "17600422,58"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0201",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "35297879,23"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0202",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "52775601,58"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0203",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "73135342,90"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0204",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "99076506,29"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0205",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "-2207697,92"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0206",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "7559344,18"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0207",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "25256800,83"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0208",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "42734523,18"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0209",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "63094264,50"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0210",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "89035427,89"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0211",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "9767042,10"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0212",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "27464498,75"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0213",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "44942221,10"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0214",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "65301962,42"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0215",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "91243125,81"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0216",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "17697456,65"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0217",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "35175179"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0218",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "55534920,32"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0219",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "81476083,71"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0220",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "17477722,35"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0221",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "37837463,67"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0222",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "63778627,06"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0223",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "20359741,32"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0224",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "46300904,71"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0225",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "25941163,39"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0226",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "17600053,48"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0227",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "34729869,57"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0228",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "77084781,82"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0229",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "114911957,70"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0230",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "152060800,02"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0231",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "167790373,19"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0232",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "200857312,26"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0233",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "225619238,32"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0234",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "17129816,09"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0235",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "59484728,34"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0236",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "97311904,22"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0237",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "134460746,54"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0238",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "150190319,71"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0239",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "183257258,78"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0240",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "208019184,84"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0241",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "42354912,25"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0242",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "80182088,13"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0243",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "117330930,45"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0244",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "133060503,62"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0245",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "166127442,69"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0246",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "190889368,75"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0247",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "37827175,88"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0248",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "74976018,20"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0249",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "90705591,37"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0250",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "123772530,44"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0251",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "148534456,50"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0252",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "37148842,32"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0253",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "52878415,49"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0254",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "85945354,56"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0255",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "110707280,62"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0256",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "15729573,17"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0257",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "48796512,24"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0258",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "73558438,30"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0259",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "33066939,07"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0260",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "57828865,13"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0261",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "24761926,06"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0262",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "2545399,43"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0263",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "1441745,20"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0264",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "1863365,15"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0265",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "1641630,14"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0266",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "1542762,36"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0267",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "1035571,18"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0268",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "1835852,41"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0269",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "23368,57"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0270",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "-1103654,23"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0271",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "-682034,28"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0272",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "-903769,29"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0273",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "-1002637,07"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0274",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "-1509828,25"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0275",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "-709547,02"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0276",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "-2522030,86"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0277",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "421619,95"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0278",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "199884,94"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0279",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "101017,16"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0280",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "-406174,02"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0281",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "394107,21"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0282",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "-1418376,63"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0283",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "-221735,01"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0284",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "-320602,79"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0285",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "-827793,97"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0286",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "-27512,74"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0287",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "-1839996,58"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0288",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "-98867,78"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0289",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "-606058,96"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0290",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "194222,27"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0291",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "-1618261,57"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0292",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "-507191,18"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0293",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "293090,05"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0294",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "-1519393,79"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0295",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "800281,23"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0296",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "-1012202,61"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0297",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "-1812483,84"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0298",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "23291886,30"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0299",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "61313908,82"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0300",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "73830989,66"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0301",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "123242077,65"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0302",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "245532819,02"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0303",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "294041032,01"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0304",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "366013379,69"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0305",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "399067689,84"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0306",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "38022022,52"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0307",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "50539103,36"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0308",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "99950191,35"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0309",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "222240932,72"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0310",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "270749145,71"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0311",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "342721493,39"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0312",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "375775803,54"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0313",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "12517080,84"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0314",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "61928168,83"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0315",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "184218910,20"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0316",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "232727123,19"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0317",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "304699470,87"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0318",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "337753781,02"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0319",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "49411087,99"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0320",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "171701829,36"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0321",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "220210042,35"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0322",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "292182390,03"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0323",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "325236700,18"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0324",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "122290741,37"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0325",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "170798954,36"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0326",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "242771302,04"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0327",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "275825612,19"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0328",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "48508212,99"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0329",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "120480560,67"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0330",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "153534870,82"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0331",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "71972347,68"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0332",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "105026657,83"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0333",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "33054310,15"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0334",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "1007793,11"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0335",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "643380,15"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0336",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "3298623,70"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0337",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "-327827,41"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0338",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "6801135,08"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0339",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "11420404,26"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0340",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "12166982,03"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0341",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "11565830,27"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0342",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "-364412,96"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0343",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "2290830,59"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0344",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "-1335620,52"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0345",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "5793341,97"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0346",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "10412611,15"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0347",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "11159188,92"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0348",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "10558037,16"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0349",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "2655243,55"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0350",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "-971207,56"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0351",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "6157754,93"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0352",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "10777024,11"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0353",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "11523601,88"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0354",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "10922450,12"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0355",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "-3626451,11"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0356",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "3502511,38"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0357",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "8121780,56"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0358",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "8868358,33"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0359",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "8267206,57"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0360",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "7128962,49"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0361",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "11748231,67"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0362",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "12494809,44"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0363",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "11893657,68"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0364",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "4619269,18"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0365",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "5365846,95"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0366",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "4764695,19"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0367",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "746577,77"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0368",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "145426,01"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0369",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "-601151,76"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0370",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "1656557,53"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0371",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "-28679,01"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0372",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "-304171,08"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0373",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "-39788,28"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0374",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "1858890,15"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0375",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "3081395,49"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0376",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "3705560,48"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0377",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "5443322,81"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0378",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "-1685236,54"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0379",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "-1960728,61"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0380",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "-1696345,81"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0381",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "202332,62"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0382",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "1424837,96"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0383",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "2049002,95"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0384",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "3786765,28"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0385",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "-275492,07"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0386",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "-11109,27"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0387",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "1887569,16"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0388",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "3110074,50"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0389",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "3734239,49"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0390",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "5472001,82"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0391",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "264382,80"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0392",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "2163061,23"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0393",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "3385566,57"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0394",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "4009731,56"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0395",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "5747493,89"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0396",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "1898678,43"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0397",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "3121183,77"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0398",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "3745348,76"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0399",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "5483111,09"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0400",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "1222505,34"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0401",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "1846670,33"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0402",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "3584432,66"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0403",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "624164,99"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0404",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "2361927,32"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0405",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "1737762,33"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0406",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "-30140672,71"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0407",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "-36217973,07"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0408",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "44012236,29"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0409",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "48435159,42"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0410",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "118683685,26"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0411",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "151776959,98"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0412",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "115763945,65"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0413",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "190709923,06"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0414",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "-6077300,36"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0415",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "74152909"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0416",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "78575832,13"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0417",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "148824357,97"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0418",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "181917632,69"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0419",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "145904618,36"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0420",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "220850595,77"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0421",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "80230209,36"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0422",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "84653132,49"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0423",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "154901658,33"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0424",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "187994933,05"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0425",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "151981918,72"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0426",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "226927896,13"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0427",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "4422923,13"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0428",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "74671448,97"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0429",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "107764723,69"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0430",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "71751709,36"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0431",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "146697686,77"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0432",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "70248525,84"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0433",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "103341800,56"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0434",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "67328786,23"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0435",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "142274763,64"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0436",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "33093274,72"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0437",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "-2919739,61"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0438",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "72026237,80"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0439",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "-36013014,33"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0440",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "38932963,08"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0441",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "74945977,41"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0442",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "-4556497,46"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0443",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "-4298596,25"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0444",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "-4674570,76"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0445",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "-867751,93"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0446",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "27608881,85"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0447",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "-3270425"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0448",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "-2662333,37"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0449",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "-4306094,38"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0450",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "257901,21"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0451",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "-118073,30"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0452",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "3688745,53"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0453",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "32165379,31"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0454",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "1286072,46"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0455",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "1894164,09"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0456",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "250403,08"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0457",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "-375974,51"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0458",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "3430844,32"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0459",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "31907478,10"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0460",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "1028171,25"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0461",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "1636262,88"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0462",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "-7498,13"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0463",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "3806818,83"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0464",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "32283452,61"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0465",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "1404145,76"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0466",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "2012237,39"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0467",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "368476,38"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0468",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "28476633,78"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0469",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "-2402673,07"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0470",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "-1794581,44"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0471",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "-3438342,45"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0472",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "-30879306,85"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0473",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "-30271215,22"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0474",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "-31914976,23"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0475",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "608091,63"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0476",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "-1035669,38"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0477",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "-1643761,01"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0478",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "-5225460,91"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0479",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "3885952,91"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0480",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "3962152,85"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0481",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "3959752,11"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0482",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "10275289,92"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0483",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "23892259,01"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0484",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "17290189,83"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0485",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "28356324,69"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0486",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "9111413,82"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0487",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "9187613,76"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0488",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "9185213,02"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0489",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "15500750,83"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0490",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "29117719,92"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0491",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "22515650,74"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0492",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "33581785,60"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0493",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "76199,94"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0494",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "73799,20"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0495",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "6389337,01"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0496",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "20006306,10"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0497",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "13404236,92"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0498",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "24470371,78"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0499",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "-2400,74"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0500",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "6313137,07"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0501",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "19930106,16"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0502",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "13328036,98"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0503",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "24394171,84"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0504",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "6315537,81"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0505",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "19932506,90"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0506",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "13330437,72"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0507",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "24396572,58"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0508",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "13616969,09"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0509",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "7014899,91"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0510",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "18081034,77"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0511",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "-6602069,18"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0512",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "4464065,68"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0513",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "11066134,86"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0514",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "265586,51"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0515",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "649595,66"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0516",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "1775583,24"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0517",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "1043969,73"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0518",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "2626977,47"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0519",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "4784393,57"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0520",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "5444245,66"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0521",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "10007022,21"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0522",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "384009,15"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0523",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "1509996,73"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0524",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "778383,22"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0525",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "2361390,96"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0526",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "4518807,06"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0527",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "5178659,15"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0528",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "9741435,70"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0529",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "1125987,58"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0530",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "394374,07"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0531",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "1977381,81"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0532",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "4134797,91"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0533",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "4794650"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0534",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "9357426,55"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0535",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "-731613,51"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0536",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "851394,23"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0537",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "3008810,33"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0538",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "3668662,42"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0539",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "8231438,97"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0540",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "1583007,74"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0541",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "3740423,84"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0542",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "4400275,93"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0543",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "8963052,48"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0544",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "2157416,10"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0545",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "2817268,19"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0546",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "7380044,74"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0547",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "659852,09"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0548",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "5222628,64"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0549",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "4562776,55"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0550",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "90977,83"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0551",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "199572,74"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0552",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "213158,47"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0553",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "108594,91"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0554",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "122180,64"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0555",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "13585,73"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0556",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "-395040,30"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0557",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "1116304,34"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0558",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "2783207,92"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0559",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "6594873,97"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0560",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "10255188,34"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0561",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "17634424,66"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0562",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "17617071,48"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0563",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "2618782,40"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0564",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "1511344,64"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0565",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "3178248,22"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0566",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "6989914,27"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0567",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "10650228,64"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0568",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "18029464,96"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0569",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "18012111,78"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0570",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "3013822,70"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0571",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "1666903,58"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0572",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "5478569,63"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0573",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "9138884"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0574",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "16518120,32"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0575",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "16500767,14"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0576",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "1502478,06"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0577",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "3811666,05"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0578",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "7471980,42"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0579",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "14851216,74"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0580",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "14833863,56"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0581",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "-164425,52"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0582",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "3660314,37"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0583",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "11039550,69"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0584",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "11022197,51"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0585",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "-3976091,57"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0586",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "7379236,32"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0587",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "7361883,14"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0588",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "-7636405,94"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0589",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "-17353,18"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0590",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "-15015642,26"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0591",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "-14998289,08"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0592",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "-3524869,15"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0593",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "-1231258,59"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0594",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "-4246396,09"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0595",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "-4476957,13"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0596",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "4469735,02"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0597",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "27365645,16"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0598",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "15192931,48"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0599",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "10988489,81"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0600",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "2293610,56"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0601",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "-721526,94"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0602",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "-952087,98"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0603",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "7994604,17"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0604",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "30890514,31"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0605",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "18717800,63"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0606",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "14513358,96"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0607",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "-3015137,50"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0608",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "-3245698,54"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0609",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "5700993,61"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0610",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "28596903,75"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0611",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "16424190,07"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0612",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "12219748,40"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0613",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "-230561,04"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0614",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "8716131,11"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0615",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "31612041,25"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0616",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "19439327,57"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0617",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "15234885,90"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0618",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "8946692,15"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0619",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "31842602,29"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0620",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "19669888,61"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0621",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "15465446,94"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0622",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "22895910,14"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0623",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "10723196,46"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0624",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "6518754,79"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0625",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "-12172713,68"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0626",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "-16377155,35"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0627",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "-4204441,67"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0628",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "-2941688,99"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0629",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "-6348542,94"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0630",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "-9098580,88"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0631",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "-4442344,83"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0632",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "-2582500,18"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0633",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "15501639,59"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0634",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "23608134,64"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0635",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "2957822,66"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0636",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "-3406853,95"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0637",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "-6156891,89"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0638",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "-1500655,84"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0639",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "359188,81"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0640",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "18443328,58"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0641",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "26549823,63"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0642",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "5899511,65"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0643",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "-2750037,94"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0644",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "1906198,11"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0645",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "3766042,76"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0646",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "21850182,53"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0647",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "29956677,58"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0648",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "9306365,60"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0649",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "4656236,05"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0650",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "6516080,70"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0651",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "24600220,47"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0652",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "32706715,52"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0653",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "12056403,54"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0654",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "1859844,65"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0655",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "19943984,42"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0656",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "28050479,47"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0657",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "7400167,49"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0658",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "18084139,77"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0659",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "26190634,82"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0660",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "5540322,84"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0661",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "8106495,05"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0662",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "-12543816,93"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0663",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "-20650311,98"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0664",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "-12930817,83"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0665",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "-12925097,83"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0666",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "-4685694,51"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0667",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "-1551149,69"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0668",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "-5569334,69"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0669",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "62508254,43"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0670",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "92103642,47"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0671",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "86054287,03"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0672",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "5720"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0673",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "8245123,32"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0674",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "11379668,14"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0675",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "7361483,14"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0676",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "75439072,26"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0677",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "105034460,30"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0678",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "98985104,86"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0679",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "8239403,32"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0680",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "11373948,14"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0681",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "7355763,14"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0682",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "75433352,26"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0683",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "105028740,30"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0684",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "98979384,86"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0685",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "3134544,82"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0686",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "-883640,18"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0687",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "67193948,94"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0688",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "96789336,98"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0689",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "90739981,54"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0690",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "-4018185"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0691",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "64059404,12"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0692",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "93654792,16"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0693",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "87605436,72"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0694",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "68077589,12"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0695",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "97672977,16"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0696",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "91623621,72"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0697",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "29595388,04"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0698",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "23546032,60"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0699",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "-6049355,44"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0700",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "-1061633,09"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0701",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "-688347,46"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0702",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "213207,27"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0703",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "3818920,80"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0704",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "3552642,92"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0705",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "10374827,17"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0706",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "9591872,21"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0707",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "4016801,86"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0708",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "373285,63"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0709",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "1274840,36"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0710",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "4880553,89"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0711",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "4614276,01"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0712",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "11436460,26"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0713",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "10653505,30"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0714",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "5078434,95"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0715",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "901554,73"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0716",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "4507268,26"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0717",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "4240990,38"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0718",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "11063174,63"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0719",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "10280219,67"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0720",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "4705149,32"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0721",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "3605713,53"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0722",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "3339435,65"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0723",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "10161619,90"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0724",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "9378664,94"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0725",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "3803594,59"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0726",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "-266277,88"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0727",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "6555906,37"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0728",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "5772951,41"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0729",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "197881,06"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0730",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "6822184,25"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0731",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "6039229,29"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0732",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "464158,94"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0733",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "-782954,96"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0734",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "-6358025,31"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0735",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "-5575070,35"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0736",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "36953795,32"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0737",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "30516057,36"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0738",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "8459272,57"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0739",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "25590386,16"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0740",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "43539102,27"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0741",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "58988820,98"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0742",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "76577400,26"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0743",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "78172357,04"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0744",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "-6437737,96"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0745",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "-28494522,75"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0746",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "-11363409,16"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0747",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "6585306,95"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0748",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "22035025,66"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0749",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "39623604,94"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0750",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "41218561,72"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0751",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "-22056784,79"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0752",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "-4925671,20"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0753",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "13023044,91"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0754",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "28472763,62"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0755",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "46061342,90"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0756",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "47656299,68"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0757",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "17131113,59"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0758",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "35079829,70"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0759",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "50529548,41"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0760",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "68118127,69"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0761",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "69713084,47"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0762",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "17948716,11"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0763",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "33398434,82"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0764",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "50987014,10"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0765",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "52581970,88"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0766",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "15449718,71"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0767",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "33038297,99"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0768",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "34633254,77"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0769",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "17588579,28"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0770",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "19183536,06"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0771",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "1594956,78"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0772",
+"formula": "liquidado(2018) - liquidado(2017)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0773",
+"formula": "liquidado(2019) - liquidado(2017)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0774",
+"formula": "liquidado(2020) - liquidado(2017)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0775",
+"formula": "liquidado(2021) - liquidado(2017)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0776",
+"formula": "liquidado(2022) - liquidado(2017)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0777",
+"formula": "liquidado(2023) - liquidado(2017)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0778",
+"formula": "liquidado(2024) - liquidado(2017)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0779",
+"formula": "liquidado(2025) - liquidado(2017)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0780",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0781",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0782",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0783",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0784",
+"formula": "liquidado(2023) - liquidado(2018)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0785",
+"formula": "liquidado(2024) - liquidado(2018)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0786",
+"formula": "liquidado(2025) - liquidado(2018)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0787",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0788",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0789",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0790",
+"formula": "liquidado(2023) - liquidado(2019)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0791",
+"formula": "liquidado(2024) - liquidado(2019)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0792",
+"formula": "liquidado(2025) - liquidado(2019)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0793",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0794",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0795",
+"formula": "liquidado(2023) - liquidado(2020)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0796",
+"formula": "liquidado(2024) - liquidado(2020)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0797",
+"formula": "liquidado(2025) - liquidado(2020)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0798",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0799",
+"formula": "liquidado(2023) - liquidado(2021)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0800",
+"formula": "liquidado(2024) - liquidado(2021)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0801",
+"formula": "liquidado(2025) - liquidado(2021)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0802",
+"formula": "liquidado(2023) - liquidado(2022)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0803",
+"formula": "liquidado(2024) - liquidado(2022)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0804",
+"formula": "liquidado(2025) - liquidado(2022)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0805",
+"formula": "liquidado(2024) - liquidado(2023)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0806",
+"formula": "liquidado(2025) - liquidado(2023)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0807",
+"formula": "liquidado(2025) - liquidado(2024)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0808",
+"formula": "liquidado(2019) - liquidado(2018)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0809",
+"formula": "liquidado(2020) - liquidado(2018)",
+"value": "9025467,76"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0810",
+"formula": "liquidado(2021) - liquidado(2018)",
+"value": "50000"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0811",
+"formula": "liquidado(2022) - liquidado(2018)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0812",
+"formula": "liquidado(2020) - liquidado(2019)",
+"value": "9025467,76"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0813",
+"formula": "liquidado(2021) - liquidado(2019)",
+"value": "50000"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0814",
+"formula": "liquidado(2022) - liquidado(2019)",
+"value": "0"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0815",
+"formula": "liquidado(2021) - liquidado(2020)",
+"value": "-8975467,76"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0816",
+"formula": "liquidado(2022) - liquidado(2020)",
+"value": "-9025467,76"
+},
+{
+"id": "ctx-despesa-funcao-anual-csv#D0817",
+"formula": "liquidado(2022) - liquidado(2021)",
+"value": "-50000"
+}
+]

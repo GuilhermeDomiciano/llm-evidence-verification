@@ -1,0 +1,109 @@
+{
+  "conjunto": "ajuste",
+  "semente": 20261206,
+  "casos": 1000,
+  "verificadas": {
+    "sem ligação": {
+      "uma_coluna": {
+        "certa": [
+          300,
+          300
+        ],
+        "trocada": [
+          300,
+          300
+        ]
+      },
+      "duas_colunas": {
+        "certa": [
+          120,
+          120
+        ],
+        "trocada": [
+          120,
+          120
+        ]
+      },
+      "duas_funcoes": {
+        "certa": [
+          80,
+          80
+        ],
+        "trocada": [
+          80,
+          80
+        ]
+      }
+    },
+    "com ligação": {
+      "uma_coluna": {
+        "certa": [
+          300,
+          300
+        ],
+        "trocada": [
+          6,
+          300
+        ]
+      },
+      "duas_colunas": {
+        "certa": [
+          120,
+          120
+        ],
+        "trocada": [
+          0,
+          120
+        ]
+      },
+      "duas_funcoes": {
+        "certa": [
+          80,
+          80
+        ],
+        "trocada": [
+          0,
+          80
+        ]
+      }
+    }
+  },
+  "erros_com_ligacao": [
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Após as alterações orçamentárias de 2022, a dotação de Habitação ficou em 9.039.040 reais."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "O orçamento de Essencial à Justiça foi atualizado para R$ 11.615.271,60 em 2020."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "O orçamento de Segurança Pública foi atualizado para R$ 37.062.861,48 em 2021."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "O orçamento de Saúde foi atualizado para R$ 391315986 em 2024."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "O orçamento de Educação foi atualizado para R$ 611175059,22 em 2024."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "O orçamento de Previdência Social foi atualizado para R$ 110.151.834,70 em 2024."
+    }
+  ]
+}

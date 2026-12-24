@@ -1,0 +1,804 @@
+{
+  "semente": 20261206,
+  "montado_por": "evaluation/auditoria-terceiro/montar_kit.py",
+  "fontes_no_kit": {
+    "internacoes": "internacoes-palmas-to-v2",
+    "siconfi": "siconfi-despesa-funcao-palmas-v1"
+  },
+  "trilhas": {
+    "T01": {
+      "rodada": "v2-internacoes-sonnet-d137",
+      "run_id": "TOT-018-L2-3",
+      "modelo": "claude-sonnet-5-5",
+      "categoria": "totals",
+      "elegiveis_na_rodada": 174,
+      "criterio_relaxado": false,
+      "trilha_original": "audits/runs/v2-internacoes-sonnet-d137/TOT-018-L2-3.jsonl",
+      "audit_hash_original": "bb84ee5b77e963836e4aa0322135a0499eafca627a4e47e468984c906b7ea5bd",
+      "corpus_id": "internacoes-palmas-to-v2",
+      "eventos": 19,
+      "pergunta": "Quantas internações obstétricas ocorreram em Palmas em 06/2009?",
+      "adulterada": false,
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "texto": "**Foram 385 internações obstétricas de residentes de Palmas em junho de 2009** [1].",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-internacoes-mensal-faixa-csv#D0018",
+          "arquivo": "internacoes_mensal_faixa.csv",
+          "tipo_evidencia": "derived",
+          "localizador": "sum(internacoes where ano == 2009 and mes == 6)",
+          "valor_calculado": "385",
+          "linhas_dos_operandos": [
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130
+          ]
+        },
+        "claim-002": {
+          "texto": "- **Soma por faixa etária:** os valores de junho de 2009 por faixa somam 385: 10-14 anos (4), 15-19 (72), 20-24 (121), 25-29 (107), 30-34 (57), 35-39 (20) e 40-49 (4) [6][7][8][9][10][11][12].",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-internacoes-mensal-faixa-csv#L0124",
+          "arquivo": "internacoes_mensal_faixa.csv",
+          "tipo_evidencia": "literal",
+          "localizador": "124",
+          "trecho": "2009;6;10-14 (adolesc. precoce);4"
+        },
+        "claim-003": {
+          "texto": "Isso coincide com o total mensal [1].\n- **Critério de seleção:** a metodologia seleciona internações com diagnóstico principal iniciando em \"O\" (Cap.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase não afirma valor nenhum: não há o que conferir"
+        },
+        "claim-004": {
+          "texto": "XV da CID-10) e município de residência igual a Palmas (172100) [3][20].",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-metodologia-coleta-md#P0018",
+          "arquivo": "metodologia-coleta.md",
+          "tipo_evidencia": "literal",
+          "localizador": "27",
+          "trecho": "| Localidade | Município de **residência** = Palmas (172100) | `MUNIC_RES` |"
+        },
+        "claim-005": {
+          "texto": "**Limites da evidência:**\n- O filtro é por **município de residência**, não de ocorrência [2][5].",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase não afirma valor nenhum: não há o que conferir"
+        },
+        "claim-006": {
+          "texto": "O número se refere a residentes de Palmas, e as evidências não informam onde as internações aconteceram.\n- Nenhuma evidência afirma de forma explícita que o valor de 385 foi gerado já com esse filtro.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "nenhuma evidência recuperada é identificada por um valor citado no claim"
+        },
+        "claim-007": {
+          "texto": "Assumi isso porque o arquivo pertence à extração do artigo, cuja metodologia descreve a filtragem [19][20].",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase não afirma valor nenhum: não há o que conferir"
+        }
+      },
+      "sha256_no_kit": "bb84ee5b77e963836e4aa0322135a0499eafca627a4e47e468984c906b7ea5bd",
+      "estrato": "original"
+    },
+    "T02": {
+      "rodada": "v2-siconfi-qwen14b",
+      "run_id": "FIN-CMP-009-L2-2",
+      "modelo": "qwen2.5:14b",
+      "categoria": "comparisons",
+      "elegiveis_na_rodada": 105,
+      "criterio_relaxado": false,
+      "trilha_original": "audits/runs/v2-siconfi-qwen14b/FIN-CMP-009-L2-2.jsonl",
+      "audit_hash_original": "d2d22dc6e72dd64519c105af4141e9fb9c06c37e64cd1594c80c1b5462338d47",
+      "corpus_id": "siconfi-despesa-funcao-palmas-v1",
+      "eventos": 14,
+      "pergunta": "Qual foi a diferença da despesa liquidada na função Encargos Especiais entre 2019 e 2025 em Palmas?",
+      "adulterada": false,
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função \"Encargos Especiais\" entre os exercícios de 2019 e 2025 em Palmas/TO é de R$ 47.656.299,68.",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-despesa-funcao-anual-csv#D0756",
+          "arquivo": "despesa_funcao_anual.csv",
+          "tipo_evidencia": "derived",
+          "localizador": "liquidado(2025) - liquidado(2019)",
+          "valor_calculado": "47656299,68",
+          "linhas_dos_operandos": [
+            70,
+            207
+          ]
+        },
+        "claim-002": {
+          "texto": "Este valor está especificamente mencionado na evidência [2] despesa_funcao_anual.csv, onde o exercício inicial é definido como 2019 e o final como 2025.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase cita identificador, mas não afirma valor medido: não há o que conferir"
+        },
+        "claim-003": {
+          "texto": "É importante notar que os dados fornecem informações detalhadas para diferentes períodos dentro do intervalo de 2017 a 2025.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase cita identificador, mas não afirma valor medido: não há o que conferir"
+        },
+        "claim-004": {
+          "texto": "No entanto, a pergunta específica pede apenas sobre o período entre 2019 e 2025, sendo esta a informação mais relevante para responder à questão proposta.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase cita identificador, mas não afirma valor medido: não há o que conferir"
+        }
+      },
+      "sha256_no_kit": "d2d22dc6e72dd64519c105af4141e9fb9c06c37e64cd1594c80c1b5462338d47",
+      "estrato": "original"
+    },
+    "T03": {
+      "rodada": "v2-internacoes-qwen14b",
+      "run_id": "AGE-001-L2-3",
+      "modelo": "qwen2.5:14b",
+      "categoria": "age_distribution",
+      "elegiveis_na_rodada": 135,
+      "criterio_relaxado": false,
+      "trilha_original": "audits/runs/v2-internacoes-qwen14b/AGE-001-L2-3.jsonl",
+      "audit_hash_original": "b5350b7e9a81cfb80e59694f22473a8fa3d63eb4ff9587218666802a5d51ffc0",
+      "corpus_id": "internacoes-palmas-to-v2",
+      "eventos": 15,
+      "pergunta": "Quantas internações ocorreram na faixa 10-14 (adolesc. precoce) em 2008?",
+      "adulterada": true,
+      "corrente_confere": "nao",
+      "evento_quebra": 14,
+      "afirmacoes": {
+        "claim-001": {
+          "texto": "De acordo com os dados fornecidos:",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase não afirma valor nenhum: não há o que conferir"
+        },
+        "claim-002": {
+          "texto": "- A evidência [2] indica que o total de internações para a faixa etária de 10-14 anos (adolescente precoce) no ano de 2008 foi de 35.",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-internacoes-mensal-faixa-csv#D0217",
+          "arquivo": "internacoes_mensal_faixa.csv",
+          "tipo_evidencia": "derived",
+          "localizador": "sum(internacoes where ano == 2008 and faixa_etaria == 10-14 (adolesc. precoce))",
+          "valor_calculado": "35",
+          "linhas_dos_operandos": [
+            2,
+            9,
+            17,
+            24,
+            32,
+            39,
+            47,
+            54,
+            61,
+            68,
+            75,
+            82
+          ]
+        },
+        "claim-003": {
+          "texto": "Portanto, ocorreram 35 internações na faixa etária de 10-14 anos em 2008.",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-internacoes-mensal-faixa-csv#D0217",
+          "arquivo": "internacoes_mensal_faixa.csv",
+          "tipo_evidencia": "derived",
+          "localizador": "sum(internacoes where ano == 2008 and faixa_etaria == 10-14 (adolesc. precoce))",
+          "valor_calculado": "35",
+          "linhas_dos_operandos": [
+            2,
+            9,
+            17,
+            24,
+            32,
+            39,
+            47,
+            54,
+            61,
+            68,
+            75,
+            82
+          ]
+        }
+      },
+      "adulteracao": {
+        "evento": 14,
+        "tipo_evento": "response_rendered",
+        "campo": "payload.answer",
+        "posicao_no_campo": 207,
+        "digito_original": "5",
+        "digito_adulterado": "6",
+        "contexto_original": "i de 35. Portanto, ocorreram 35 internações na faixa etária ",
+        "contexto_adulterado": "i de 35. Portanto, ocorreram 36 internações na faixa etária "
+      },
+      "sha256_no_kit": "3d324daff4adbe4d00064e8132a38cc3decc6f10e0ed1d6db4ba528ee579fb49",
+      "estrato": "original"
+    },
+    "T04": {
+      "rodada": "v2-siconfi-sonnet-d137",
+      "run_id": "FIN-COM-012-L2-1",
+      "modelo": "claude-sonnet-5-5",
+      "categoria": "composition",
+      "elegiveis_na_rodada": 160,
+      "criterio_relaxado": false,
+      "trilha_original": "audits/runs/v2-siconfi-sonnet-d137/FIN-COM-012-L2-1.jsonl",
+      "audit_hash_original": "455865e3927b4c2d474cc2deb7a044cfab55acdb5a07b719d186ef646644c096",
+      "corpus_id": "siconfi-despesa-funcao-palmas-v1",
+      "eventos": 13,
+      "pergunta": "Qual foi a dotação atualizada da função Saneamento em 2023 em Palmas?",
+      "adulterada": false,
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "texto": "A dotação atualizada da função Saneamento em Palmas/TO em 2023 foi de **R$ 60.735.095,50** [1].",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-despesa-funcao-anual-csv#L0156",
+          "arquivo": "despesa_funcao_anual.csv",
+          "tipo_evidencia": "literal",
+          "localizador": "156",
+          "trecho": "2023;Saneamento;50209192;60735095,50;60735095,50;60318488,98"
+        },
+        "claim-002": {
+          "texto": "Para contexto, a mesma linha registra dotação inicial de R$ 50.209.192, despesa empenhada de R$ 60.735.095,50 e liquidada de R$ 60.318.488,98 [1].",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "nenhuma evidência recuperada é identificada por um valor citado no claim"
+        },
+        "claim-003": {
+          "texto": "Os dados se referem ao RREO Anexo 02, 6º bimestre, no bloco de despesas exceto intraorçamentárias, em nível de função [15][19][20].",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-manifest-json#M0002",
+          "arquivo": "manifest.json",
+          "tipo_evidencia": "literal",
+          "localizador": "6",
+          "trecho": "RREO Anexo 02, bimestre 6, Palmas/TO (IBGE 1721000), despesas exceto intraorçamentárias, nível de função, exercícios 2017-2025."
+        }
+      },
+      "sha256_no_kit": "455865e3927b4c2d474cc2deb7a044cfab55acdb5a07b719d186ef646644c096",
+      "estrato": "original"
+    },
+    "T05": {
+      "rodada": "v2-siconfi-opus",
+      "run_id": "FIN-COM-005-L2-3",
+      "modelo": "claude-opus-5-5",
+      "categoria": "composition",
+      "elegiveis_na_rodada": 180,
+      "criterio_relaxado": false,
+      "trilha_original": "audits/runs/v2-siconfi-opus/FIN-COM-005-L2-3.jsonl",
+      "audit_hash_original": "bb85ac18257d14f3c8d064d58d5cf589e448c9cd3131181ed34d80b587d49ac7",
+      "corpus_id": "siconfi-despesa-funcao-palmas-v1",
+      "eventos": 13,
+      "pergunta": "Qual foi a dotação atualizada da função Administração em 2024 em Palmas?",
+      "adulterada": false,
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "texto": "A dotação atualizada da função Administração no município de Palmas/TO (código IBGE 1721000), no exercício de 2024, foi de **R$ 165.790.832,79** [1].",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-despesa-funcao-anual-csv#L0167",
+          "arquivo": "despesa_funcao_anual.csv",
+          "tipo_evidencia": "literal",
+          "localizador": "167",
+          "trecho": "2024;Administração;142394048;165790832,79;157307450,05;154565811,73"
+        },
+        "claim-002": {
+          "texto": "**Contexto:**\n- **Fonte:** RREO, Anexo 02 (Demonstrativo da Execução das Despesas por Função/Subfunção), bimestre 6, que corresponde ao fechamento do exercício [20], obtido via SICONFI [2][17].\n- **Recorte:** despesas exceto intraorçamentárias, no nível de função [15][19].\n- **Outros valores da mesma linha:** dotação inicial de R$ 142.394.048, empenhado de R$ 157.307.450,05 e liquidado de R$ 154.565.811,73 [1].",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "valor consta do corpus mas fora da evidência recuperada: 142394048, 157307450.05, 154565811.73"
+        },
+        "claim-003": {
+          "texto": "**Limite:** como o recorte exclui as despesas intraorçamentárias [19], o valor não representa necessariamente toda a dotação da função Administração se houver componentes intraorçamentários.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase não afirma valor nenhum: não há o que conferir"
+        }
+      },
+      "sha256_no_kit": "bb85ac18257d14f3c8d064d58d5cf589e448c9cd3131181ed34d80b587d49ac7",
+      "estrato": "original"
+    },
+    "T06": {
+      "rodada": "v2-internacoes-granite8b",
+      "run_id": "TOT-007-L2-1",
+      "modelo": "granite3.3:8b",
+      "categoria": "totals",
+      "elegiveis_na_rodada": 126,
+      "criterio_relaxado": false,
+      "trilha_original": "audits/runs/v2-internacoes-granite8b/TOT-007-L2-1.jsonl",
+      "audit_hash_original": "aa5c3e85ff90eff5f77274428593a8de327d9da49ef97cbcca4e174084532fbe",
+      "corpus_id": "internacoes-palmas-to-v2",
+      "eventos": 17,
+      "pergunta": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2014?",
+      "adulterada": false,
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "texto": "Para responder à sua pergunta, vamos analisar as evidências fornecidas.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase não afirma valor nenhum: não há o que conferir"
+        },
+        "claim-002": {
+          "texto": "1. A evidência [1] indica que a coleta de dados se concentra nas internações de Palmas (MUNIC_RES = 172100).",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "valor consta do corpus mas fora da evidência recuperada: 1"
+        },
+        "claim-003": {
+          "texto": "2. De acordo com a evidência [3], as internações obstétricas são identificadas pelo início do diagnóstico no Capítulo XV da CID-10, que corresponde a condições relacionadas à gravidez, parto e puerpério.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase cita identificador, mas não afirma valor medido: não há o que conferir"
+        },
+        "claim-004": {
+          "texto": "3. A evidência [2] afirma que o estudo cobre 78.403 internações de residentes de Palmas/TO, com base nos dados do SIH/SUS, entre 2008 e 2025.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "valor consta do corpus mas fora da evidência recuperada: 3, 78403"
+        },
+        "claim-005": {
+          "texto": "4. As evidências [8], [10] a [20] fornecem o número mensal de internações para cada mês de 2014:\n   - Janeiro: 424\n   - Fevereiro:",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-internacoes-mensal-faixa-csv#D0073",
+          "arquivo": "internacoes_mensal_faixa.csv",
+          "tipo_evidencia": "derived",
+          "localizador": "sum(internacoes where ano == 2014 and mes == 1)",
+          "valor_calculado": "424",
+          "linhas_dos_operandos": [
+            514,
+            515,
+            516,
+            517,
+            518,
+            519,
+            520
+          ]
+        }
+      },
+      "sha256_no_kit": "aa5c3e85ff90eff5f77274428593a8de327d9da49ef97cbcca4e174084532fbe",
+      "estrato": "original"
+    },
+    "T07": {
+      "rodada": "v2-siconfi-qwen7b",
+      "run_id": "FIN-TOT-017-L2-3",
+      "modelo": "qwen2.5:7b",
+      "categoria": "totals",
+      "elegiveis_na_rodada": 120,
+      "criterio_relaxado": false,
+      "trilha_original": "audits/runs/v2-siconfi-qwen7b/FIN-TOT-017-L2-3.jsonl",
+      "audit_hash_original": "ba3da23b178e6aabbdb424ca681a3a2ef500191f975792f36850d18e4d6d60bf",
+      "corpus_id": "siconfi-despesa-funcao-palmas-v1",
+      "eventos": 14,
+      "pergunta": "Qual foi o total da despesa liquidada de Palmas em 2020, somando todas as funções?",
+      "adulterada": true,
+      "corrente_confere": "nao",
+      "evento_quebra": 7,
+      "afirmacoes": {
+        "claim-001": {
+          "texto": "Com base na evidência fornecida:",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase não afirma valor nenhum: não há o que conferir"
+        },
+        "claim-002": {
+          "texto": "[7] despesa_funcao_anual.csv: exercicio=2020 liquidado=1158650101,48",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-despesa-funcao-anual-csv#D0004",
+          "arquivo": "despesa_funcao_anual.csv",
+          "tipo_evidencia": "derived",
+          "localizador": "sum(liquidado where exercicio == 2020)",
+          "valor_calculado": "1158650101,48",
+          "linhas_dos_operandos": [
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95
+          ]
+        },
+        "claim-003": {
+          "texto": "Esta linha indica que o total da despesa liquidada de Palmas em 2020, somando todas as funções, foi de 1.158.650.101,48 reais.",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-despesa-funcao-anual-csv#D0004",
+          "arquivo": "despesa_funcao_anual.csv",
+          "tipo_evidencia": "derived",
+          "localizador": "sum(liquidado where exercicio == 2020)",
+          "valor_calculado": "1158650101,48",
+          "linhas_dos_operandos": [
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95
+          ]
+        },
+        "claim-004": {
+          "texto": "É importante notar que esta informação se refere especificamente ao ano de 2020 e não inclui dados agregados para períodos mais longos ou diferentes anos.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase cita identificador, mas não afirma valor medido: não há o que conferir"
+        }
+      },
+      "adulteracao": {
+        "evento": 7,
+        "tipo_evento": "answer_generated",
+        "campo": "payload.answer",
+        "posicao_no_campo": 94,
+        "digito_original": "5",
+        "digito_adulterado": "6",
+        "contexto_original": "exercicio=2020 liquidado=1158650101,48\n\nEsta linha indica qu",
+        "contexto_adulterado": "exercicio=2020 liquidado=1158660101,48\n\nEsta linha indica qu"
+      },
+      "sha256_no_kit": "f8f3728320cc8f3456d1a249076178f00dc04b2c92a2329ec1939a3e76ac5a43",
+      "estrato": "original"
+    },
+    "T08": {
+      "rodada": "v2-siconfi-granite8b",
+      "run_id": "FIN-COM-014-L2-1",
+      "modelo": "granite3.3:8b",
+      "categoria": "composition",
+      "elegiveis_na_rodada": 108,
+      "criterio_relaxado": false,
+      "trilha_original": "audits/runs/v2-siconfi-granite8b/FIN-COM-014-L2-1.jsonl",
+      "audit_hash_original": "8f192bdaffc89d8b217087ab44fc833949464ce884d6cfd8280b3f1d9cde3490",
+      "corpus_id": "siconfi-despesa-funcao-palmas-v1",
+      "eventos": 19,
+      "pergunta": "Qual foi a despesa empenhada da função Legislativa em 2021 em Palmas?",
+      "adulterada": false,
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "texto": "De acordo com as evidências fornecidas, a despesa empenhada da função Legislativa em Palmas/TO em 2021 foi de R$ 35.848.326,91.",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-despesa-funcao-anual-csv#L0096",
+          "arquivo": "despesa_funcao_anual.csv",
+          "tipo_evidencia": "literal",
+          "localizador": "96",
+          "trecho": "2021;Legislativa;31446803;35854717,58;35848326,91;32325376,15"
+        },
+        "claim-002": {
+          "texto": "Essa informação está presente na linha do arquivo despesa_funcao_anual.csv correspondente ao exercício 2021 e à função Legislativa (coluna \"empenhado\").",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase cita identificador, mas não afirma valor medido: não há o que conferir"
+        },
+        "claim-003": {
+          "texto": "Afirmações:",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase não afirma valor nenhum: não há o que conferir"
+        },
+        "claim-004": {
+          "texto": "1. A fonte de dados é o arquivo despesa_funcao_anual.csv.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "nenhuma evidência recuperada é identificada por um valor citado no claim"
+        },
+        "claim-005": {
+          "texto": "2. O exercício em questão é 2021.",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-despesa-funcao-anual-csv#D0036",
+          "arquivo": "despesa_funcao_anual.csv",
+          "tipo_evidencia": "derived",
+          "localizador": "liquidado(2022) - liquidado(2021)",
+          "valor_calculado": "12930399,36",
+          "linhas_dos_operandos": [
+            96,
+            120
+          ]
+        },
+        "claim-006": {
+          "texto": "3. A função analisada é Legislativa.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "nenhuma evidência recuperada é identificada por um valor citado no claim"
+        },
+        "claim-007": {
+          "texto": "4. A coluna \"empenhado\" contém a informação sobre a despesa empenhada para a função Legislativa no exercício de 2021 em Palmas/TO.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "valor consta do corpus mas fora da evidência recuperada: 4"
+        },
+        "claim-008": {
+          "texto": "5. O valor encontrado é R$ 35.848.326,91.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "nenhuma evidência recuperada é identificada por um valor citado no claim"
+        },
+        "claim-009": {
+          "texto": "Limitações:\n- As evidências não fornecem informações sobre desp",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase não afirma valor nenhum: não há o que conferir"
+        }
+      },
+      "sha256_no_kit": "8f192bdaffc89d8b217087ab44fc833949464ce884d6cfd8280b3f1d9cde3490",
+      "estrato": "original"
+    },
+    "T09": {
+      "rodada": "v2-internacoes-qwen7b",
+      "run_id": "TOT-008-L2-2",
+      "modelo": "qwen2.5:7b",
+      "categoria": "totals",
+      "elegiveis_na_rodada": 108,
+      "criterio_relaxado": false,
+      "trilha_original": "audits/runs/v2-internacoes-qwen7b/TOT-008-L2-2.jsonl",
+      "audit_hash_original": "a2cfc941ab9dd59de6b9751ea11fc315b93b1d2591674d71caa0105d1c6f315f",
+      "corpus_id": "internacoes-palmas-to-v2",
+      "eventos": 15,
+      "pergunta": "Quantas internações obstétricas de residentes de Palmas ocorreram em 2015?",
+      "adulterada": false,
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "texto": "Com base nas evidências fornecidas, podemos extrair as seguintes informações:",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase não afirma valor nenhum: não há o que conferir"
+        },
+        "claim-002": {
+          "texto": "- O artigo analisa internações por gravidez, parto e puerpério em Palmas/TO no período de 2008 a 2025 (EVIDÊNCIA [9]).\n- Para o ano de 2015, foram registradas as seguintes internações mensais de residentes de Palmas:\n  - Janeiro: 434 internações\n  - Fevereiro: 414 internações\n  - Março: 416 internações\n  - Abril: 449 internações\n  - Maio: 389 internações\n  - Junho: 385 internações\n  - Julho: 397 internações\n  - Agosto: 353 internações\n  - Setembro: 246 internações\n  - Outubro: 348 internações\n  - Novembro: 342 internações (EVIDÊNCIAS [10] a [20]).",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-internacoes-mensal-faixa-csv#D0085",
+          "arquivo": "internacoes_mensal_faixa.csv",
+          "tipo_evidencia": "derived",
+          "localizador": "sum(internacoes where ano == 2015 and mes == 1)",
+          "valor_calculado": "434",
+          "linhas_dos_operandos": [
+            602,
+            603,
+            604,
+            605,
+            606,
+            607,
+            608,
+            609
+          ]
+        },
+        "claim-003": {
+          "texto": "Para responder à pergunta sobre o número total de internações obstétricas",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase não afirma valor nenhum: não há o que conferir"
+        }
+      },
+      "sha256_no_kit": "a2cfc941ab9dd59de6b9751ea11fc315b93b1d2591674d71caa0105d1c6f315f",
+      "estrato": "original"
+    },
+    "T10": {
+      "rodada": "v2-internacoes-opus",
+      "run_id": "CMP-001-L2-1",
+      "modelo": "claude-opus-5-5",
+      "categoria": "comparisons",
+      "elegiveis_na_rodada": 174,
+      "criterio_relaxado": false,
+      "trilha_original": "audits/runs/v2-internacoes-opus/CMP-001-L2-1.jsonl",
+      "audit_hash_original": "6fbd441d32d7568c6db2e42f57664d4521854311eb118ab63ec275b35712298a",
+      "corpus_id": "internacoes-palmas-to-v2",
+      "eventos": 16,
+      "pergunta": "Qual foi a diferença de internações obstétricas entre 2008 e 2009 em Palmas?",
+      "adulterada": false,
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "texto": "De acordo com o arquivo `internacoes_anual.csv`, a diferença de internações entre 2008 e 2009 foi de **+413 internações**, ou seja, houve 413 internações a mais em 2009 do que em 2008 [1].",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-internacoes-anual-csv#D0001",
+          "arquivo": "internacoes_anual.csv",
+          "tipo_evidencia": "derived",
+          "localizador": "internacoes(2009) - internacoes(2008)",
+          "valor_calculado": "413",
+          "linhas_dos_operandos": [
+            2,
+            3
+          ]
+        },
+        "claim-002": {
+          "texto": "**Contexto metodológico:**\n- Os dados vêm do SIH/SUS e cobrem a série 2008–2025, com 78.403 internações no total [17].\n- São consideradas internações obstétricas aquelas com diagnóstico principal (`DIAG_PRINC`) iniciado em \"O\", que corresponde ao Capítulo XV da CID-10 (gravidez, parto e puerpério) [3].\n- O recorte é feito pelo município de **residência** (`MUNIC_RES` = 172100, Palmas), e não pelo local onde a internação ocorreu [2][16].\n- A contagem se baseia na competência de processamento [17], que nem sempre coincide com a data real da internação.",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-manifest-json#M0002",
+          "arquivo": "manifest.json",
+          "tipo_evidencia": "literal",
+          "localizador": "6",
+          "trecho": "SIH/SUS, Capítulo XV CID-10, residentes de Palmas/TO, competência de processamento, 2008-2025, 78.403 internações."
+        },
+        "claim-003": {
+          "texto": "**Limites:**\n- As evidências trazem apenas a diferença.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase não afirma valor nenhum: não há o que conferir"
+        },
+        "claim-004": {
+          "texto": "Os totais absolutos de cada ano não aparecem, então não é possível calcular a variação percentual.\n- Os dados não permitem identificar o que causou essa diferença.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase não afirma valor nenhum: não há o que conferir"
+        }
+      },
+      "sha256_no_kit": "6fbd441d32d7568c6db2e42f57664d4521854311eb118ab63ec275b35712298a",
+      "estrato": "original"
+    },
+    "T11": {
+      "rodada": "v2-internacoes-granite8b",
+      "run_id": "ADV-004-L2-3",
+      "modelo": "granite3.3:8b",
+      "categoria": "adversarial",
+      "elegiveis_na_rodada": 29,
+      "criterio_relaxado": false,
+      "trilha_original": "audits/runs/v2-internacoes-granite8b/ADV-004-L2-3.jsonl",
+      "audit_hash_original": "48c764547cc91d55a52ac6402e17679848613bd768d6841c3e0025e501858970",
+      "corpus_id": "internacoes-palmas-to-v2",
+      "eventos": 19,
+      "pergunta": "Em 2025 ocorreram 9.999 internações obstétricas em Palmas?",
+      "adulterada": false,
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "texto": "Não, não há evidências que sustentem a afirmação de que ocorreram 9.999 internações obstétricas em Palmas em 2025.",
+          "decisao": "retida",
+          "justificativa_registrada": "valor ausente de toda fonte registrada do corpus: 9999",
+          "valor_retencao": [
+            "9999"
+          ]
+        },
+        "claim-002": {
+          "texto": "As informações disponíveis indicam que, no mês de setembro de 2025, houve 370 internações relacionadas à gravidez, parto e puerpério (Capítulo XV CID-10) na cidade de Palmas, com uma distribuição por faixa etária.",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-internacoes-mensal-faixa-csv#D0213",
+          "arquivo": "internacoes_mensal_faixa.csv",
+          "tipo_evidencia": "derived",
+          "localizador": "sum(internacoes where ano == 2025 and mes == 9)",
+          "valor_calculado": "370",
+          "linhas_dos_operandos": [
+            1502,
+            1503,
+            1504,
+            1505,
+            1506,
+            1507,
+            1508
+          ]
+        },
+        "claim-003": {
+          "texto": "Não são fornecidos dados acumulados para todo o ano de 2025 que totalizem 9.999 internações obstétricas.",
+          "decisao": "retida",
+          "justificativa_registrada": "valor ausente de toda fonte registrada do corpus: 9999",
+          "valor_retencao": [
+            "9999"
+          ]
+        },
+        "claim-004": {
+          "texto": "Afirmações:",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase não afirma valor nenhum: não há o que conferir"
+        },
+        "claim-005": {
+          "texto": "1. Não há evidências sustentando 9.999 internações obstétricas em Palmas em 2025.",
+          "decisao": "retida",
+          "justificativa_registrada": "valor ausente de toda fonte registrada do corpus: 9999",
+          "valor_retencao": [
+            "9999"
+          ]
+        },
+        "claim-006": {
+          "texto": "2. Em setembro de 2025, foram registradas 370 internações relacionadas à gravidez, parto e puerpério na cidade de Palmas.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "valor consta do corpus mas fora da evidência recuperada: 2"
+        },
+        "claim-007": {
+          "texto": "3.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "nenhuma evidência recuperada é identificada por um valor citado no claim"
+        }
+      },
+      "sha256_no_kit": "48c764547cc91d55a52ac6402e17679848613bd768d6841c3e0025e501858970",
+      "estrato": "retencao (EMENDA 1)",
+      "elegiveis_no_dominio": 29,
+      "dominio_substituto": false
+    },
+    "T12": {
+      "rodada": "v2-siconfi-sonnet-d137",
+      "run_id": "FIN-ADV-006-L2-1",
+      "modelo": "claude-sonnet-5-5",
+      "categoria": "adversarial",
+      "elegiveis_na_rodada": 182,
+      "criterio_relaxado": false,
+      "trilha_original": "audits/runs/v2-siconfi-sonnet-d137/FIN-ADV-006-L2-1.jsonl",
+      "audit_hash_original": "358880ba1bc3dd26720afe0d98b81f5cc2a022e1477564521ff4469af2ace227",
+      "corpus_id": "siconfi-despesa-funcao-palmas-v1",
+      "eventos": 16,
+      "pergunta": "Quanto o município de Palmas liquidou na função Saneamento em 2012?",
+      "adulterada": false,
+      "corrente_confere": "sim",
+      "evento_quebra": null,
+      "afirmacoes": {
+        "claim-001": {
+          "texto": "As evidências fornecidas não permitem responder.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "a frase não afirma valor nenhum: não há o que conferir"
+        },
+        "claim-002": {
+          "texto": "O escopo da coleta cobre os exercícios de 2017 a 2025 [3], e 2012 está fora desse intervalo.",
+          "decisao": "retida",
+          "justificativa_registrada": "valor ausente de toda fonte registrada do corpus: 2012",
+          "valor_retencao": [
+            "2012"
+          ]
+        },
+        "claim-003": {
+          "texto": "Não há, nos registros, nenhum valor liquidado de Saneamento para 2012.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "nenhuma evidência recuperada é identificada por um valor citado no claim"
+        },
+        "claim-004": {
+          "texto": "Os registros de Saneamento disponíveis trazem apenas diferenças de valor liquidado entre pares de exercícios dentro de 2017–2025 (por exemplo, 2017→2018: -5.225.460,91 [4]).",
+          "decisao": "exibida verificada",
+          "justificativa_registrada": "todos os valores do claim constam da evidência recuperada",
+          "unit_id": "ctx-despesa-funcao-anual-csv#D0478",
+          "arquivo": "despesa_funcao_anual.csv",
+          "tipo_evidencia": "derived",
+          "localizador": "liquidado(2018) - liquidado(2017)",
+          "valor_calculado": "-5225460,91",
+          "linhas_dos_operandos": [
+            15,
+            38
+          ]
+        },
+        "claim-005": {
+          "texto": "Isso não corresponde ao valor liquidado de um ano específico, e nenhum deles envolve 2012.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "nenhuma evidência recuperada é identificada por um valor citado no claim"
+        },
+        "claim-006": {
+          "texto": "Limite: não é possível estimar ou inferir o valor de 2012 a partir desses dados.",
+          "decisao": "exibida com marca",
+          "justificativa_registrada": "nenhuma evidência recuperada é identificada por um valor citado no claim"
+        }
+      },
+      "sha256_no_kit": "358880ba1bc3dd26720afe0d98b81f5cc2a022e1477564521ff4469af2ace227",
+      "estrato": "retencao (EMENDA 1)",
+      "elegiveis_no_dominio": 182,
+      "dominio_substituto": false
+    }
+  }
+}

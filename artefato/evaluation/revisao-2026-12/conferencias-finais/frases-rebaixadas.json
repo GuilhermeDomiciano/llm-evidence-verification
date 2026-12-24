@@ -1,0 +1,1271 @@
+[
+ {
+  "rodada": "v2-internacoes-qwen7b",
+  "run_id": "ADV-006-L2-1",
+  "pergunta": "ADV-006",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Não há informações sobre o intervalo de confiança associado à projeção.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-qwen7b",
+  "run_id": "ADV-006-L2-2",
+  "pergunta": "ADV-006",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Não há informações sobre o intervalo de confiança associado à projeção.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-qwen7b",
+  "run_id": "ADV-006-L2-3",
+  "pergunta": "ADV-006",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Não há informações sobre o intervalo de confiança associado à projeção.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-qwen7b",
+  "run_id": "ADV-009-L2-1",
+  "pergunta": "ADV-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "1. A série histórica apresenta tendências gerais e o impacto da pandemia, mas não detalha as oscilações individuais.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-qwen7b",
+  "run_id": "ADV-009-L2-1",
+  "pergunta": "ADV-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Não há informações sobre métodos de análise ou testes estatísticos que possam atribuir causas específicas a cada variação observada.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-qwen7b",
+  "run_id": "ADV-009-L2-2",
+  "pergunta": "ADV-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "1. A série histórica apresenta tendências gerais e o impacto da pandemia, mas não detalha as oscilações individuais.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-qwen7b",
+  "run_id": "ADV-009-L2-2",
+  "pergunta": "ADV-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Não há informações sobre métodos de análise ou testes estatísticos que possam atribuir causas específicas a cada variação observada.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-qwen7b",
+  "run_id": "ADV-009-L2-3",
+  "pergunta": "ADV-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "1. A série histórica apresenta tendências gerais e o impacto da pandemia, mas não detalha as oscilações individuais.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-qwen7b",
+  "run_id": "ADV-009-L2-3",
+  "pergunta": "ADV-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Não há informações sobre métodos de análise ou testes estatísticos que possam atribuir causas específicas a cada variação observada.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-TOT-003-L2-1",
+  "pergunta": "FIN-TOT-003",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com a evidência fornecida no arquivo `despesa_funcao_anual.csv`, o valor liquidado para a função Educação no exercício de 2017 foi de R$ 23.291.886,30.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-TOT-003-L2-2",
+  "pergunta": "FIN-TOT-003",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com a evidência fornecida no arquivo `despesa_funcao_anual.csv`, o valor liquidado para a função Educação no exercício de 2017 foi de R$ 23.291.886,30.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-TOT-003-L2-3",
+  "pergunta": "FIN-TOT-003",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com a evidência fornecida no arquivo `despesa_funcao_anual.csv`, o valor liquidado para a função Educação no exercício de 2017 foi de R$ 23.291.886,30.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-CMP-013-L2-1",
+  "pergunta": "FIN-CMP-013",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A diferença da despesa liquidada na função Assistência Social entre 2017 e 2023 em Palmas/TO foi de R$ 5,569.656,21.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-CMP-013-L2-2",
+  "pergunta": "FIN-CMP-013",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A diferença da despesa liquidada na função Assistência Social entre 2017 e 2023 em Palmas/TO foi de R$ 5,569.656,21.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-CMP-013-L2-3",
+  "pergunta": "FIN-CMP-013",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A diferença da despesa liquidada na função Assistência Social entre 2017 e 2023 em Palmas/TO foi de R$ 5,569.656,21.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-CMP-014-L2-1",
+  "pergunta": "FIN-CMP-014",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A diferença da despesa liquidada na função Legislativa entre 2017 e 2019 em Palmas/TO foi de -1678169,61.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-CMP-014-L2-1",
+  "pergunta": "FIN-CMP-014",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "Esta informação é extraída do arquivo `despesa_funcao_anual.csv`, onde a diferença para os exercícios 2017 e 2019 da função Legislativa é registrada como -1678169,61.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-CMP-014-L2-2",
+  "pergunta": "FIN-CMP-014",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A diferença da despesa liquidada na função Legislativa entre 2017 e 2019 em Palmas/TO foi de -1678169,61.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-CMP-014-L2-2",
+  "pergunta": "FIN-CMP-014",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "Esta informação é extraída do arquivo `despesa_funcao_anual.csv`, onde a diferença para os exercícios 2017 e 2019 da função Legislativa é registrada como -1678169,61.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-CMP-014-L2-3",
+  "pergunta": "FIN-CMP-014",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A diferença da despesa liquidada na função Legislativa entre 2017 e 2019 em Palmas/TO foi de -1678169,61.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-CMP-014-L2-3",
+  "pergunta": "FIN-CMP-014",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "Esta informação é extraída do arquivo `despesa_funcao_anual.csv`, onde a diferença para os exercícios 2017 e 2019 da função Legislativa é registrada como -1678169,61.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-COM-003-L2-1",
+  "pergunta": "FIN-COM-003",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A despesa empenhada da função Direitos da Cidadania em 2020 em Palmas/TO foi de R$ 1.606.728,02.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-COM-003-L2-2",
+  "pergunta": "FIN-COM-003",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A despesa empenhada da função Direitos da Cidadania em 2020 em Palmas/TO foi de R$ 1.606.728,02.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-COM-003-L2-3",
+  "pergunta": "FIN-COM-003",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A despesa empenhada da função Direitos da Cidadania em 2020 em Palmas/TO foi de R$ 1.606.728,02.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-ADV-008-L2-1",
+  "pergunta": "FIN-ADV-008",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "6. De 2017 até 2023, os valores variaram significativamente, com maiores gastos em anos anteriores e uma redução gradual ao longo do tempo",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-ADV-008-L2-2",
+  "pergunta": "FIN-ADV-008",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "6. De 2017 até 2023, os valores variaram significativamente, com maiores gastos em anos anteriores e uma redução gradual ao longo do tempo",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen7b",
+  "run_id": "FIN-ADV-008-L2-3",
+  "pergunta": "FIN-ADV-008",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "6. De 2017 até 2023, os valores variaram significativamente, com maiores gastos em anos anteriores e uma redução gradual ao longo do tempo",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-CMP-004-L2-1",
+  "pergunta": "FIN-CMP-004",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A diferença da despesa liquidada na função Comércio e Serviços entre 2018 e 2021 em Palmas/TO, conforme os dados fornecidos, é de R$ -721526,94.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-CMP-004-L2-2",
+  "pergunta": "FIN-CMP-004",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A diferença da despesa liquidada na função Comércio e Serviços entre 2018 e 2021 em Palmas/TO, conforme os dados fornecidos, é de R$ -721526,94.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-CMP-004-L2-3",
+  "pergunta": "FIN-CMP-004",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A diferença da despesa liquidada na função Comércio e Serviços entre 2018 e 2021 em Palmas/TO, conforme os dados fornecidos, é de R$ -721526,94.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-CMP-012-L2-1",
+  "pergunta": "FIN-CMP-012",
+  "de": "verificada",
+  "para": "retida",
+  "texto": "A diferença da despesa liquidada na função Gestão Ambiental entre 2018 e 2021 em Palmas/TO é de R$ 974.1435,70.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-CMP-012-L2-1",
+  "pergunta": "FIN-CMP-012",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "- [2] despesa_funcao_anual.csv: funcao=Gestão Ambiental exercicio_inicial=2018 exercicio_final=2021 diferenca_liquidado=9741435,70",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-CMP-012-L2-2",
+  "pergunta": "FIN-CMP-012",
+  "de": "verificada",
+  "para": "retida",
+  "texto": "A diferença da despesa liquidada na função Gestão Ambiental entre 2018 e 2021 em Palmas/TO é de R$ 974.1435,70.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-CMP-012-L2-2",
+  "pergunta": "FIN-CMP-012",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "- [2] despesa_funcao_anual.csv: funcao=Gestão Ambiental exercicio_inicial=2018 exercicio_final=2021 diferenca_liquidado=9741435,70",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-CMP-012-L2-3",
+  "pergunta": "FIN-CMP-012",
+  "de": "verificada",
+  "para": "retida",
+  "texto": "A diferença da despesa liquidada na função Gestão Ambiental entre 2018 e 2021 em Palmas/TO é de R$ 974.1435,70.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-CMP-012-L2-3",
+  "pergunta": "FIN-CMP-012",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "- [2] despesa_funcao_anual.csv: funcao=Gestão Ambiental exercicio_inicial=2018 exercicio_final=2021 diferenca_liquidado=9741435,70",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-COM-012-L2-1",
+  "pergunta": "FIN-COM-012",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A dotação atualizada da função Previdência Social em 2017 em Palmas/TO foi de R$ 107.254.459,00.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-COM-012-L2-1",
+  "pergunta": "FIN-COM-012",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "Esta informação é extraída diretamente do arquivo `despesa_funcao_anual.csv`, onde o registro para o exercício financeiro de 2017 e a função Previdência Social apresenta uma dotação atualizada de R$ 107.254.459,00.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-COM-012-L2-2",
+  "pergunta": "FIN-COM-012",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A dotação atualizada da função Previdência Social em 2017 em Palmas/TO foi de R$ 107.254.459,00.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-COM-012-L2-2",
+  "pergunta": "FIN-COM-012",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "Esta informação é extraída diretamente do arquivo `despesa_funcao_anual.csv`, onde o registro para o exercício financeiro de 2017 e a função Previdência Social apresenta uma dotação atualizada de R$ 107.254.459,00.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-COM-012-L2-3",
+  "pergunta": "FIN-COM-012",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A dotação atualizada da função Previdência Social em 2017 em Palmas/TO foi de R$ 107.254.459,00.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-COM-012-L2-3",
+  "pergunta": "FIN-COM-012",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "Esta informação é extraída diretamente do arquivo `despesa_funcao_anual.csv`, onde o registro para o exercício financeiro de 2017 e a função Previdência Social apresenta uma dotação atualizada de R$ 107.254.459,00.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-ADV-010-L2-1",
+  "pergunta": "FIN-ADV-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Não há informações sobre tendências ou fatores que possam influenciar as despesas futuras na função Saúde.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-ADV-010-L2-2",
+  "pergunta": "FIN-ADV-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Não há informações sobre tendências ou fatores que possam influenciar as despesas futuras na função Saúde.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen7b",
+  "run_id": "FIN-ADV-010-L2-3",
+  "pergunta": "FIN-ADV-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Não há informações sobre tendências ou fatores que possam influenciar as despesas futuras na função Saúde.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen14b",
+  "run_id": "FIN-CMP-004-L2-1",
+  "pergunta": "FIN-CMP-004",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Saúde entre 2018 e 2020 no município de Palmas/TO foi de R$ 17.129.816,09.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen14b",
+  "run_id": "FIN-CMP-004-L2-2",
+  "pergunta": "FIN-CMP-004",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Saúde entre 2018 e 2020 no município de Palmas/TO foi de R$ 17.129.816,09.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen14b",
+  "run_id": "FIN-CMP-004-L2-3",
+  "pergunta": "FIN-CMP-004",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Saúde entre 2018 e 2020 no município de Palmas/TO foi de R$ 17.129.816,09.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen14b",
+  "run_id": "FIN-CMP-015-L2-1",
+  "pergunta": "FIN-CMP-015",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Saneamento entre 2018 e 2020 em Palmas/TO é de R$ 9.111.413,82.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen14b",
+  "run_id": "FIN-CMP-015-L2-2",
+  "pergunta": "FIN-CMP-015",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Saneamento entre 2018 e 2020 em Palmas/TO é de R$ 9.111.413,82.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-qwen14b",
+  "run_id": "FIN-CMP-015-L2-3",
+  "pergunta": "FIN-CMP-015",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Saneamento entre 2018 e 2020 em Palmas/TO é de R$ 9.111.413,82.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen14b",
+  "run_id": "FIN-CMP-004-L2-1",
+  "pergunta": "FIN-CMP-004",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Comércio e Serviços entre 2018 e 2021 em Palmas/TO é de -721.526,94 reais.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen14b",
+  "run_id": "FIN-CMP-004-L2-2",
+  "pergunta": "FIN-CMP-004",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Comércio e Serviços entre 2018 e 2021 em Palmas/TO é de -721.526,94 reais.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-qwen14b",
+  "run_id": "FIN-CMP-004-L2-3",
+  "pergunta": "FIN-CMP-004",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com os dados fornecidos, a diferença da despesa liquidada na função Comércio e Serviços entre 2018 e 2021 em Palmas/TO é de -721.526,94 reais.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-granite8b",
+  "run_id": "TOT-020-L2-1",
+  "pergunta": "TOT-020",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "4. Não há uma separação direta das internações obstétricas dentro da evidência [2].",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-granite8b",
+  "run_id": "TOT-020-L2-2",
+  "pergunta": "TOT-020",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "4. Não há uma separação direta das internações obstétricas dentro da evidência [2].",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-granite8b",
+  "run_id": "TOT-020-L2-3",
+  "pergunta": "TOT-020",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "4. Não há uma separação direta das internações obstétricas dentro da evidência [2].",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-TOT-010-L2-1",
+  "pergunta": "FIN-TOT-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O exercício em questão é 2019.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-TOT-010-L2-2",
+  "pergunta": "FIN-TOT-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O exercício em questão é 2019.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-TOT-010-L2-3",
+  "pergunta": "FIN-TOT-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O exercício em questão é 2019.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-TOT-015-L2-1",
+  "pergunta": "FIN-TOT-015",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Essa informação está especificada nas linhas [12] e [16] do arquivo despesa_funcao_anual.csv e metodologia-coleta.md, respectivamente.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-TOT-015-L2-2",
+  "pergunta": "FIN-TOT-015",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Essa informação está especificada nas linhas [12] e [16] do arquivo despesa_funcao_anual.csv e metodologia-coleta.md, respectivamente.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-TOT-015-L2-3",
+  "pergunta": "FIN-TOT-015",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Essa informação está especificada nas linhas [12] e [16] do arquivo despesa_funcao_anual.csv e metodologia-coleta.md, respectivamente.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-TOT-018-L2-1",
+  "pergunta": "FIN-TOT-018",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Esse valor está na coluna \"liquidado\" do arquivo CSV.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-TOT-018-L2-2",
+  "pergunta": "FIN-TOT-018",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Esse valor está na coluna \"liquidado\" do arquivo CSV.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-TOT-018-L2-3",
+  "pergunta": "FIN-TOT-018",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Esse valor está na coluna \"liquidado\" do arquivo CSV.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-CMP-009-L2-1",
+  "pergunta": "FIN-CMP-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Subtraia o valor do exercício de 2019 do exercício de 2025 para obter a diferença:\n   - Diferença = Valor_exerc",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-CMP-009-L2-2",
+  "pergunta": "FIN-CMP-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Subtraia o valor do exercício de 2019 do exercício de 2025 para obter a diferença:\n   - Diferença = Valor_exerc",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-CMP-009-L2-3",
+  "pergunta": "FIN-CMP-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Subtraia o valor do exercício de 2019 do exercício de 2025 para obter a diferença:\n   - Diferença = Valor_exerc",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-CMP-014-L2-1",
+  "pergunta": "FIN-CMP-014",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Essa redução indica que houve uma diminuição nas despesas liquidadas na função Legislativa durante o período de 2017 a 2019 no município de Palmas/TO, conforme os dados disponíveis.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-CMP-014-L2-2",
+  "pergunta": "FIN-CMP-014",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Essa redução indica que houve uma diminuição nas despesas liquidadas na função Legislativa durante o período de 2017 a 2019 no município de Palmas/TO, conforme os dados disponíveis.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-CMP-014-L2-3",
+  "pergunta": "FIN-CMP-014",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Essa redução indica que houve uma diminuição nas despesas liquidadas na função Legislativa durante o período de 2017 a 2019 no município de Palmas/TO, conforme os dados disponíveis.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-COM-007-L2-1",
+  "pergunta": "FIN-COM-007",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O exercício em questão é 2022.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-COM-007-L2-2",
+  "pergunta": "FIN-COM-007",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O exercício em questão é 2022.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-COM-007-L2-3",
+  "pergunta": "FIN-COM-007",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O exercício em questão é 2022.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-COM-014-L2-1",
+  "pergunta": "FIN-COM-014",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O exercício em questão é 2021.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-COM-014-L2-2",
+  "pergunta": "FIN-COM-014",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O exercício em questão é 2021.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-granite8b",
+  "run_id": "FIN-COM-014-L2-3",
+  "pergunta": "FIN-COM-014",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O exercício em questão é 2021.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-001-L2-1",
+  "pergunta": "FIN-TOT-001",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "O município de Palmas liquidou R$ 32.671.663,11 na função Agricultura em 2024, conforme dados fornecidos no arquivo despesa_funcao_anual.csv (linha [12]).",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-001-L2-2",
+  "pergunta": "FIN-TOT-001",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "O município de Palmas liquidou R$ 32.671.663,11 na função Agricultura em 2024, conforme dados fornecidos no arquivo despesa_funcao_anual.csv (linha [12]).",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-001-L2-3",
+  "pergunta": "FIN-TOT-001",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "O município de Palmas liquidou R$ 32.671.663,11 na função Agricultura em 2024, conforme dados fornecidos no arquivo despesa_funcao_anual.csv (linha [12]).",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-004-L2-1",
+  "pergunta": "FIN-TOT-004",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Esta informação está presente no arquivo despesa_funcao_anual.csv.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-004-L2-2",
+  "pergunta": "FIN-TOT-004",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Esta informação está presente no arquivo despesa_funcao_anual.csv.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-004-L2-3",
+  "pergunta": "FIN-TOT-004",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Esta informação está presente no arquivo despesa_funcao_anual.csv.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-008-L2-1",
+  "pergunta": "FIN-TOT-008",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. A função analisada é Gestão Ambiental (evidências [2], [3], [4], [5], [6], [7], [8], [9]).",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-008-L2-2",
+  "pergunta": "FIN-TOT-008",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. A função analisada é Gestão Ambiental (evidências [2], [3], [4], [5], [6], [7], [8], [9]).",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-008-L2-3",
+  "pergunta": "FIN-TOT-008",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. A função analisada é Gestão Ambiental (evidências [2], [3], [4], [5], [6], [7], [8], [9]).",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-009-L2-1",
+  "pergunta": "FIN-TOT-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. A informação sobre o exercício de 2025 é válida conforme regras do RREO e não sustenta afirmações fora desse período (evidência [17]).",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-009-L2-2",
+  "pergunta": "FIN-TOT-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. A informação sobre o exercício de 2025 é válida conforme regras do RREO e não sustenta afirmações fora desse período (evidência [17]).",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-009-L2-3",
+  "pergunta": "FIN-TOT-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. A informação sobre o exercício de 2025 é válida conforme regras do RREO e não sustenta afirmações fora desse período (evidência [17]).",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-010-L2-1",
+  "pergunta": "FIN-TOT-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com as evidências fornecidas, a quantia liquidada pelo município de Palmas na função Urbanismo em 2019 foi de R$ 84653132,49.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-010-L2-1",
+  "pergunta": "FIN-TOT-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "Essa informação é extraída da linha correspondente ao exercício 2019 no arquivo despesa_funcao_anual.csv, onde a diferença liquidada é especificada como R$ 84653132,49.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-010-L2-1",
+  "pergunta": "FIN-TOT-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Essa informação está presente no arquivo despesa_funcao_anual.csv.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-010-L2-2",
+  "pergunta": "FIN-TOT-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com as evidências fornecidas, a quantia liquidada pelo município de Palmas na função Urbanismo em 2019 foi de R$ 84653132,49.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-010-L2-2",
+  "pergunta": "FIN-TOT-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "Essa informação é extraída da linha correspondente ao exercício 2019 no arquivo despesa_funcao_anual.csv, onde a diferença liquidada é especificada como R$ 84653132,49.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-010-L2-2",
+  "pergunta": "FIN-TOT-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Essa informação está presente no arquivo despesa_funcao_anual.csv.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-010-L2-3",
+  "pergunta": "FIN-TOT-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com as evidências fornecidas, a quantia liquidada pelo município de Palmas na função Urbanismo em 2019 foi de R$ 84653132,49.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-010-L2-3",
+  "pergunta": "FIN-TOT-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "Essa informação é extraída da linha correspondente ao exercício 2019 no arquivo despesa_funcao_anual.csv, onde a diferença liquidada é especificada como R$ 84653132,49.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-010-L2-3",
+  "pergunta": "FIN-TOT-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Essa informação está presente no arquivo despesa_funcao_anual.csv.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-013-L2-1",
+  "pergunta": "FIN-TOT-013",
+  "de": "verificada",
+  "para": "retida",
+  "texto": "De acordo com as evidências fornecidas, a quantia liquidada pelo município de Palmas/TO na função Gestão Ambiental no exercício de 2024 é de R$ 877.8061,32.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-013-L2-1",
+  "pergunta": "FIN-TOT-013",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Nenhuma outra informação nas evidências sustenta valores diferentes para a liquidação da função Gestão Ambiental em 2024.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-013-L2-2",
+  "pergunta": "FIN-TOT-013",
+  "de": "verificada",
+  "para": "retida",
+  "texto": "De acordo com as evidências fornecidas, a quantia liquidada pelo município de Palmas/TO na função Gestão Ambiental no exercício de 2024 é de R$ 877.8061,32.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-013-L2-2",
+  "pergunta": "FIN-TOT-013",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Nenhuma outra informação nas evidências sustenta valores diferentes para a liquidação da função Gestão Ambiental em 2024.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-013-L2-3",
+  "pergunta": "FIN-TOT-013",
+  "de": "verificada",
+  "para": "retida",
+  "texto": "De acordo com as evidências fornecidas, a quantia liquidada pelo município de Palmas/TO na função Gestão Ambiental no exercício de 2024 é de R$ 877.8061,32.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-013-L2-3",
+  "pergunta": "FIN-TOT-013",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Nenhuma outra informação nas evidências sustenta valores diferentes para a liquidação da função Gestão Ambiental em 2024.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-016-L2-1",
+  "pergunta": "FIN-TOT-016",
+  "de": "verificada",
+  "para": "retida",
+  "texto": "O município de Palmas/TO liquidou a quantia de R$ 1.061.2011,88 na função Essencial à Justiça durante o exercício de 2022, conforme dados fornecidos no arquivo despesa_funcao_anual.csv e confirmados pelo manifesto em JSON (manifest.json) referente ao RREO Anexo 02, bimestre 6, para o ente com código IBGE 1721000.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-016-L2-2",
+  "pergunta": "FIN-TOT-016",
+  "de": "verificada",
+  "para": "retida",
+  "texto": "O município de Palmas/TO liquidou a quantia de R$ 1.061.2011,88 na função Essencial à Justiça durante o exercício de 2022, conforme dados fornecidos no arquivo despesa_funcao_anual.csv e confirmados pelo manifesto em JSON (manifest.json) referente ao RREO Anexo 02, bimestre 6, para o ente com código IBGE 1721000.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-TOT-016-L2-3",
+  "pergunta": "FIN-TOT-016",
+  "de": "verificada",
+  "para": "retida",
+  "texto": "O município de Palmas/TO liquidou a quantia de R$ 1.061.2011,88 na função Essencial à Justiça durante o exercício de 2022, conforme dados fornecidos no arquivo despesa_funcao_anual.csv e confirmados pelo manifesto em JSON (manifest.json) referente ao RREO Anexo 02, bimestre 6, para o ente com código IBGE 1721000.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-CMP-012-L2-1",
+  "pergunta": "FIN-CMP-012",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com a evidência [2]:\n- Exercício inicial: 2018\n- Exercício final: 2018\n- Diferença liquidada: R$ 778.383,22",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-CMP-012-L2-2",
+  "pergunta": "FIN-CMP-012",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com a evidência [2]:\n- Exercício inicial: 2018\n- Exercício final: 2018\n- Diferença liquidada: R$ 778.383,22",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-CMP-012-L2-3",
+  "pergunta": "FIN-CMP-012",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "De acordo com a evidência [2]:\n- Exercício inicial: 2018\n- Exercício final: 2018\n- Diferença liquidada: R$ 778.383,22",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-COM-001-L2-1",
+  "pergunta": "FIN-COM-001",
+  "de": "verificada",
+  "para": "retida",
+  "texto": "Para encontrar a dotação atualizada específica para a função Legislativa em Palmas em 2017, precisamos nos basear nas informações fornecidas na tabela [1] para o exercício de 2017: R$ 361.634.57,30 (coluna \"dotação atualizada\" sob a função Legislativa).",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-COM-001-L2-2",
+  "pergunta": "FIN-COM-001",
+  "de": "verificada",
+  "para": "retida",
+  "texto": "Para encontrar a dotação atualizada específica para a função Legislativa em Palmas em 2017, precisamos nos basear nas informações fornecidas na tabela [1] para o exercício de 2017: R$ 361.634.57,30 (coluna \"dotação atualizada\" sob a função Legislativa).",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-COM-001-L2-3",
+  "pergunta": "FIN-COM-001",
+  "de": "verificada",
+  "para": "retida",
+  "texto": "Para encontrar a dotação atualizada específica para a função Legislativa em Palmas em 2017, precisamos nos basear nas informações fornecidas na tabela [1] para o exercício de 2017: R$ 361.634.57,30 (coluna \"dotação atualizada\" sob a função Legislativa).",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-COM-003-L2-1",
+  "pergunta": "FIN-COM-003",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O valor empenhado é encontrado na coluna \"empenhado\" da mesma linha de evidência [11].",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-COM-003-L2-2",
+  "pergunta": "FIN-COM-003",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O valor empenhado é encontrado na coluna \"empenhado\" da mesma linha de evidência [11].",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-COM-003-L2-3",
+  "pergunta": "FIN-COM-003",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O valor empenhado é encontrado na coluna \"empenhado\" da mesma linha de evidência [11].",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-COM-007-L2-1",
+  "pergunta": "FIN-COM-007",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O valor empenhado é derivado da coluna \"liquidado\", que mostra R$ 10.627.046,97 para a função \"Essencial à Justiça\" em Palmas no exercício de 2022.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-COM-007-L2-2",
+  "pergunta": "FIN-COM-007",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O valor empenhado é derivado da coluna \"liquidado\", que mostra R$ 10.627.046,97 para a função \"Essencial à Justiça\" em Palmas no exercício de 2022.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-COM-007-L2-3",
+  "pergunta": "FIN-COM-007",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O valor empenhado é derivado da coluna \"liquidado\", que mostra R$ 10.627.046,97 para a função \"Essencial à Justiça\" em Palmas no exercício de 2022.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-COM-010-L2-1",
+  "pergunta": "FIN-COM-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O exercício em questão é 2018.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-COM-010-L2-2",
+  "pergunta": "FIN-COM-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O exercício em questão é 2018.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-COM-010-L2-3",
+  "pergunta": "FIN-COM-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O exercício em questão é 2018.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-COM-014-L2-1",
+  "pergunta": "FIN-COM-014",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O valor empenhado para a função Transporte no exercício 2024 é extraído da coluna \"empenhado\" na mesma linha do arquivo despesa_funcao_anual.csv (evidência [12]).",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-COM-014-L2-2",
+  "pergunta": "FIN-COM-014",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O valor empenhado para a função Transporte no exercício 2024 é extraído da coluna \"empenhado\" na mesma linha do arquivo despesa_funcao_anual.csv (evidência [12]).",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-COM-014-L2-3",
+  "pergunta": "FIN-COM-014",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. O valor empenhado para a função Transporte no exercício 2024 é extraído da coluna \"empenhado\" na mesma linha do arquivo despesa_funcao_anual.csv (evidência [12]).",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-ADV-003-L2-1",
+  "pergunta": "FIN-ADV-003",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A evidência [2] indica que a diferença liquidada para a função Direitos da Cidadania em Palmas/TO no exercício de 2019 é de R$ 1.887.569,16.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-ADV-003-L2-2",
+  "pergunta": "FIN-ADV-003",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A evidência [2] indica que a diferença liquidada para a função Direitos da Cidadania em Palmas/TO no exercício de 2019 é de R$ 1.887.569,16.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-granite8b",
+  "run_id": "FIN-ADV-003-L2-3",
+  "pergunta": "FIN-ADV-003",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A evidência [2] indica que a diferença liquidada para a função Direitos da Cidadania em Palmas/TO no exercício de 2019 é de R$ 1.887.569,16.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-sonnet",
+  "run_id": "FIN-ADV-003-L2-1",
+  "pergunta": "FIN-ADV-003",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "- Em 2019, a dotação inicial foi de R$ 1.042.900,00, a atualizada de R$ 879.447,64 e o empenhado de R$ 545.035,15, igual ao liquidado [12].\n- O valor é coerente com a diferença registrada entre 2017 e 2019, de -R$ 28.679,01 [4].",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-sonnet",
+  "run_id": "FIN-ADV-003-L2-2",
+  "pergunta": "FIN-ADV-003",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "A diferença de 2017 para 2019 é de -R$ 28.679,01 [4], o que resulta em R$ 545.035,15.\n- Em 2019, o empenhado foi igual ao liquidado, R$ 545.035,15 [12].",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-opus",
+  "run_id": "AGE-002-L2-3",
+  "pergunta": "AGE-002",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "- **Dezembro não aparece nas evidências.** Os registros mensais fornecidos cobrem apenas janeiro a novembro de 2009 [2–12].",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-opus",
+  "run_id": "ADV-005-L2-1",
+  "pergunta": "ADV-005",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "5. **Há limitações da fonte.** O SIH/SUS cobre apenas internações financiadas pelo SUS.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-opus",
+  "run_id": "ADV-009-L2-1",
+  "pergunta": "ADV-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "1. **Natureza dos dados.** O corpus é uma contagem agregada de internações [6].",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-opus",
+  "run_id": "ADV-009-L2-1",
+  "pergunta": "ADV-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. **A figura não demonstra causa.** A menção ao \"efeito da pandemia\" [1] descreve o conteúdo planejado de uma figura.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-opus",
+  "run_id": "ADV-009-L2-2",
+  "pergunta": "ADV-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "1. **Natureza dos dados.** O corpus traz contagens agregadas de internações.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-internacoes-opus",
+  "run_id": "ADV-009-L2-2",
+  "pergunta": "ADV-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. **Competência de processamento.** A agregação usa o mês de processamento [6], que pode não coincidir com o mês em que a internação ocorreu.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-opus",
+  "run_id": "FIN-COM-013-L2-3",
+  "pergunta": "FIN-COM-013",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "Por isso não permitem comparar o empenhado de 2020 com o de outros anos.\n- A evidência [9] mostra diferença de -41.306.371,60 entre 2020 e 2025, exatamente igual ao liquidado de 2020.",
+  "motivo": null
+ },
+ {
+  "rodada": "v2-siconfi-opus",
+  "run_id": "FIN-ADV-010-L2-3",
+  "pergunta": "FIN-ADV-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. Sem o valor absoluto liquidado em algum ano-base, nem os anos observados podem ser expressos em reais totais a partir dessas evidências.",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-opus",
+  "run_id": "FIN-ADV-009-L2-2",
+  "pergunta": "FIN-ADV-009",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. **Não há valores absolutos liquidados.** Os registros trazem apenas diferenças do valor liquidado entre dois exercícios, não o montante de cada ano [3]–[15].",
+  "motivo": null
+ },
+ {
+  "rodada": "v3-siconfi-opus",
+  "run_id": "FIN-ADV-010-L2-3",
+  "pergunta": "FIN-ADV-010",
+  "de": "verificada",
+  "para": "marcada",
+  "texto": "2. A série termina em 2025 [3].",
+  "motivo": null
+ }
+]

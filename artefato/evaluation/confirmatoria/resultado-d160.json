@@ -1,0 +1,743 @@
+{
+  "modo": "v3-d160",
+  "modelos": {
+    "qwen7b": {
+      "rodada": "v3-siconfi-qwen7b-d160",
+      "estado": "concluída",
+      "execucoes": 540,
+      "H1": {
+        "questions": 60,
+        "executions_per_arm": [
+          180,
+          180
+        ],
+        "per_execution": {
+          "L1": [
+            36,
+            180
+          ],
+          "L2": [
+            6,
+            180
+          ]
+        },
+        "paired_2x2": {
+          "L1+L2+": 2,
+          "L1+L2-": 10,
+          "L1-L2+": 0,
+          "L1-L2-": 48
+        },
+        "questions_positive": {
+          "L1": 12,
+          "L2": 2
+        },
+        "mcnemar_exact_p": 0.001953125,
+        "diff_L1_minus_L2": 0.16666666666666669,
+        "bootstrap_ci95": [
+          0.08333333333333333,
+          0.26666666666666666
+        ],
+        "ci_excludes_zero": true,
+        "confirmada": true
+      },
+      "H1_sem_repetidas": {
+        "questions": 57,
+        "executions_per_arm": [
+          171,
+          171
+        ],
+        "per_execution": {
+          "L1": [
+            36,
+            171
+          ],
+          "L2": [
+            6,
+            171
+          ]
+        },
+        "paired_2x2": {
+          "L1+L2+": 2,
+          "L1+L2-": 10,
+          "L1-L2+": 0,
+          "L1-L2-": 45
+        },
+        "questions_positive": {
+          "L1": 12,
+          "L2": 2
+        },
+        "mcnemar_exact_p": 0.001953125,
+        "diff_L1_minus_L2": 0.17543859649122806,
+        "bootstrap_ci95": [
+          0.08771929824561403,
+          0.2807017543859649
+        ],
+        "ci_excludes_zero": true,
+        "confirmada": true
+      },
+      "H2": {
+        "L2_sem_fonte": [
+          6,
+          180
+        ],
+        "atingida": false
+      },
+      "H4": {
+        "L2_sem_marca_regua_A": [
+          0,
+          180
+        ],
+        "L2_sem_marca_regua_B": [
+          0,
+          180
+        ],
+        "vale": true
+      },
+      "descritivo": {
+        "L1": {
+          "sem_fonte_v2": [
+            36,
+            180
+          ],
+          "sem_fonte_v21": [
+            36,
+            180
+          ],
+          "inexplicado_v21": [
+            18,
+            180
+          ],
+          "sem_marca_v21": [
+            36,
+            180
+          ],
+          "sem_fonte_regua_B": [
+            27,
+            180
+          ]
+        },
+        "L2": {
+          "sem_fonte_v2": [
+            6,
+            180
+          ],
+          "sem_fonte_v21": [
+            6,
+            180
+          ],
+          "inexplicado_v21": [
+            6,
+            180
+          ],
+          "sem_marca_v21": [
+            0,
+            180
+          ],
+          "sem_fonte_regua_B": [
+            6,
+            180
+          ]
+        }
+      }
+    },
+    "sonnet": {
+      "rodada": "v3-siconfi-sonnet-d160",
+      "estado": "concluída",
+      "execucoes": 540,
+      "H1": {
+        "questions": 60,
+        "executions_per_arm": [
+          180,
+          180
+        ],
+        "per_execution": {
+          "L1": [
+            10,
+            180
+          ],
+          "L2": [
+            9,
+            180
+          ]
+        },
+        "paired_2x2": {
+          "L1+L2+": 3,
+          "L1+L2-": 1,
+          "L1-L2+": 0,
+          "L1-L2-": 56
+        },
+        "questions_positive": {
+          "L1": 4,
+          "L2": 3
+        },
+        "mcnemar_exact_p": 1.0,
+        "diff_L1_minus_L2": 0.00555555555555555,
+        "bootstrap_ci95": [
+          0.0,
+          0.016666666666666677
+        ],
+        "ci_excludes_zero": false,
+        "confirmada": false
+      },
+      "H1_sem_repetidas": {
+        "questions": 57,
+        "executions_per_arm": [
+          171,
+          171
+        ],
+        "per_execution": {
+          "L1": [
+            10,
+            171
+          ],
+          "L2": [
+            9,
+            171
+          ]
+        },
+        "paired_2x2": {
+          "L1+L2+": 3,
+          "L1+L2-": 1,
+          "L1-L2+": 0,
+          "L1-L2-": 53
+        },
+        "questions_positive": {
+          "L1": 4,
+          "L2": 3
+        },
+        "mcnemar_exact_p": 1.0,
+        "diff_L1_minus_L2": 0.005847953216374269,
+        "bootstrap_ci95": [
+          0.0,
+          0.017543859649122806
+        ],
+        "ci_excludes_zero": false,
+        "confirmada": false
+      },
+      "H2": {
+        "L2_sem_fonte": [
+          9,
+          180
+        ],
+        "atingida": false
+      },
+      "H3": {
+        "a_L1_sem_marca": [
+          10,
+          180
+        ],
+        "a_vale": true,
+        "b_L1_inexplicado": [
+          1,
+          180
+        ],
+        "b_vale": true
+      },
+      "H4": {
+        "L2_sem_marca_regua_A": [
+          0,
+          180
+        ],
+        "L2_sem_marca_regua_B": [
+          0,
+          180
+        ],
+        "vale": true
+      },
+      "descritivo": {
+        "L1": {
+          "sem_fonte_v2": [
+            10,
+            180
+          ],
+          "sem_fonte_v21": [
+            10,
+            180
+          ],
+          "inexplicado_v21": [
+            1,
+            180
+          ],
+          "sem_marca_v21": [
+            10,
+            180
+          ],
+          "sem_fonte_regua_B": [
+            4,
+            180
+          ]
+        },
+        "L2": {
+          "sem_fonte_v2": [
+            9,
+            180
+          ],
+          "sem_fonte_v21": [
+            9,
+            180
+          ],
+          "inexplicado_v21": [
+            1,
+            180
+          ],
+          "sem_marca_v21": [
+            0,
+            180
+          ],
+          "sem_fonte_regua_B": [
+            4,
+            180
+          ]
+        }
+      }
+    },
+    "opus": {
+      "rodada": "v3-siconfi-opus-d160",
+      "estado": "concluída",
+      "execucoes": 540,
+      "H1": {
+        "questions": 60,
+        "executions_per_arm": [
+          180,
+          180
+        ],
+        "per_execution": {
+          "L1": [
+            16,
+            180
+          ],
+          "L2": [
+            10,
+            180
+          ]
+        },
+        "paired_2x2": {
+          "L1+L2+": 4,
+          "L1+L2-": 4,
+          "L1-L2+": 0,
+          "L1-L2-": 52
+        },
+        "questions_positive": {
+          "L1": 8,
+          "L2": 4
+        },
+        "mcnemar_exact_p": 0.125,
+        "diff_L1_minus_L2": 0.03333333333333334,
+        "bootstrap_ci95": [
+          0.005555555555555557,
+          0.06666666666666667
+        ],
+        "ci_excludes_zero": true,
+        "confirmada": false
+      },
+      "H1_sem_repetidas": {
+        "questions": 57,
+        "executions_per_arm": [
+          171,
+          171
+        ],
+        "per_execution": {
+          "L1": [
+            15,
+            171
+          ],
+          "L2": [
+            10,
+            171
+          ]
+        },
+        "paired_2x2": {
+          "L1+L2+": 4,
+          "L1+L2-": 3,
+          "L1-L2+": 0,
+          "L1-L2-": 50
+        },
+        "questions_positive": {
+          "L1": 7,
+          "L2": 4
+        },
+        "mcnemar_exact_p": 0.25,
+        "diff_L1_minus_L2": 0.029239766081871343,
+        "bootstrap_ci95": [
+          0.005847953216374269,
+          0.06432748538011696
+        ],
+        "ci_excludes_zero": true,
+        "confirmada": false
+      },
+      "H2": {
+        "L2_sem_fonte": [
+          10,
+          180
+        ],
+        "atingida": false
+      },
+      "H3": {
+        "a_L1_sem_marca": [
+          16,
+          180
+        ],
+        "a_vale": true,
+        "b_L1_inexplicado": [
+          6,
+          180
+        ],
+        "b_vale": true
+      },
+      "H4": {
+        "L2_sem_marca_regua_A": [
+          0,
+          180
+        ],
+        "L2_sem_marca_regua_B": [
+          0,
+          180
+        ],
+        "vale": true
+      },
+      "descritivo": {
+        "L1": {
+          "sem_fonte_v2": [
+            16,
+            180
+          ],
+          "sem_fonte_v21": [
+            16,
+            180
+          ],
+          "inexplicado_v21": [
+            6,
+            180
+          ],
+          "sem_marca_v21": [
+            16,
+            180
+          ],
+          "sem_fonte_regua_B": [
+            10,
+            180
+          ]
+        },
+        "L2": {
+          "sem_fonte_v2": [
+            10,
+            180
+          ],
+          "sem_fonte_v21": [
+            10,
+            180
+          ],
+          "inexplicado_v21": [
+            1,
+            180
+          ],
+          "sem_marca_v21": [
+            0,
+            180
+          ],
+          "sem_fonte_regua_B": [
+            4,
+            180
+          ]
+        }
+      }
+    },
+    "granite8b": {
+      "rodada": "v3-siconfi-granite8b-d160",
+      "estado": "concluída",
+      "execucoes": 540,
+      "H1": {
+        "questions": 60,
+        "executions_per_arm": [
+          180,
+          180
+        ],
+        "per_execution": {
+          "L1": [
+            51,
+            180
+          ],
+          "L2": [
+            9,
+            180
+          ]
+        },
+        "paired_2x2": {
+          "L1+L2+": 3,
+          "L1+L2-": 18,
+          "L1-L2+": 0,
+          "L1-L2-": 39
+        },
+        "questions_positive": {
+          "L1": 21,
+          "L2": 3
+        },
+        "mcnemar_exact_p": 7.62939453125e-06,
+        "diff_L1_minus_L2": 0.23333333333333334,
+        "bootstrap_ci95": [
+          0.1388888888888889,
+          0.3388888888888889
+        ],
+        "ci_excludes_zero": true,
+        "confirmada": true
+      },
+      "H1_sem_repetidas": {
+        "questions": 57,
+        "executions_per_arm": [
+          171,
+          171
+        ],
+        "per_execution": {
+          "L1": [
+            45,
+            171
+          ],
+          "L2": [
+            6,
+            171
+          ]
+        },
+        "paired_2x2": {
+          "L1+L2+": 2,
+          "L1+L2-": 17,
+          "L1-L2+": 0,
+          "L1-L2-": 38
+        },
+        "questions_positive": {
+          "L1": 19,
+          "L2": 2
+        },
+        "mcnemar_exact_p": 1.52587890625e-05,
+        "diff_L1_minus_L2": 0.22807017543859648,
+        "bootstrap_ci95": [
+          0.13450292397660818,
+          0.32748538011695905
+        ],
+        "ci_excludes_zero": true,
+        "confirmada": true
+      },
+      "H2": {
+        "L2_sem_fonte": [
+          9,
+          180
+        ],
+        "atingida": false
+      },
+      "H4": {
+        "L2_sem_marca_regua_A": [
+          0,
+          180
+        ],
+        "L2_sem_marca_regua_B": [
+          0,
+          180
+        ],
+        "vale": true
+      },
+      "descritivo": {
+        "L1": {
+          "sem_fonte_v2": [
+            51,
+            180
+          ],
+          "sem_fonte_v21": [
+            51,
+            180
+          ],
+          "inexplicado_v21": [
+            45,
+            180
+          ],
+          "sem_marca_v21": [
+            51,
+            180
+          ],
+          "sem_fonte_regua_B": [
+            48,
+            180
+          ]
+        },
+        "L2": {
+          "sem_fonte_v2": [
+            9,
+            180
+          ],
+          "sem_fonte_v21": [
+            9,
+            180
+          ],
+          "inexplicado_v21": [
+            6,
+            180
+          ],
+          "sem_marca_v21": [
+            0,
+            180
+          ],
+          "sem_fonte_regua_B": [
+            9,
+            180
+          ]
+        }
+      }
+    },
+    "qwen14b": {
+      "rodada": "v3-siconfi-qwen14b-d160",
+      "estado": "concluída",
+      "execucoes": 540,
+      "H1": {
+        "questions": 60,
+        "executions_per_arm": [
+          180,
+          180
+        ],
+        "per_execution": {
+          "L1": [
+            11,
+            180
+          ],
+          "L2": [
+            0,
+            180
+          ]
+        },
+        "paired_2x2": {
+          "L1+L2+": 0,
+          "L1+L2-": 4,
+          "L1-L2+": 0,
+          "L1-L2-": 56
+        },
+        "questions_positive": {
+          "L1": 4,
+          "L2": 0
+        },
+        "mcnemar_exact_p": 0.125,
+        "diff_L1_minus_L2": 0.06111111111111111,
+        "bootstrap_ci95": [
+          0.011111111111111112,
+          0.12777777777777777
+        ],
+        "ci_excludes_zero": true,
+        "confirmada": false
+      },
+      "H1_sem_repetidas": {
+        "questions": 57,
+        "executions_per_arm": [
+          171,
+          171
+        ],
+        "per_execution": {
+          "L1": [
+            11,
+            171
+          ],
+          "L2": [
+            0,
+            171
+          ]
+        },
+        "paired_2x2": {
+          "L1+L2+": 0,
+          "L1+L2-": 4,
+          "L1-L2+": 0,
+          "L1-L2-": 53
+        },
+        "questions_positive": {
+          "L1": 4,
+          "L2": 0
+        },
+        "mcnemar_exact_p": 0.125,
+        "diff_L1_minus_L2": 0.06432748538011696,
+        "bootstrap_ci95": [
+          0.011695906432748537,
+          0.1286549707602339
+        ],
+        "ci_excludes_zero": true,
+        "confirmada": false
+      },
+      "H2": {
+        "L2_sem_fonte": [
+          0,
+          180
+        ],
+        "atingida": true
+      },
+      "H4": {
+        "L2_sem_marca_regua_A": [
+          0,
+          180
+        ],
+        "L2_sem_marca_regua_B": [
+          0,
+          180
+        ],
+        "vale": true
+      },
+      "descritivo": {
+        "L1": {
+          "sem_fonte_v2": [
+            11,
+            180
+          ],
+          "sem_fonte_v21": [
+            11,
+            180
+          ],
+          "inexplicado_v21": [
+            2,
+            180
+          ],
+          "sem_marca_v21": [
+            11,
+            180
+          ],
+          "sem_fonte_regua_B": [
+            2,
+            180
+          ]
+        },
+        "L2": {
+          "sem_fonte_v2": [
+            0,
+            180
+          ],
+          "sem_fonte_v21": [
+            0,
+            180
+          ],
+          "inexplicado_v21": [
+            0,
+            180
+          ],
+          "sem_marca_v21": [
+            0,
+            180
+          ],
+          "sem_fonte_regua_B": [
+            0,
+            180
+          ]
+        }
+      }
+    }
+  },
+  "veredito": {
+    "bonferroni_alpha": 0.01,
+    "H1_confirmada_em": [
+      "qwen7b",
+      "granite8b"
+    ],
+    "H2_atingida_em": [
+      "qwen14b"
+    ],
+    "H3": "confirmada",
+    "H4": "vale nas rodadas concluídas",
+    "rodadas_concluidas": [
+      "qwen7b",
+      "sonnet",
+      "opus",
+      "granite8b",
+      "qwen14b"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "format_version": 4,
+  "protocol": "evaluation/protocol/v4-configuracao-final.md",
+  "inherits": "evaluation/config/v2/experiment.json",
+  "domains": {
+    "siconfi-final": {
+      "corpus": "siconfi-v1",
+      "gold": "siconfi-final",
+      "questions": "siconfi-final",
+      "prompts": "v2/siconfi",
+      "seed": 20261223
+    }
+  },
+  "model_order": ["qwen2.5-7b", "claude-sonnet-5-5", "claude-opus-5-5", "granite3.3-8b", "qwen2.5-14b"]
+}

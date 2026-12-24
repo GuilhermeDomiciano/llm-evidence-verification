@@ -27,3 +27,7 @@ class DomainPack:
     identifier_columns: frozenset[str]
     needed_unit: Callable[[dict[str, object]], str | None]
     questions: Callable[[], list[dict[str, object]]]
+    # D-160: como a frase nomeia cada coluna medida, e quais colunas identificam a
+    # linha por texto. Vazios, a ligação à célula fica desligada no domínio.
+    measure_labels: tuple[tuple[str, frozenset[str]], ...] = ()
+    text_identifier_columns: frozenset[str] = frozenset()

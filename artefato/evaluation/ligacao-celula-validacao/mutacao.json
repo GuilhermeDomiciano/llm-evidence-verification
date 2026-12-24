@@ -1,0 +1,631 @@
+{
+  "conjunto": "validacao",
+  "semente": 20261206,
+  "casos": 1000,
+  "verificadas": {
+    "sem ligação": {
+      "uma_coluna": {
+        "certa": [
+          300,
+          300
+        ],
+        "trocada": [
+          300,
+          300
+        ]
+      },
+      "duas_colunas": {
+        "certa": [
+          120,
+          120
+        ],
+        "trocada": [
+          120,
+          120
+        ]
+      },
+      "duas_funcoes": {
+        "certa": [
+          80,
+          80
+        ],
+        "trocada": [
+          80,
+          80
+        ]
+      }
+    },
+    "com ligação": {
+      "uma_coluna": {
+        "certa": [
+          295,
+          300
+        ],
+        "trocada": [
+          23,
+          300
+        ]
+      },
+      "duas_colunas": {
+        "certa": [
+          65,
+          120
+        ],
+        "trocada": [
+          0,
+          120
+        ]
+      },
+      "duas_funcoes": {
+        "certa": [
+          70,
+          80
+        ],
+        "trocada": [
+          0,
+          80
+        ]
+      }
+    }
+  },
+  "erros_com_ligacao": [
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Segundo os dados disponíveis, o orçamento aprovado na LOA para Segurança Pública em 2024 somava R$ 74008844,82, embora esse montante possa ter sido alterado por créditos adicionais ao longo do ano."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Segundo os dados disponíveis, o orçamento aprovado na LOA para Comércio e Serviços em 2019 somava R$ 9.128.435,71, embora esse montante possa ter sido alterado por créditos adicionais ao longo do ano."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Segundo os dados disponíveis, o orçamento aprovado na LOA para Saúde em 2018 somava R$ 198270224,09, embora esse montante possa ter sido alterado por créditos adicionais ao longo do ano."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Segundo os dados disponíveis, o orçamento aprovado na LOA para Gestão Ambiental em 2018 somava R$ 3.721.333,24, embora esse montante possa ter sido alterado por créditos adicionais ao longo do ano."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Segundo os dados disponíveis, o orçamento aprovado na LOA para Trabalho em 2023 somava R$ 1.086.406,33, embora esse montante possa ter sido alterado por créditos adicionais ao longo do ano."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Na Lei Orçamentária de 2018, a área de Agricultura recebeu uma previsão inicial de R$ 15673475,74, valor que serve de ponto de partida para comparar com a execução."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Na Lei Orçamentária de 2022, a área de Segurança Pública recebeu uma previsão inicial de R$ 48475899,22, valor que serve de ponto de partida para comparar com a execução."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Na Lei Orçamentária de 2017, a área de Urbanismo recebeu uma previsão inicial de R$ 130667456,24, valor que serve de ponto de partida para comparar com a execução."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Na Lei Orçamentária de 2022, a área de Educação recebeu uma previsão inicial de R$ 492983480,81, valor que serve de ponto de partida para comparar com a execução."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Na Lei Orçamentária de 2025, a área de Assistência Social recebeu uma previsão inicial de R$ 44.019.414,95, valor que serve de ponto de partida para comparar com a execução."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "O município reservou, na peça orçamentária original de 2017, R$ 4.095.869,37 para a função Desporto e Lazer [fonte: tabela de despesa por função]."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "O município reservou, na peça orçamentária original de 2018, R$ 6.743.656,24 para a função Habitação [fonte: tabela de despesa por função]."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "O município reservou, na peça orçamentária original de 2019, R$ 309.376.070,78 para a função Educação [fonte: tabela de despesa por função]."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "O município reservou, na peça orçamentária original de 2025, R$ 20.183.166,43 para a função Cultura [fonte: tabela de despesa por função]."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "O município reservou, na peça orçamentária original de 2021, R$ 8289508,75 para a função Cultura [fonte: tabela de despesa por função]."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Considerando as alterações orçamentárias ao longo de 2019, o total autorizado para Comunicações passou a ser R$ 10632900."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Considerando as alterações orçamentárias ao longo de 2018, o total autorizado para Trabalho passou a ser R$ 2695664,46."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Considerando as alterações orçamentárias ao longo de 2017, o total autorizado para Direitos da Cidadania passou a ser R$ 573714,16."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Considerando as alterações orçamentárias ao longo de 2019, o total autorizado para Saneamento passou a ser R$ 43821000."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Considerando as alterações orçamentárias ao longo de 2024, o total autorizado para Previdência Social passou a ser R$ 85.634.608."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em termos de empenho, isto é, da reserva formal de dotação para uma despesa, Legislativa registrou R$ 46.242.050,50 em 2022."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Em termos de empenho, isto é, da reserva formal de dotação para uma despesa, Legislativa registrou R$ 44.300.000 em 2022."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em termos de empenho, isto é, da reserva formal de dotação para uma despesa, Transporte registrou R$ 14312001,65 em 2022."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em termos de empenho, isto é, da reserva formal de dotação para uma despesa, Cultura registrou R$ 12.007.632,89 em 2020."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em termos de empenho, isto é, da reserva formal de dotação para uma despesa, Saúde registrou R$ 316.680.779,78 em 2021."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Em termos de empenho, isto é, da reserva formal de dotação para uma despesa, Saúde registrou R$ 221.788.552 em 2021."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em termos de empenho, isto é, da reserva formal de dotação para uma despesa, Legislativa registrou R$ 68431111,81 em 2025."
+    },
+    {
+      "tipo": "uma_coluna",
+      "caso": "trocada",
+      "veredito": "supported",
+      "texto": "Em termos de empenho, isto é, da reserva formal de dotação para uma despesa, Legislativa registrou R$ 67202932 em 2025."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "O orçamento de Habitação em 2021 passou de R$ 8.238.800, na LOA, para R$ 10.127.809,08 após os créditos adicionais."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "O orçamento de Urbanismo em 2024 passou de R$ 395737410, na LOA, para R$ 478537464,88 após os créditos adicionais."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "O orçamento de Segurança Pública em 2021 passou de R$ 38.796.079, na LOA, para R$ 45.505.628,25 após os créditos adicionais."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "O orçamento de Administração em 2022 passou de R$ 109.140.368, na LOA, para R$ 147.239.407,31 após os créditos adicionais."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "O orçamento de Segurança Pública em 2022 passou de R$ 46347649, na LOA, para R$ 52324860,88 após os créditos adicionais."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "A dotação inicial e a dotação atualizada de Urbanismo em 2019 foram, respectivamente, R$ 154.671.110 e R$ 168.329.839,36."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "A dotação inicial e a dotação atualizada de Agricultura em 2017 foram, respectivamente, R$ 18775726 e R$ 21393765,59."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "A dotação inicial e a dotação atualizada de Habitação em 2023 foram, respectivamente, R$ 10.673.597 e R$ 10.030.137,06."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "A dotação inicial e a dotação atualizada de Desporto e Lazer em 2021 foram, respectivamente, R$ 7694207 e R$ 8581387,59."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "A dotação inicial e a dotação atualizada de Essencial à Justiça em 2017 foram, respectivamente, R$ 11379032 e R$ 9339297,95."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Dotação inicial e empenhado de Agricultura em 2018: R$ 17943531 e R$ 14656555,79, respectivamente."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Dotação inicial e empenhado de Habitação em 2022: R$ 9.039.040 e R$ 38.913.145,56, respectivamente."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Dotação inicial e empenhado de Habitação em 2018: R$ 11391575 e R$ 6743656,24, respectivamente."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Dotação inicial e empenhado de Comunicações em 2021: R$ 10457000 e R$ 11317471,67, respectivamente."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Dotação inicial e empenhado de Comércio e Serviços em 2018: R$ 9363690 e R$ 6827355,21, respectivamente."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "A função Legislativa começou 2017 com dotação inicial de R$ 34200000 e terminou com R$ 34667412,87 liquidados."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "A função Cultura começou 2020 com dotação inicial de R$ 6.515.625 e terminou com R$ 11.915.959,86 liquidados."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "A função Cultura começou 2018 com dotação inicial de R$ 6434200 e terminou com R$ 9625129,27 liquidados."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "A função Saneamento começou 2021 com dotação inicial de R$ 44910012 e terminou com R$ 40385982,08 liquidados."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "A função Urbanismo começou 2018 com dotação inicial de R$ 211970267 e terminou com R$ 100526783,53 liquidados."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Do orçamento aprovado na LOA para Desporto e Lazer em 2024 (R$ 16550651), a despesa executada na fase de liquidação foi de R$ 13391205,67."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Do orçamento aprovado na LOA para Previdência Social em 2019 (R$ 38.926.300), a despesa executada na fase de liquidação foi de R$ 47.057.570,20."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Do orçamento aprovado na LOA para Cultura em 2019 (R$ 10853900), a despesa executada na fase de liquidação foi de R$ 9260716,31."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Do orçamento aprovado na LOA para Legislativa em 2025 (R$ 67202932), a despesa executada na fase de liquidação foi de R$ 68139007,67."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Do orçamento aprovado na LOA para Cultura em 2023 (R$ 16371091), a despesa executada na fase de liquidação foi de R$ 20037740,42."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em 2020, Urbanismo tinha dotação atualizada de R$ 234.196.928,39, dos quais R$ 181.762.007,32 foram empenhados."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em 2020, Ciência e Tecnologia tinha dotação atualizada de R$ 2280383,97, dos quais R$ 591191,38 foram empenhados."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em 2018, Agricultura tinha dotação atualizada de R$ 15673475,74, dos quais R$ 14656555,79 foram empenhados."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em 2021, Assistência Social tinha dotação atualizada de R$ 39.071.012,58, dos quais R$ 32.206.548,75 foram empenhados."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em 2018, Segurança Pública tinha dotação atualizada de R$ 33.433.358,69, dos quais R$ 31.119.982,04 foram empenhados."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Com R$ 22.122.842,06 empenhados, contra R$ 23.935.546,23 de orçamento após créditos adicionais, Agricultura fechou o exercício de 2021."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Com R$ 9.194.776,28 empenhados, contra R$ 9.448.869,52 de orçamento após créditos adicionais, Essencial à Justiça fechou o exercício de 2021."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Com R$ 17.645.221,28 empenhados, contra R$ 19.352.355,58 de orçamento após créditos adicionais, Cultura fechou o exercício de 2022."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Com R$ 39.942.991,51 empenhados, contra R$ 45.505.628,25 de orçamento após créditos adicionais, Segurança Pública fechou o exercício de 2021."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Com R$ 491885146,21 empenhados, contra R$ 492983480,81 de orçamento após créditos adicionais, Educação fechou o exercício de 2022."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em 2018, Habitação liquidou R$ 6732456,24 de um orçamento autorizado de R$ 11952179,35."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em 2018, Essencial à Justiça liquidou R$ 9.777.084,75 de um orçamento autorizado de R$ 9.899.711,23."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em 2019, Saúde liquidou R$ 215.400.040,18 de um orçamento autorizado de R$ 240.777.500,68."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em 2020, Educação liquidou R$ 318992669,19 de um orçamento autorizado de R$ 336437820,76."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em 2018, Cultura liquidou R$ 9.625.129,27 de um orçamento autorizado de R$ 10.690.138,65."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em 2020, a função Segurança Pública teve R$ 42.448.927,38 empenhados e R$ 41.306.371,60 liquidados."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em 2021, a função Comércio e Serviços teve R$ 5935033,62 empenhados e R$ 5843465,22 liquidados."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em 2022, a função Saneamento teve R$ 47238037,85 empenhados e R$ 46701519,89 liquidados."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em 2017, a função Cultura teve R$ 8.716.638,89 empenhados e R$ 8.617.336,16 liquidados."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Em 2022, a função Segurança Pública teve R$ 50.567.117,85 empenhados e R$ 48.475.899,22 liquidados."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Empenhado e liquidado de Desporto e Lazer em 2024: R$ 14456989,63 e R$ 13391205,67, respectivamente."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Empenhado e liquidado de Previdência Social em 2023: R$ 90.426.591,22 e R$ 89.792.093,38, respectivamente."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Empenhado e liquidado de Urbanismo em 2025: R$ 326.346.502,93 e R$ 321.377.379,30, respectivamente."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Empenhado e liquidado de Administração em 2024: R$ 157307450,05 e R$ 154565811,73, respectivamente."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Empenhado e liquidado de Assistência Social em 2021: R$ 32206548,75 e R$ 31771317,80, respectivamente."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Dos R$ 38.809.170,35 empenhados em Comércio e Serviços no exercício de 2023, R$ 37.686.067,51 chegaram à fase de liquidação."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Dos R$ 180.610.290,45 empenhados em Urbanismo no exercício de 2021, R$ 179.102.615,66 chegaram à fase de liquidação."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Dos R$ 26.063.466,61 empenhados em Agricultura no exercício de 2022, R$ 25.044.651,72 chegaram à fase de liquidação."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Dos R$ 4.071.790,60 empenhados em Gestão Ambiental no exercício de 2019, R$ 3.983.411,32 chegaram à fase de liquidação."
+    },
+    {
+      "tipo": "duas_colunas",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Dos R$ 591191,38 empenhados em Ciência e Tecnologia no exercício de 2020, R$ 199572,74 chegaram à fase de liquidação."
+    },
+    {
+      "tipo": "duas_funcoes",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Na LOA de 2025, Urbanismo e Educação receberam dotações iniciais de R$ 430729799 e R$ 657070356, respectivamente."
+    },
+    {
+      "tipo": "duas_funcoes",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Na LOA de 2025, Trabalho e Comércio e Serviços receberam dotações iniciais de R$ 1.357.000 e R$ 30.568.551, respectivamente."
+    },
+    {
+      "tipo": "duas_funcoes",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Na LOA de 2017, Essencial à Justiça e Gestão Ambiental receberam dotações iniciais de R$ 11379032 e R$ 4699510, respectivamente."
+    },
+    {
+      "tipo": "duas_funcoes",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Na LOA de 2025, Urbanismo e Trabalho receberam dotações iniciais de R$ 430.729.799 e R$ 1.357.000, respectivamente."
+    },
+    {
+      "tipo": "duas_funcoes",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Na LOA de 2025, Assistência Social e Gestão Ambiental receberam dotações iniciais de R$ 54.614.387 e R$ 12.317.485, respectivamente."
+    },
+    {
+      "tipo": "duas_funcoes",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Assistência Social e Gestão Ambiental liquidaram, respectivamente, R$ 43439531,48 e R$ 8778061,32 no exercício de 2024."
+    },
+    {
+      "tipo": "duas_funcoes",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Trabalho e Administração liquidaram, respectivamente, R$ 72.777,72 e R$ 190.451.231,98 no exercício de 2025."
+    },
+    {
+      "tipo": "duas_funcoes",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Previdência Social e Educação liquidaram, respectivamente, R$ 37016491,80 e R$ 268453565,83 no exercício de 2018."
+    },
+    {
+      "tipo": "duas_funcoes",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Essencial à Justiça e Comunicações liquidaram, respectivamente, R$ 8629142,98 e R$ 8965304,68 no exercício de 2019."
+    },
+    {
+      "tipo": "duas_funcoes",
+      "caso": "certa",
+      "veredito": "neutral",
+      "texto": "Segurança Pública e Gestão Ambiental liquidaram, respectivamente, R$ 31102682,04 e R$ 3599402,17 no exercício de 2018."
+    }
+  ]
+}

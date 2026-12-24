@@ -1,0 +1,432 @@
+{
+  "uma_coluna": [
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Em {ano}, a dotação inicial da função {funcao} foi de {valor}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "A função {funcao} começou o exercício de {ano} com dotação inicial de {valor}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "{valor} foi o crédito inicial previsto para {funcao} na LOA de {ano}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Segundo os dados disponíveis, o orçamento aprovado na LOA para {funcao} em {ano} somava {valor}, embora esse montante possa ter sido alterado por créditos adicionais ao longo do ano."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "- {funcao} ({ano}): dotação inicial de {valor}"
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "| {ano} | {funcao} | Dotação inicial | {valor} |"
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "exercicio={ano}; funcao={funcao}; dotacao_inicial={valor}"
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Na Lei Orçamentária de {ano}, a área de {funcao} recebeu uma previsão inicial de {valor}, valor que serve de ponto de partida para comparar com a execução."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Dotação inicial de {funcao} em {ano}: {valor}"
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Antes de qualquer suplementação, {funcao} contava com {valor} de dotação inicial no exercício de {ano}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "O município reservou, na peça orçamentária original de {ano}, {valor} para a função {funcao} [fonte: tabela de despesa por função]."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Para {funcao}, a dotação inicial (isto é, o valor fixado na LOA antes de créditos adicionais) chegou a {valor} em {ano}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Olhando apenas para o crédito inicial, {funcao} partiu de {valor} em {ano}, segundo a tabela consultada."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "A dotação inicial, de {valor}, foi o montante que a LOA de {ano} destinou a {funcao}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Com base nos dados do exercício {ano}, posso informar que a dotação inicial da função {funcao} era de {valor}; recomendo conferir no portal da transparência eventuais alterações posteriores."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Em {ano}, a dotação atualizada da função {funcao} chegou a {valor}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Após os créditos adicionais, o orçamento de {funcao} em {ano} ficou em {valor}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "{valor} é o crédito autorizado para {funcao} no exercício de {ano}, já considerando suplementações e anulações."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "- {funcao}, {ano}: dotação atualizada de {valor}"
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "| {funcao} | {ano} | Dotação atualizada | {valor} |"
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "funcao={funcao} | exercicio={ano} | dotacao_atualizada={valor}"
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "A função {funcao}, cujo orçamento após créditos adicionais somou {valor} em {ano}, teve seu limite de gasto revisto durante o exercício."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Dotação atualizada ({funcao}, {ano}): {valor}"
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Considerando as alterações orçamentárias ao longo de {ano}, o total autorizado para {funcao} passou a ser {valor}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Vale notar que a dotação atualizada de {funcao}, de {valor} em {ano}, reflete o orçamento vigente ao fim do período, e não a previsão original da LOA."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "No fechamento de {ano}, {funcao} dispunha de {valor} em dotação atualizada [dados do relatório de despesa por função]."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "O crédito autorizado final para {funcao}, em {ano}, foi de {valor}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Para {funcao} em {ano}, o valor autorizado depois de suplementações (dotação atualizada) foi {valor}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Se a pergunta se refere ao orçamento autorizado, e não ao inicialmente previsto, a resposta para {funcao} em {ano} é {valor} de dotação atualizada."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Segundo a tabela, {valor} correspondem à dotação atualizada de {funcao} no exercício {ano}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "Em {ano}, foram empenhados {valor} na função {funcao}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "A despesa empenhada em {funcao} no exercício de {ano} totalizou {valor}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "{valor} foi o montante empenhado pela prefeitura em {funcao} ao longo de {ano}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "- {funcao} ({ano}): empenhado {valor}"
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "| {ano} | {funcao} | Empenhado | {valor} |"
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "exercicio={ano}, funcao={funcao}, empenhado={valor}"
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "O valor comprometido por meio de empenho em {funcao} chegou a {valor} em {ano}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "Empenhos na função {funcao} em {ano}: {valor}"
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "Em termos de empenho, isto é, da reserva formal de dotação para uma despesa, {funcao} registrou {valor} em {ano}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "A função {funcao} teve {valor} em despesas empenhadas no ano de {ano}, de acordo com os dados consultados."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "Os dados indicam que o empenhado em {funcao} foi de {valor} em {ano}, mas convém lembrar que empenho não significa que o serviço já tenha sido entregue."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "Na fase de empenho, {funcao} somou {valor} no exercício {ano} [tabela de despesa por função]."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "A prefeitura empenhou, em {ano}, {valor} na área de {funcao}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "Quanto à execução de {funcao} em {ano}, o total empenhado (primeiro estágio da despesa) foi de {valor}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "Do orçamento de {funcao} em {ano}, foram efetivamente empenhados {valor}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "Em {ano}, a despesa liquidada na função {funcao} foi de {valor}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "{funcao} teve {valor} em despesas liquidadas no exercício de {ano}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "{valor} foi o total liquidado em {funcao} durante {ano}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "- {funcao}, {ano}: liquidado {valor}"
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "| {funcao} | {ano} | Liquidado | {valor} |"
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "funcao={funcao}; exercicio={ano}; liquidado={valor}"
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "A despesa executada na fase de liquidação, para {funcao} em {ano}, alcançou {valor}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "Liquidado em {funcao} no exercício {ano}: {valor}"
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "Considerando apenas o que já foi liquidado, ou seja, despesas cujo serviço ou entrega foi verificado, {funcao} acumulou {valor} em {ano}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "O valor liquidado de {funcao}, de {valor} em {ano}, é o melhor indicador da despesa efetivamente realizada na função."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "Em {ano}, a prefeitura liquidou {valor} em despesas da área de {funcao} [fonte: despesa por função]."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "Pelos dados disponíveis, a liquidação em {funcao} somou {valor} em {ano}, embora parte desse montante possa ainda não ter sido paga."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "A função {funcao}, com {valor} liquidados em {ano}, teve sua despesa reconhecida nesse montante."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "Quanto à execução de {funcao}, a liquidação de {ano} totalizou {valor}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "No estágio de liquidação, foram reconhecidos {valor} em despesas de {funcao} no exercício de {ano}."
+    }
+  ],
+  "duas_colunas": [
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "dotacao_atualizada",
+      "molde": "Em {ano}, a função {funcao} teve dotação inicial de {valor_a} e dotação atualizada de {valor_b}."
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "dotacao_atualizada",
+      "molde": "O orçamento de {funcao} em {ano} passou de {valor_a}, na LOA, para {valor_b} após os créditos adicionais."
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "dotacao_atualizada",
+      "molde": "| {funcao} | {ano} | Dotação inicial: {valor_a} | Dotação atualizada: {valor_b} |"
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "dotacao_atualizada",
+      "molde": "A dotação inicial e a dotação atualizada de {funcao} em {ano} foram, respectivamente, {valor_a} e {valor_b}."
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "empenhado",
+      "molde": "Para {funcao}, a LOA de {ano} previu {valor_a} de crédito inicial, e o empenhado chegou a {valor_b}."
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "empenhado",
+      "molde": "exercicio={ano}; funcao={funcao}; dotacao_inicial={valor_a}; empenhado={valor_b}"
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "empenhado",
+      "molde": "Em {ano}, {funcao} empenhou {valor_b} diante de uma dotação inicial de {valor_a}."
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "empenhado",
+      "molde": "Dotação inicial e empenhado de {funcao} em {ano}: {valor_a} e {valor_b}, respectivamente."
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "liquidado",
+      "molde": "A função {funcao} começou {ano} com dotação inicial de {valor_a} e terminou com {valor_b} liquidados."
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "liquidado",
+      "molde": "- {funcao} ({ano}): dotação inicial {valor_a}; liquidado {valor_b}"
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "liquidado",
+      "molde": "Do orçamento aprovado na LOA para {funcao} em {ano} ({valor_a}), a despesa executada na fase de liquidação foi de {valor_b}."
+    },
+    {
+      "coluna_a": "dotacao_inicial",
+      "coluna_b": "liquidado",
+      "molde": "Em {ano}, foram liquidados {valor_b} em {funcao}, frente a um crédito inicial de {valor_a}."
+    },
+    {
+      "coluna_a": "dotacao_atualizada",
+      "coluna_b": "empenhado",
+      "molde": "Em {ano}, {funcao} tinha dotação atualizada de {valor_a}, dos quais {valor_b} foram empenhados."
+    },
+    {
+      "coluna_a": "dotacao_atualizada",
+      "coluna_b": "empenhado",
+      "molde": "| {ano} | {funcao} | Dotação atualizada: {valor_a} | Empenhado: {valor_b} |"
+    },
+    {
+      "coluna_a": "dotacao_atualizada",
+      "coluna_b": "empenhado",
+      "molde": "O crédito autorizado para {funcao} em {ano} foi de {valor_a}, e o total empenhado, de {valor_b}."
+    },
+    {
+      "coluna_a": "dotacao_atualizada",
+      "coluna_b": "empenhado",
+      "molde": "Com {valor_b} empenhados, contra {valor_a} de orçamento após créditos adicionais, {funcao} fechou o exercício de {ano}."
+    },
+    {
+      "coluna_a": "dotacao_atualizada",
+      "coluna_b": "liquidado",
+      "molde": "A dotação atualizada de {funcao} em {ano} foi {valor_a}, enquanto o liquidado ficou em {valor_b}."
+    },
+    {
+      "coluna_a": "dotacao_atualizada",
+      "coluna_b": "liquidado",
+      "molde": "funcao={funcao} | exercicio={ano} | dotacao_atualizada={valor_a} | liquidado={valor_b}"
+    },
+    {
+      "coluna_a": "dotacao_atualizada",
+      "coluna_b": "liquidado",
+      "molde": "Em {ano}, {funcao} liquidou {valor_b} de um orçamento autorizado de {valor_a}."
+    },
+    {
+      "coluna_a": "dotacao_atualizada",
+      "coluna_b": "liquidado",
+      "molde": "Comparando o crédito autorizado ({valor_a}) com a despesa liquidada ({valor_b}), a função {funcao} mostra o grau de execução do exercício de {ano}."
+    },
+    {
+      "coluna_a": "empenhado",
+      "coluna_b": "liquidado",
+      "molde": "Em {ano}, a função {funcao} teve {valor_a} empenhados e {valor_b} liquidados."
+    },
+    {
+      "coluna_a": "empenhado",
+      "coluna_b": "liquidado",
+      "molde": "Empenhado e liquidado de {funcao} em {ano}: {valor_a} e {valor_b}, respectivamente."
+    },
+    {
+      "coluna_a": "empenhado",
+      "coluna_b": "liquidado",
+      "molde": "- {funcao} ({ano}): empenhado {valor_a}, liquidado {valor_b}"
+    },
+    {
+      "coluna_a": "empenhado",
+      "coluna_b": "liquidado",
+      "molde": "Dos {valor_a} empenhados em {funcao} no exercício de {ano}, {valor_b} chegaram à fase de liquidação."
+    }
+  ],
+  "duas_funcoes": [
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Em {ano}, a dotação inicial de {funcao_a} foi de {valor_a}, enquanto a de {funcao_b} foi de {valor_b}."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "Na LOA de {ano}, {funcao_a} e {funcao_b} receberam dotações iniciais de {valor_a} e {valor_b}, respectivamente."
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "| {ano} | Dotação inicial | {funcao_a}: {valor_a} | {funcao_b}: {valor_b} |"
+    },
+    {
+      "coluna": "dotacao_inicial",
+      "molde": "O crédito inicial previsto para {funcao_b} em {ano} ({valor_b}) pode ser comparado ao de {funcao_a} ({valor_a})."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Após os créditos adicionais de {ano}, a dotação atualizada de {funcao_a} ficou em {valor_a} e a de {funcao_b}, em {valor_b}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Dotação atualizada em {ano}: {funcao_a} com {valor_a}; {funcao_b} com {valor_b}"
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "{valor_b} foi a dotação atualizada de {funcao_b} em {ano}, ao passo que {funcao_a} contou com {valor_a}."
+    },
+    {
+      "coluna": "dotacao_atualizada",
+      "molde": "Entre as funções consultadas, o orçamento autorizado de {ano} foi de {valor_a} para {funcao_a} e de {valor_b} para {funcao_b}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "Em {ano}, foram empenhados {valor_a} em {funcao_a} e {valor_b} em {funcao_b}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "- Empenhado em {ano}: {funcao_a} {valor_a}; {funcao_b} {valor_b}"
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "O empenhado de {funcao_b} em {ano} foi de {valor_b}; o de {funcao_a}, de {valor_a}."
+    },
+    {
+      "coluna": "empenhado",
+      "molde": "exercicio={ano} | coluna=empenhado | {funcao_a}={valor_a} | {funcao_b}={valor_b}"
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "A despesa liquidada em {ano} foi de {valor_a} na função {funcao_a} e de {valor_b} na função {funcao_b}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "{funcao_a} e {funcao_b} liquidaram, respectivamente, {valor_a} e {valor_b} no exercício de {ano}."
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "| {ano} | Liquidado | {funcao_a} | {valor_a} | {funcao_b} | {valor_b} |"
+    },
+    {
+      "coluna": "liquidado",
+      "molde": "Na fase de liquidação, {funcao_b} somou {valor_b} em {ano}, frente a {valor_a} de {funcao_a} [despesa por função]."
+    }
+  ]
+}

@@ -5,12 +5,11 @@ from time import perf_counter
 from evidence_governance.audit import JsonlHashChainAudit
 from evidence_governance.corpus import Corpus
 from evidence_governance.domain import Decision
-from evidence_governance.domains import get_pack
 from evidence_governance.generators import call_record
 from evidence_governance.pipeline import GovernancePipeline
 from evidence_governance.policy import split_sentences
 from evidence_governance.retrieval import LexicalRetriever
-from evidence_governance.verification import ControlledVerifier, derivable_values
+from evidence_governance.verification import governed_verifier
 
 ARM_COMPLETED = "arm_completed"
 
@@ -142,11 +141,7 @@ def run_l2(
     result = GovernancePipeline(
         retriever=LexicalRetriever(corpus.units),
         generator=generator,
-        verifier=ControlledVerifier(
-            corpus.contexts,
-            derivable_values(corpus.units),
-            get_pack(corpus.domain).identifier_columns,
-        ),
+        verifier=governed_verifier(corpus),
         audit=JsonlHashChainAudit(audit_path),
         inference=inference,  # type: ignore[arg-type]
     ).run(question, corpus, top_k=top_k)

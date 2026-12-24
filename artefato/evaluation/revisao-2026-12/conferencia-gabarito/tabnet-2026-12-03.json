@@ -1,0 +1,26 @@
+{
+ "fonte": "TabNet/DATASUS, Morbidade Hospitalar do SUS - por local de residência - Tocantins (http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sih/cnv/nrto.def)",
+ "consultado_em": "2026-12-03",
+ "como": "POST no formulário do TabNet (tabcgi.exe?sih/cnv/nrto.def), formato 'Colunas separadas por ;', Conteúdo Internações, Município 172100 PALMAS, Capítulo CID-10 XV. Gravidez parto e puerpério, demais filtros em Todas as categorias.",
+ "uso": "Somente para o autor: separa divergência do conferente em relação ao TabNet (erro de leitura) de divergência estrutural entre corpus (microdados RDTO) e TabNet (residentes internados fora do TO e reprocessamentos). Não entregar ao conferente.",
+ "tabelas": {
+  "A_anual": {
+   "linha": "Ano processamento",
+   "coluna": "Não ativa",
+   "periodos": "Jan/2008 a Dez/2025",
+   "texto": "\"Ano processamento\";\"Internações\"\n\"2008\";4137\n\"2009\";4549\n\"2010\";4441\n\"2011\";4604\n\"2012\";5151\n\"2013\";4881\n\"2014\";5188\n\"2015\";4241\n\"2016\";5086\n\"2017\";4142\n\"2018\";2766\n\"2019\";5083\n\"2020\";4336\n\"2021\";3743\n\"2022\";3152\n\"2023\";4320\n\"2024\";4557\n\"2025\";4325\n\"Total\";78702\n&"
+  },
+  "B_anual_faixa": {
+   "linha": "Ano processamento",
+   "coluna": "Faixa Etária 2",
+   "periodos": "Jan/2008 a Dez/2025",
+   "texto": "\"Ano processamento\";\"Menor 1 ano\";\"1 a 4 anos\";\"10 a 14 anos\";\"15 a 19 anos\";\"20 a 24 anos\";\"25 a 29 anos\";\"30 a 34 anos\";\"35 a 39 anos\";\"40 a 44 anos\";\"45 a 49 anos\";\"50 a 54 anos\";\"55 a 59 anos\";\"60 a 64 anos\";\"65 a 69 anos\";\"70 a 74 anos\";\"75 a 79 anos\";\"Total\"\n\"2008\";1;-;35;873;1389;1055;567;166;43;6;2;-;-;-;-;-;4137\n\"2009\";-;-;45;942;1451;1145;634;272;55;5;-;-;-;-;-;-;4549\n\"2010\";-;-;38;848;1397;1146;672;276;62;2;-;-;-;-;-;-;4441\n\"2011\";1;1;55;840;1404;1226;717;264;88;8;-;-;-;-;-;-;4604\n\"2012\";1;-;51;947;1585;1309;780;393;73;10;2;-;-;-;-;-;5151\n\"2013\";-;-;44;842;1390;1302;837;363;92;10;1;-;-;-;-;-;4881\n\"2014\";1;-;41;949;1437;1270;925;451;104;6;1;-;2;1;-;-;5188\n\"2015\";-;-;37;771;1255;1010;712;358;82;8;2;1;-;4;1;-;4241\n\"2016\";-;-;35;871;1455;1243;864;489;120;7;2;-;-;-;-;-;5086\n\"2017\";-;-;25;664;1171;1053;739;370;102;12;3;2;-;-;1;-;4142\n\"2018\";1;-;19;392;765;733;495;287;70;4;-;-;-;-;-;-;2766\n\"2019\";8;-;36;697;1448;1266;934;534;143;14;-;1;2;-;-;-;5083\n\"2020\";2;-;37;662;1222;1131;771;399;100;10;2;-;-;-;-;-;4336\n\"2021\";2;-;23;519;1050;903;726;381;128;10;1;-;-;-;-;-;3743\n\"2022\";-;-;12;351;858;854;572;362;129;11;1;2;-;-;-;-;3152\n\"2023\";3;-;23;521;1206;1178;788;480;114;6;-;1;-;-;-;-;4320\n\"2024\";1;-;22;575;1279;1288;752;488;136;16;-;-;-;-;-;-;4557\n\"2025\";-;-;16;576;1176;1197;770;444;137;8;-;-;-;-;-;1;4325\n\"Total\";21;1;594;12840;22938;20309;13255;6777;1778;153;17;7;4;5;2;1;78702\n&"
+  },
+  "C_mensal": {
+   "linha": "Ano/mês processamento",
+   "coluna": "Não ativa",
+   "periodos": "Jan/2008 a Dez/2011",
+   "texto": "\"Ano/mês processamento\";\"Internações\"\n\"2008\";4137\n\"..Janeiro/2008\";285\n\"..Fevereiro/2008\";418\n\"..Março/2008\";345\n\"..Abril/2008\";350\n\"..Maio/2008\";329\n\"..Junho/2008\";331\n\"..Julho/2008\";322\n\"..Agosto/2008\";337\n\"..Setembro/2008\";339\n\"..Outubro/2008\";351\n\"..Novembro/2008\";399\n\"..Dezembro/2008\";331\n\"2009\";4549\n\"..Janeiro/2009\";370\n\"..Fevereiro/2009\";403\n\"..Março/2009\";372\n\"..Abril/2009\";349\n\"..Maio/2009\";452\n\"..Junho/2009\";386\n\"..Julho/2009\";411\n\"..Agosto/2009\";374\n\"..Setembro/2009\";384\n\"..Outubro/2009\";329\n\"..Novembro/2009\";358\n\"..Dezembro/2009\";361\n\"2010\";4441\n\"..Janeiro/2010\";355\n\"..Fevereiro/2010\";357\n\"..Março/2010\";350\n\"..Abril/2010\";349\n\"..Maio/2010\";411\n\"..Junho/2010\";394\n\"..Julho/2010\";315\n\"..Agosto/2010\";354\n\"..Setembro/2010\";384\n\"..Outubro/2010\";410\n\"..Novembro/2010\";374\n\"..Dezembro/2010\";388\n\"2011\";4604\n\"..Janeiro/2011\";377\n\"..Fevereiro/2011\";373\n\"..Março/2011\";356\n\"..Abril/2011\";220\n\"..Maio/2011\";333\n\"..Junho/2011\";444\n\"..Julho/2011\";441\n\"..Agosto/2011\";412\n\"..Setembro/2011\";390\n\"..Outubro/2011\";330\n\"..Novembro/2011\";431\n\"..Dezembro/2011\";497\n\"Total\";17731\n&"
+  }
+ }
+}

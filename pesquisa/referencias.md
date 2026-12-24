@@ -90,6 +90,8 @@ Evaluating Commercial AI Chatbots as News Intermediaries. **arXiv**, 2026. arXiv
 - ✅ **zha2023alignscore** *(validada 27 set. 2026 — entrada ABNT corrigida na seção final)* — ZHA, Y. et al. AlignScore: Evaluating Factual Consistency with a Unified Alignment Function. *ACL 2023*.
 
 ### Proveniência (fundamentos)
+
+- ✅ **reiter1978** *(validada 6 dez. 2026 pelo registro do DOI em api.crossref.org; a página da editora exige login)* — REITER, R. On closed world data bases. In: GALLAIRE, H.; MINKER, J. (ed.). **Logic and data bases**. Boston, MA: Springer US, 1978. p. 55-76. DOI: 10.1007/978-1-4684-3384-5_3. Usada para "mundo fechado" (D-156).
 - ✅ **cheney2009** *(validada 27 set. 2026 — entrada ABNT corrigida na seção final)* — CHENEY, J.; CHITICARIU, L.; TAN, W.-C. Provenance in Databases: Why, How, and Where. *Foundations and Trends in Databases*, 2009. (survey que sistematiza buneman2001)
 
 ### Ferramentas/infra (referência técnica, não necessariamente citação acadêmica)
@@ -264,6 +266,20 @@ Origem: `relatorios/busca-bibliografica-lacuna.md` (protocolo, registro das busc
 - ✅ **hall2026verifin**: `(HALL; SHOME; EIERS, 2026)`. HALL, B.; SHOME, S.; EIERS, W. VeriFin: a neurosymbolic framework for verifying LLM-generated financial claims. 2026. Preprint (arXiv:2608.10213). Disponível em: https://arxiv.org/abs/2608.10213. Acesso em: 2 dez. 2026. [página do arXiv aberta]
 - ✅ **solatorio2025pcn**: `(SOLATORIO, 2025)`. SOLATORIO, A. V. Proof-Carrying Numbers (PCN): a protocol for trustworthy numeric answers from LLMs via claim verification. 2025. Preprint (arXiv:2509.06902). Disponível em: https://arxiv.org/abs/2509.06902. Acesso em: 2 dez. 2026. [página do arXiv aberta; achado incidental, fora das bases da busca]
 
+**Embasamento metodológico (07/12/2026, D-162).** Metadados conferidos no Crossref e resumo no Semantic Scholar nesta data; referência completa em `artigo/artigo.md`.
+- ✅ **mcnemar1947**: `(MCNEMAR, 1947)`. DOI 10.1007/BF02295996. Sustenta: teste exato pareado por pergunta.
+- ✅ **efron1979**: `(EFRON, 1979)`. DOI 10.1214/aos/1176344552. Sustenta: bootstrap sobre as perguntas.
+- ✅ **dunn1961**: `(DUNN, 1961)`. DOI 10.1080/01621459.1961.10482090. Sustenta: correção de Bonferroni.
+- ✅ **fleiss1971**: `(FLEISS, 1971)`. DOI 10.1037/h0031619. Sustenta: kappa de vários leitores.
+- ✅ **horvitz1952**: `(HORVITZ; THOMPSON, 1952)`. DOI 10.1080/01621459.1952.10483446. Sustenta: pesos inversos à probabilidade de inclusão.
+- ✅ **etikan2016**: `(ETIKAN; MUSA; ALKASSIM, 2016)`. DOI 10.11648/j.ajtas.20160501.11. Sustenta: amostragem por conveniência; resumo: não representa a população, sem generalização.
+- ✅ **norman2010**: `(NORMAN, 2010)`. DOI 10.1007/s10459-010-9222-y. Sustenta: resumo: estatística paramétrica é robusta em escalas tipo Likert.
+- ✅ **pennycook2020**: `(PENNYCOOK et al., 2020)`. DOI 10.1287/mnsc.2019.3478. Sustenta: resumo: avisos em parte das manchetes fazem as sem aviso parecerem mais corretas (efeito da verdade implícita).
+- ✅ **kim2024**: `(KIM et al., 2024)`. DOI 10.1145/3630106.3658941. Sustenta: resumo: incerteza em primeira pessoa reduz confiança e concordância com respostas erradas; impessoal tem efeito mais fraco.
+- ✅ **parasuraman2010**: `(PARASURAMAN; MANZEY, 2010)`. DOI 10.1177/0018720810376055. Sustenta: resumo: complacência e viés de automação dependem da atenção.
+- ✅ **wong2011**: `(WONG, 2011)`. DOI 10.1038/nmeth.1618. Sustenta: só título e legenda da figura 2 acessíveis (paywall): "Colors optimized for color-blind individuals".
+- ⏳ **landis1977**: LANDIS, J. R.; KOCH, G. G. Biometrics, v. 33, n. 1, p. 159-174, 1977. DOI 10.2307/2529310. [NÃO CITAR por ora: metadados conferidos, mas a escala de interpretação do kappa (p. 165) não foi acessada no original; só fontes secundárias. Uso só verbal na banca.]
+
 **Abertas, não citadas (podem ampliar o quadro):** Alvarez et al. (2026, ProvenanceGuard, arXiv:2606.18037); Gupta (2026, VERITYGATE, GroundLM, p. 56-71); Nam, Jeong e Kim (2026, arXiv:2606.09500); Rezgui, Saeed e Papotti (2021, INLG, p. 271-275) [A VERIFICAR: local e edição]. Referências ABNT completas no relatório.
 
 **Não citar:**
@@ -271,3 +287,22 @@ Origem: `relatorios/busca-bibliografica-lacuna.md` (protocolo, registro das busc
 - ⏳ **wohlin2014snowballing**: WOHLIN, C. Guidelines for snowballing in systematic literature studies and a replication in software engineering. EASE 2014. DOI: 10.1145/2601248.2601268. [A VERIFICAR: ACM DL devolveu 403; abrir antes de citar o método de *snowballing*]
 - ❌ **wu2023evidencegrounded**: WU, Q.; BAI, J.; ZHOU, X. Evidence-grounded financial RAG. **Journal of Advanced Computing Systems**, v. 3, n. 3, p. 65-84, 2023. [NÃO CITAR: data de publicação incompatível com os dados da SEC de 2023 que usa]
 - ❌ **zhang2023jacs**: ZHANG; MENG; ZHOU. **Journal of Advanced Computing Systems**, v. 3, n. 2, p. 60-76, 2023. [NÃO CITAR: mesma incompatibilidade de datas]
+
+---
+
+## Validação de 19 dez. 2026 (referencial encorpado e vizinho do SBBD)
+
+> Metadados conferidos nesta sessão pela API da Crossref (DOI) ou pela API do arXiv (título e autores).
+
+- ✅ **silva2026sbbd** — SILVA, J. P. C. et al. A hybrid RAG-Text2SQL architecture for auditable question answering in Brazilian Portuguese legal-administrative collections. In: SBBD, 41., 2026, São Carlos. **Anais** [...]. p. 224-237. DOI: 10.5753/sbbd.2026.249192. (Crossref, 19 dez. 2026; leitura integral em `comparacao-sbbd-hibrido-2026-12-14.md`.)
+- ✅ **chen2020tabfact**, **aly2021feverous**, **wang2024chainoftable** — reconferidos no arXiv (1909.02164, 2106.05707, 2401.04398). Sem DOI (ICLR e NeurIPS D&B).
+- ✅ **cheney2009** — DOI 10.1561/1900000006, v. 1, n. 4, p. 379-474 (Crossref).
+- ✅ **niu2024ragtruth** — DOI 10.18653/v1/2024.acl-long.585, p. 10862-10878 (Crossref).
+- ✅ **zha2023alignscore** — DOI 10.18653/v1/2023.acl-long.634, p. 11328-11348 (Crossref).
+- ✅ **yue2023attrscore** — DOI 10.18653/v1/2023.findings-emnlp.307, p. 4615-4635 (Crossref).
+- **DOIs que a JBCS pede e não existem:** Hevner (2007), Lewis et al. (2020) e Naik et al. (2018) não têm DOI na Crossref (busca bibliográfica em 19 dez. 2026). Os três seguem com URL.
+
+## Validação de 20 dez. 2026 (GranDSI-BR, para o CTDG-SI)
+
+- ✅ **boscarioli2017grandsi** — BOSCARIOLI, C.; ARAUJO, R. M.; MACIEL, R. S. P. (org.). **I GranDSI-BR**: grand research challenges in information systems in Brazil 2016-2026. [Porto Alegre]: SBC, 2017. 184 p. ISBN 978-85-7669-384-0. PDF lido em 20 dez. 2026 (https://books-sol.sbc.org.br/index.php/sbc/catalog/download/28/99/249?inline=1). Quatro desafios: sistemas de sistemas de informação; SI e o mundo aberto; complexidade; visão sociotécnica.
+- ✅ **nunes2017transparency** — NUNES, V. T.; CAPPELLI, C.; RALHA, C. G. Transparency in information systems. In: idem, p. 73-89. Âncoras: p. 74 (fonte, responsável, data, integridade e auditabilidade do dado publicado; três pilares pessoas, tecnologia e processos organizacionais, continua na p. 75); p. 76 (entender, interpretar e verificar a informação como impedimento); p. 82 (desafio de anexar ao artefato a informação de como foi produzido, pré-rastreabilidade).

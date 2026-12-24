@@ -1,0 +1,3582 @@
+[
+{
+"id": "ctx-internacoes-anual-csv#D0001",
+"formula": "internacoes(2009) - internacoes(2008)",
+"value": "413"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0002",
+"formula": "internacoes(2010) - internacoes(2008)",
+"value": "307"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0003",
+"formula": "internacoes(2011) - internacoes(2008)",
+"value": "470"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0004",
+"formula": "internacoes(2012) - internacoes(2008)",
+"value": "1015"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0005",
+"formula": "internacoes(2013) - internacoes(2008)",
+"value": "748"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0006",
+"formula": "internacoes(2014) - internacoes(2008)",
+"value": "1054"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0007",
+"formula": "internacoes(2015) - internacoes(2008)",
+"value": "98"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0008",
+"formula": "internacoes(2016) - internacoes(2008)",
+"value": "935"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0009",
+"formula": "internacoes(2017) - internacoes(2008)",
+"value": "-19"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0010",
+"formula": "internacoes(2018) - internacoes(2008)",
+"value": "-1401"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0011",
+"formula": "internacoes(2019) - internacoes(2008)",
+"value": "912"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0012",
+"formula": "internacoes(2020) - internacoes(2008)",
+"value": "163"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0013",
+"formula": "internacoes(2021) - internacoes(2008)",
+"value": "-403"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0014",
+"formula": "internacoes(2022) - internacoes(2008)",
+"value": "-987"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0015",
+"formula": "internacoes(2023) - internacoes(2008)",
+"value": "173"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0016",
+"formula": "internacoes(2024) - internacoes(2008)",
+"value": "414"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0017",
+"formula": "internacoes(2025) - internacoes(2008)",
+"value": "171"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0018",
+"formula": "internacoes(2010) - internacoes(2009)",
+"value": "-106"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0019",
+"formula": "internacoes(2011) - internacoes(2009)",
+"value": "57"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0020",
+"formula": "internacoes(2012) - internacoes(2009)",
+"value": "602"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0021",
+"formula": "internacoes(2013) - internacoes(2009)",
+"value": "335"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0022",
+"formula": "internacoes(2014) - internacoes(2009)",
+"value": "641"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0023",
+"formula": "internacoes(2015) - internacoes(2009)",
+"value": "-315"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0024",
+"formula": "internacoes(2016) - internacoes(2009)",
+"value": "522"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0025",
+"formula": "internacoes(2017) - internacoes(2009)",
+"value": "-432"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0026",
+"formula": "internacoes(2018) - internacoes(2009)",
+"value": "-1814"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0027",
+"formula": "internacoes(2019) - internacoes(2009)",
+"value": "499"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0028",
+"formula": "internacoes(2020) - internacoes(2009)",
+"value": "-250"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0029",
+"formula": "internacoes(2021) - internacoes(2009)",
+"value": "-816"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0030",
+"formula": "internacoes(2022) - internacoes(2009)",
+"value": "-1400"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0031",
+"formula": "internacoes(2023) - internacoes(2009)",
+"value": "-240"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0032",
+"formula": "internacoes(2024) - internacoes(2009)",
+"value": "1"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0033",
+"formula": "internacoes(2025) - internacoes(2009)",
+"value": "-242"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0034",
+"formula": "internacoes(2011) - internacoes(2010)",
+"value": "163"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0035",
+"formula": "internacoes(2012) - internacoes(2010)",
+"value": "708"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0036",
+"formula": "internacoes(2013) - internacoes(2010)",
+"value": "441"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0037",
+"formula": "internacoes(2014) - internacoes(2010)",
+"value": "747"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0038",
+"formula": "internacoes(2015) - internacoes(2010)",
+"value": "-209"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0039",
+"formula": "internacoes(2016) - internacoes(2010)",
+"value": "628"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0040",
+"formula": "internacoes(2017) - internacoes(2010)",
+"value": "-326"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0041",
+"formula": "internacoes(2018) - internacoes(2010)",
+"value": "-1708"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0042",
+"formula": "internacoes(2019) - internacoes(2010)",
+"value": "605"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0043",
+"formula": "internacoes(2020) - internacoes(2010)",
+"value": "-144"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0044",
+"formula": "internacoes(2021) - internacoes(2010)",
+"value": "-710"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0045",
+"formula": "internacoes(2022) - internacoes(2010)",
+"value": "-1294"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0046",
+"formula": "internacoes(2023) - internacoes(2010)",
+"value": "-134"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0047",
+"formula": "internacoes(2024) - internacoes(2010)",
+"value": "107"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0048",
+"formula": "internacoes(2025) - internacoes(2010)",
+"value": "-136"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0049",
+"formula": "internacoes(2012) - internacoes(2011)",
+"value": "545"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0050",
+"formula": "internacoes(2013) - internacoes(2011)",
+"value": "278"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0051",
+"formula": "internacoes(2014) - internacoes(2011)",
+"value": "584"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0052",
+"formula": "internacoes(2015) - internacoes(2011)",
+"value": "-372"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0053",
+"formula": "internacoes(2016) - internacoes(2011)",
+"value": "465"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0054",
+"formula": "internacoes(2017) - internacoes(2011)",
+"value": "-489"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0055",
+"formula": "internacoes(2018) - internacoes(2011)",
+"value": "-1871"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0056",
+"formula": "internacoes(2019) - internacoes(2011)",
+"value": "442"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0057",
+"formula": "internacoes(2020) - internacoes(2011)",
+"value": "-307"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0058",
+"formula": "internacoes(2021) - internacoes(2011)",
+"value": "-873"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0059",
+"formula": "internacoes(2022) - internacoes(2011)",
+"value": "-1457"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0060",
+"formula": "internacoes(2023) - internacoes(2011)",
+"value": "-297"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0061",
+"formula": "internacoes(2024) - internacoes(2011)",
+"value": "-56"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0062",
+"formula": "internacoes(2025) - internacoes(2011)",
+"value": "-299"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0063",
+"formula": "internacoes(2013) - internacoes(2012)",
+"value": "-267"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0064",
+"formula": "internacoes(2014) - internacoes(2012)",
+"value": "39"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0065",
+"formula": "internacoes(2015) - internacoes(2012)",
+"value": "-917"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0066",
+"formula": "internacoes(2016) - internacoes(2012)",
+"value": "-80"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0067",
+"formula": "internacoes(2017) - internacoes(2012)",
+"value": "-1034"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0068",
+"formula": "internacoes(2018) - internacoes(2012)",
+"value": "-2416"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0069",
+"formula": "internacoes(2019) - internacoes(2012)",
+"value": "-103"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0070",
+"formula": "internacoes(2020) - internacoes(2012)",
+"value": "-852"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0071",
+"formula": "internacoes(2021) - internacoes(2012)",
+"value": "-1418"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0072",
+"formula": "internacoes(2022) - internacoes(2012)",
+"value": "-2002"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0073",
+"formula": "internacoes(2023) - internacoes(2012)",
+"value": "-842"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0074",
+"formula": "internacoes(2024) - internacoes(2012)",
+"value": "-601"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0075",
+"formula": "internacoes(2025) - internacoes(2012)",
+"value": "-844"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0076",
+"formula": "internacoes(2014) - internacoes(2013)",
+"value": "306"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0077",
+"formula": "internacoes(2015) - internacoes(2013)",
+"value": "-650"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0078",
+"formula": "internacoes(2016) - internacoes(2013)",
+"value": "187"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0079",
+"formula": "internacoes(2017) - internacoes(2013)",
+"value": "-767"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0080",
+"formula": "internacoes(2018) - internacoes(2013)",
+"value": "-2149"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0081",
+"formula": "internacoes(2019) - internacoes(2013)",
+"value": "164"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0082",
+"formula": "internacoes(2020) - internacoes(2013)",
+"value": "-585"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0083",
+"formula": "internacoes(2021) - internacoes(2013)",
+"value": "-1151"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0084",
+"formula": "internacoes(2022) - internacoes(2013)",
+"value": "-1735"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0085",
+"formula": "internacoes(2023) - internacoes(2013)",
+"value": "-575"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0086",
+"formula": "internacoes(2024) - internacoes(2013)",
+"value": "-334"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0087",
+"formula": "internacoes(2025) - internacoes(2013)",
+"value": "-577"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0088",
+"formula": "internacoes(2015) - internacoes(2014)",
+"value": "-956"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0089",
+"formula": "internacoes(2016) - internacoes(2014)",
+"value": "-119"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0090",
+"formula": "internacoes(2017) - internacoes(2014)",
+"value": "-1073"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0091",
+"formula": "internacoes(2018) - internacoes(2014)",
+"value": "-2455"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0092",
+"formula": "internacoes(2019) - internacoes(2014)",
+"value": "-142"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0093",
+"formula": "internacoes(2020) - internacoes(2014)",
+"value": "-891"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0094",
+"formula": "internacoes(2021) - internacoes(2014)",
+"value": "-1457"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0095",
+"formula": "internacoes(2022) - internacoes(2014)",
+"value": "-2041"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0096",
+"formula": "internacoes(2023) - internacoes(2014)",
+"value": "-881"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0097",
+"formula": "internacoes(2024) - internacoes(2014)",
+"value": "-640"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0098",
+"formula": "internacoes(2025) - internacoes(2014)",
+"value": "-883"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0099",
+"formula": "internacoes(2016) - internacoes(2015)",
+"value": "837"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0100",
+"formula": "internacoes(2017) - internacoes(2015)",
+"value": "-117"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0101",
+"formula": "internacoes(2018) - internacoes(2015)",
+"value": "-1499"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0102",
+"formula": "internacoes(2019) - internacoes(2015)",
+"value": "814"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0103",
+"formula": "internacoes(2020) - internacoes(2015)",
+"value": "65"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0104",
+"formula": "internacoes(2021) - internacoes(2015)",
+"value": "-501"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0105",
+"formula": "internacoes(2022) - internacoes(2015)",
+"value": "-1085"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0106",
+"formula": "internacoes(2023) - internacoes(2015)",
+"value": "75"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0107",
+"formula": "internacoes(2024) - internacoes(2015)",
+"value": "316"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0108",
+"formula": "internacoes(2025) - internacoes(2015)",
+"value": "73"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0109",
+"formula": "internacoes(2017) - internacoes(2016)",
+"value": "-954"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0110",
+"formula": "internacoes(2018) - internacoes(2016)",
+"value": "-2336"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0111",
+"formula": "internacoes(2019) - internacoes(2016)",
+"value": "-23"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0112",
+"formula": "internacoes(2020) - internacoes(2016)",
+"value": "-772"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0113",
+"formula": "internacoes(2021) - internacoes(2016)",
+"value": "-1338"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0114",
+"formula": "internacoes(2022) - internacoes(2016)",
+"value": "-1922"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0115",
+"formula": "internacoes(2023) - internacoes(2016)",
+"value": "-762"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0116",
+"formula": "internacoes(2024) - internacoes(2016)",
+"value": "-521"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0117",
+"formula": "internacoes(2025) - internacoes(2016)",
+"value": "-764"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0118",
+"formula": "internacoes(2018) - internacoes(2017)",
+"value": "-1382"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0119",
+"formula": "internacoes(2019) - internacoes(2017)",
+"value": "931"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0120",
+"formula": "internacoes(2020) - internacoes(2017)",
+"value": "182"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0121",
+"formula": "internacoes(2021) - internacoes(2017)",
+"value": "-384"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0122",
+"formula": "internacoes(2022) - internacoes(2017)",
+"value": "-968"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0123",
+"formula": "internacoes(2023) - internacoes(2017)",
+"value": "192"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0124",
+"formula": "internacoes(2024) - internacoes(2017)",
+"value": "433"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0125",
+"formula": "internacoes(2025) - internacoes(2017)",
+"value": "190"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0126",
+"formula": "internacoes(2019) - internacoes(2018)",
+"value": "2313"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0127",
+"formula": "internacoes(2020) - internacoes(2018)",
+"value": "1564"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0128",
+"formula": "internacoes(2021) - internacoes(2018)",
+"value": "998"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0129",
+"formula": "internacoes(2022) - internacoes(2018)",
+"value": "414"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0130",
+"formula": "internacoes(2023) - internacoes(2018)",
+"value": "1574"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0131",
+"formula": "internacoes(2024) - internacoes(2018)",
+"value": "1815"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0132",
+"formula": "internacoes(2025) - internacoes(2018)",
+"value": "1572"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0133",
+"formula": "internacoes(2020) - internacoes(2019)",
+"value": "-749"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0134",
+"formula": "internacoes(2021) - internacoes(2019)",
+"value": "-1315"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0135",
+"formula": "internacoes(2022) - internacoes(2019)",
+"value": "-1899"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0136",
+"formula": "internacoes(2023) - internacoes(2019)",
+"value": "-739"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0137",
+"formula": "internacoes(2024) - internacoes(2019)",
+"value": "-498"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0138",
+"formula": "internacoes(2025) - internacoes(2019)",
+"value": "-741"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0139",
+"formula": "internacoes(2021) - internacoes(2020)",
+"value": "-566"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0140",
+"formula": "internacoes(2022) - internacoes(2020)",
+"value": "-1150"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0141",
+"formula": "internacoes(2023) - internacoes(2020)",
+"value": "10"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0142",
+"formula": "internacoes(2024) - internacoes(2020)",
+"value": "251"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0143",
+"formula": "internacoes(2025) - internacoes(2020)",
+"value": "8"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0144",
+"formula": "internacoes(2022) - internacoes(2021)",
+"value": "-584"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0145",
+"formula": "internacoes(2023) - internacoes(2021)",
+"value": "576"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0146",
+"formula": "internacoes(2024) - internacoes(2021)",
+"value": "817"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0147",
+"formula": "internacoes(2025) - internacoes(2021)",
+"value": "574"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0148",
+"formula": "internacoes(2023) - internacoes(2022)",
+"value": "1160"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0149",
+"formula": "internacoes(2024) - internacoes(2022)",
+"value": "1401"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0150",
+"formula": "internacoes(2025) - internacoes(2022)",
+"value": "1158"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0151",
+"formula": "internacoes(2024) - internacoes(2023)",
+"value": "241"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0152",
+"formula": "internacoes(2025) - internacoes(2023)",
+"value": "-2"
+},
+{
+"id": "ctx-internacoes-anual-csv#D0153",
+"formula": "internacoes(2025) - internacoes(2024)",
+"value": "-243"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0001",
+"formula": "sum(internacoes where ano == 2008 and mes == 1)",
+"value": "285"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0002",
+"formula": "sum(internacoes where ano == 2008 and mes == 2)",
+"value": "418"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0003",
+"formula": "sum(internacoes where ano == 2008 and mes == 3)",
+"value": "344"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0004",
+"formula": "sum(internacoes where ano == 2008 and mes == 4)",
+"value": "349"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0005",
+"formula": "sum(internacoes where ano == 2008 and mes == 5)",
+"value": "329"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0006",
+"formula": "sum(internacoes where ano == 2008 and mes == 6)",
+"value": "329"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0007",
+"formula": "sum(internacoes where ano == 2008 and mes == 7)",
+"value": "321"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0008",
+"formula": "sum(internacoes where ano == 2008 and mes == 8)",
+"value": "337"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0009",
+"formula": "sum(internacoes where ano == 2008 and mes == 9)",
+"value": "339"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0010",
+"formula": "sum(internacoes where ano == 2008 and mes == 10)",
+"value": "350"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0011",
+"formula": "sum(internacoes where ano == 2008 and mes == 11)",
+"value": "398"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0012",
+"formula": "sum(internacoes where ano == 2008 and mes == 12)",
+"value": "331"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0013",
+"formula": "sum(internacoes where ano == 2009 and mes == 1)",
+"value": "370"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0014",
+"formula": "sum(internacoes where ano == 2009 and mes == 2)",
+"value": "403"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0015",
+"formula": "sum(internacoes where ano == 2009 and mes == 3)",
+"value": "372"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0016",
+"formula": "sum(internacoes where ano == 2009 and mes == 4)",
+"value": "349"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0017",
+"formula": "sum(internacoes where ano == 2009 and mes == 5)",
+"value": "452"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0018",
+"formula": "sum(internacoes where ano == 2009 and mes == 6)",
+"value": "385"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0019",
+"formula": "sum(internacoes where ano == 2009 and mes == 7)",
+"value": "409"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0020",
+"formula": "sum(internacoes where ano == 2009 and mes == 8)",
+"value": "373"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0021",
+"formula": "sum(internacoes where ano == 2009 and mes == 9)",
+"value": "384"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0022",
+"formula": "sum(internacoes where ano == 2009 and mes == 10)",
+"value": "329"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0023",
+"formula": "sum(internacoes where ano == 2009 and mes == 11)",
+"value": "357"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0024",
+"formula": "sum(internacoes where ano == 2009 and mes == 12)",
+"value": "360"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0025",
+"formula": "sum(internacoes where ano == 2010 and mes == 1)",
+"value": "354"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0026",
+"formula": "sum(internacoes where ano == 2010 and mes == 2)",
+"value": "357"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0027",
+"formula": "sum(internacoes where ano == 2010 and mes == 3)",
+"value": "349"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0028",
+"formula": "sum(internacoes where ano == 2010 and mes == 4)",
+"value": "349"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0029",
+"formula": "sum(internacoes where ano == 2010 and mes == 5)",
+"value": "411"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0030",
+"formula": "sum(internacoes where ano == 2010 and mes == 6)",
+"value": "394"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0031",
+"formula": "sum(internacoes where ano == 2010 and mes == 7)",
+"value": "315"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0032",
+"formula": "sum(internacoes where ano == 2010 and mes == 8)",
+"value": "354"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0033",
+"formula": "sum(internacoes where ano == 2010 and mes == 9)",
+"value": "383"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0034",
+"formula": "sum(internacoes where ano == 2010 and mes == 10)",
+"value": "409"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0035",
+"formula": "sum(internacoes where ano == 2010 and mes == 11)",
+"value": "374"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0036",
+"formula": "sum(internacoes where ano == 2010 and mes == 12)",
+"value": "388"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0037",
+"formula": "sum(internacoes where ano == 2011 and mes == 1)",
+"value": "377"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0038",
+"formula": "sum(internacoes where ano == 2011 and mes == 2)",
+"value": "373"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0039",
+"formula": "sum(internacoes where ano == 2011 and mes == 3)",
+"value": "355"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0040",
+"formula": "sum(internacoes where ano == 2011 and mes == 4)",
+"value": "219"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0041",
+"formula": "sum(internacoes where ano == 2011 and mes == 5)",
+"value": "333"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0042",
+"formula": "sum(internacoes where ano == 2011 and mes == 6)",
+"value": "444"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0043",
+"formula": "sum(internacoes where ano == 2011 and mes == 7)",
+"value": "441"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0044",
+"formula": "sum(internacoes where ano == 2011 and mes == 8)",
+"value": "411"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0045",
+"formula": "sum(internacoes where ano == 2011 and mes == 9)",
+"value": "389"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0046",
+"formula": "sum(internacoes where ano == 2011 and mes == 10)",
+"value": "330"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0047",
+"formula": "sum(internacoes where ano == 2011 and mes == 11)",
+"value": "431"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0048",
+"formula": "sum(internacoes where ano == 2011 and mes == 12)",
+"value": "497"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0049",
+"formula": "sum(internacoes where ano == 2012 and mes == 1)",
+"value": "523"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0050",
+"formula": "sum(internacoes where ano == 2012 and mes == 2)",
+"value": "486"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0051",
+"formula": "sum(internacoes where ano == 2012 and mes == 3)",
+"value": "453"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0052",
+"formula": "sum(internacoes where ano == 2012 and mes == 4)",
+"value": "424"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0053",
+"formula": "sum(internacoes where ano == 2012 and mes == 5)",
+"value": "411"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0054",
+"formula": "sum(internacoes where ano == 2012 and mes == 6)",
+"value": "407"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0055",
+"formula": "sum(internacoes where ano == 2012 and mes == 7)",
+"value": "451"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0056",
+"formula": "sum(internacoes where ano == 2012 and mes == 8)",
+"value": "407"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0057",
+"formula": "sum(internacoes where ano == 2012 and mes == 9)",
+"value": "372"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0058",
+"formula": "sum(internacoes where ano == 2012 and mes == 10)",
+"value": "408"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0059",
+"formula": "sum(internacoes where ano == 2012 and mes == 11)",
+"value": "418"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0060",
+"formula": "sum(internacoes where ano == 2012 and mes == 12)",
+"value": "385"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0061",
+"formula": "sum(internacoes where ano == 2013 and mes == 1)",
+"value": "363"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0062",
+"formula": "sum(internacoes where ano == 2013 and mes == 2)",
+"value": "388"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0063",
+"formula": "sum(internacoes where ano == 2013 and mes == 3)",
+"value": "421"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0064",
+"formula": "sum(internacoes where ano == 2013 and mes == 4)",
+"value": "422"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0065",
+"formula": "sum(internacoes where ano == 2013 and mes == 5)",
+"value": "410"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0066",
+"formula": "sum(internacoes where ano == 2013 and mes == 6)",
+"value": "399"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0067",
+"formula": "sum(internacoes where ano == 2013 and mes == 7)",
+"value": "399"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0068",
+"formula": "sum(internacoes where ano == 2013 and mes == 8)",
+"value": "412"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0069",
+"formula": "sum(internacoes where ano == 2013 and mes == 9)",
+"value": "438"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0070",
+"formula": "sum(internacoes where ano == 2013 and mes == 10)",
+"value": "460"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0071",
+"formula": "sum(internacoes where ano == 2013 and mes == 11)",
+"value": "382"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0072",
+"formula": "sum(internacoes where ano == 2013 and mes == 12)",
+"value": "384"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0073",
+"formula": "sum(internacoes where ano == 2014 and mes == 1)",
+"value": "424"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0074",
+"formula": "sum(internacoes where ano == 2014 and mes == 2)",
+"value": "371"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0075",
+"formula": "sum(internacoes where ano == 2014 and mes == 3)",
+"value": "418"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0076",
+"formula": "sum(internacoes where ano == 2014 and mes == 4)",
+"value": "445"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0077",
+"formula": "sum(internacoes where ano == 2014 and mes == 5)",
+"value": "410"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0078",
+"formula": "sum(internacoes where ano == 2014 and mes == 6)",
+"value": "473"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0079",
+"formula": "sum(internacoes where ano == 2014 and mes == 7)",
+"value": "401"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0080",
+"formula": "sum(internacoes where ano == 2014 and mes == 8)",
+"value": "446"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0081",
+"formula": "sum(internacoes where ano == 2014 and mes == 9)",
+"value": "455"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0082",
+"formula": "sum(internacoes where ano == 2014 and mes == 10)",
+"value": "462"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0083",
+"formula": "sum(internacoes where ano == 2014 and mes == 11)",
+"value": "435"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0084",
+"formula": "sum(internacoes where ano == 2014 and mes == 12)",
+"value": "444"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0085",
+"formula": "sum(internacoes where ano == 2015 and mes == 1)",
+"value": "434"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0086",
+"formula": "sum(internacoes where ano == 2015 and mes == 2)",
+"value": "414"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0087",
+"formula": "sum(internacoes where ano == 2015 and mes == 3)",
+"value": "416"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0088",
+"formula": "sum(internacoes where ano == 2015 and mes == 4)",
+"value": "449"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0089",
+"formula": "sum(internacoes where ano == 2015 and mes == 5)",
+"value": "389"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0090",
+"formula": "sum(internacoes where ano == 2015 and mes == 6)",
+"value": "385"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0091",
+"formula": "sum(internacoes where ano == 2015 and mes == 7)",
+"value": "397"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0092",
+"formula": "sum(internacoes where ano == 2015 and mes == 8)",
+"value": "353"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0093",
+"formula": "sum(internacoes where ano == 2015 and mes == 9)",
+"value": "246"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0094",
+"formula": "sum(internacoes where ano == 2015 and mes == 10)",
+"value": "348"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0095",
+"formula": "sum(internacoes where ano == 2015 and mes == 11)",
+"value": "342"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0096",
+"formula": "sum(internacoes where ano == 2015 and mes == 12)",
+"value": "55"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0097",
+"formula": "sum(internacoes where ano == 2016 and mes == 1)",
+"value": "526"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0098",
+"formula": "sum(internacoes where ano == 2016 and mes == 2)",
+"value": "417"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0099",
+"formula": "sum(internacoes where ano == 2016 and mes == 3)",
+"value": "491"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0100",
+"formula": "sum(internacoes where ano == 2016 and mes == 4)",
+"value": "433"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0101",
+"formula": "sum(internacoes where ano == 2016 and mes == 5)",
+"value": "413"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0102",
+"formula": "sum(internacoes where ano == 2016 and mes == 6)",
+"value": "405"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0103",
+"formula": "sum(internacoes where ano == 2016 and mes == 7)",
+"value": "408"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0104",
+"formula": "sum(internacoes where ano == 2016 and mes == 8)",
+"value": "441"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0105",
+"formula": "sum(internacoes where ano == 2016 and mes == 9)",
+"value": "402"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0106",
+"formula": "sum(internacoes where ano == 2016 and mes == 10)",
+"value": "361"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0107",
+"formula": "sum(internacoes where ano == 2016 and mes == 11)",
+"value": "382"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0108",
+"formula": "sum(internacoes where ano == 2016 and mes == 12)",
+"value": "386"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0109",
+"formula": "sum(internacoes where ano == 2017 and mes == 1)",
+"value": "308"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0110",
+"formula": "sum(internacoes where ano == 2017 and mes == 2)",
+"value": "341"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0111",
+"formula": "sum(internacoes where ano == 2017 and mes == 3)",
+"value": "426"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0112",
+"formula": "sum(internacoes where ano == 2017 and mes == 4)",
+"value": "401"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0113",
+"formula": "sum(internacoes where ano == 2017 and mes == 5)",
+"value": "421"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0114",
+"formula": "sum(internacoes where ano == 2017 and mes == 6)",
+"value": "219"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0115",
+"formula": "sum(internacoes where ano == 2017 and mes == 7)",
+"value": "352"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0116",
+"formula": "sum(internacoes where ano == 2017 and mes == 8)",
+"value": "231"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0117",
+"formula": "sum(internacoes where ano == 2017 and mes == 9)",
+"value": "596"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0118",
+"formula": "sum(internacoes where ano == 2017 and mes == 10)",
+"value": "147"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0119",
+"formula": "sum(internacoes where ano == 2017 and mes == 11)",
+"value": "318"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0120",
+"formula": "sum(internacoes where ano == 2017 and mes == 12)",
+"value": "351"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0121",
+"formula": "sum(internacoes where ano == 2018 and mes == 1)",
+"value": "474"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0122",
+"formula": "sum(internacoes where ano == 2018 and mes == 2)",
+"value": "355"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0123",
+"formula": "sum(internacoes where ano == 2018 and mes == 3)",
+"value": "398"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0124",
+"formula": "sum(internacoes where ano == 2018 and mes == 4)",
+"value": "194"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0125",
+"formula": "sum(internacoes where ano == 2018 and mes == 5)",
+"value": "199"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0126",
+"formula": "sum(internacoes where ano == 2018 and mes == 6)",
+"value": "364"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0127",
+"formula": "sum(internacoes where ano == 2018 and mes == 7)",
+"value": "288"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0128",
+"formula": "sum(internacoes where ano == 2018 and mes == 8)",
+"value": "275"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0129",
+"formula": "sum(internacoes where ano == 2018 and mes == 9)",
+"value": "90"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0130",
+"formula": "sum(internacoes where ano == 2018 and mes == 10)",
+"value": "53"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0131",
+"formula": "sum(internacoes where ano == 2018 and mes == 11)",
+"value": "24"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0132",
+"formula": "sum(internacoes where ano == 2018 and mes == 12)",
+"value": "15"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0133",
+"formula": "sum(internacoes where ano == 2019 and mes == 1)",
+"value": "6"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0134",
+"formula": "sum(internacoes where ano == 2019 and mes == 2)",
+"value": "69"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0135",
+"formula": "sum(internacoes where ano == 2019 and mes == 3)",
+"value": "158"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0136",
+"formula": "sum(internacoes where ano == 2019 and mes == 4)",
+"value": "277"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0137",
+"formula": "sum(internacoes where ano == 2019 and mes == 5)",
+"value": "500"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0138",
+"formula": "sum(internacoes where ano == 2019 and mes == 6)",
+"value": "417"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0139",
+"formula": "sum(internacoes where ano == 2019 and mes == 7)",
+"value": "757"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0140",
+"formula": "sum(internacoes where ano == 2019 and mes == 8)",
+"value": "765"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0141",
+"formula": "sum(internacoes where ano == 2019 and mes == 9)",
+"value": "848"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0142",
+"formula": "sum(internacoes where ano == 2019 and mes == 10)",
+"value": "481"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0143",
+"formula": "sum(internacoes where ano == 2019 and mes == 11)",
+"value": "294"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0144",
+"formula": "sum(internacoes where ano == 2019 and mes == 12)",
+"value": "470"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0145",
+"formula": "sum(internacoes where ano == 2020 and mes == 1)",
+"value": "473"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0146",
+"formula": "sum(internacoes where ano == 2020 and mes == 2)",
+"value": "383"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0147",
+"formula": "sum(internacoes where ano == 2020 and mes == 3)",
+"value": "275"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0148",
+"formula": "sum(internacoes where ano == 2020 and mes == 4)",
+"value": "476"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0149",
+"formula": "sum(internacoes where ano == 2020 and mes == 5)",
+"value": "329"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0150",
+"formula": "sum(internacoes where ano == 2020 and mes == 6)",
+"value": "278"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0151",
+"formula": "sum(internacoes where ano == 2020 and mes == 7)",
+"value": "407"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0152",
+"formula": "sum(internacoes where ano == 2020 and mes == 8)",
+"value": "389"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0153",
+"formula": "sum(internacoes where ano == 2020 and mes == 9)",
+"value": "416"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0154",
+"formula": "sum(internacoes where ano == 2020 and mes == 10)",
+"value": "306"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0155",
+"formula": "sum(internacoes where ano == 2020 and mes == 11)",
+"value": "287"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0156",
+"formula": "sum(internacoes where ano == 2020 and mes == 12)",
+"value": "274"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0157",
+"formula": "sum(internacoes where ano == 2021 and mes == 1)",
+"value": "272"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0158",
+"formula": "sum(internacoes where ano == 2021 and mes == 2)",
+"value": "223"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0159",
+"formula": "sum(internacoes where ano == 2021 and mes == 3)",
+"value": "331"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0160",
+"formula": "sum(internacoes where ano == 2021 and mes == 4)",
+"value": "347"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0161",
+"formula": "sum(internacoes where ano == 2021 and mes == 5)",
+"value": "340"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0162",
+"formula": "sum(internacoes where ano == 2021 and mes == 6)",
+"value": "352"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0163",
+"formula": "sum(internacoes where ano == 2021 and mes == 7)",
+"value": "350"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0164",
+"formula": "sum(internacoes where ano == 2021 and mes == 8)",
+"value": "401"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0165",
+"formula": "sum(internacoes where ano == 2021 and mes == 9)",
+"value": "297"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0166",
+"formula": "sum(internacoes where ano == 2021 and mes == 10)",
+"value": "330"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0167",
+"formula": "sum(internacoes where ano == 2021 and mes == 11)",
+"value": "207"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0168",
+"formula": "sum(internacoes where ano == 2021 and mes == 12)",
+"value": "277"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0169",
+"formula": "sum(internacoes where ano == 2022 and mes == 1)",
+"value": "316"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0170",
+"formula": "sum(internacoes where ano == 2022 and mes == 2)",
+"value": "322"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0171",
+"formula": "sum(internacoes where ano == 2022 and mes == 3)",
+"value": "225"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0172",
+"formula": "sum(internacoes where ano == 2022 and mes == 4)",
+"value": "336"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0173",
+"formula": "sum(internacoes where ano == 2022 and mes == 5)",
+"value": "302"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0174",
+"formula": "sum(internacoes where ano == 2022 and mes == 6)",
+"value": "256"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0175",
+"formula": "sum(internacoes where ano == 2022 and mes == 7)",
+"value": "186"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0176",
+"formula": "sum(internacoes where ano == 2022 and mes == 8)",
+"value": "135"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0177",
+"formula": "sum(internacoes where ano == 2022 and mes == 9)",
+"value": "186"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0178",
+"formula": "sum(internacoes where ano == 2022 and mes == 10)",
+"value": "260"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0179",
+"formula": "sum(internacoes where ano == 2022 and mes == 11)",
+"value": "248"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0180",
+"formula": "sum(internacoes where ano == 2022 and mes == 12)",
+"value": "371"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0181",
+"formula": "sum(internacoes where ano == 2023 and mes == 1)",
+"value": "343"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0182",
+"formula": "sum(internacoes where ano == 2023 and mes == 2)",
+"value": "343"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0183",
+"formula": "sum(internacoes where ano == 2023 and mes == 3)",
+"value": "366"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0184",
+"formula": "sum(internacoes where ano == 2023 and mes == 4)",
+"value": "367"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0185",
+"formula": "sum(internacoes where ano == 2023 and mes == 5)",
+"value": "319"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0186",
+"formula": "sum(internacoes where ano == 2023 and mes == 6)",
+"value": "517"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0187",
+"formula": "sum(internacoes where ano == 2023 and mes == 7)",
+"value": "310"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0188",
+"formula": "sum(internacoes where ano == 2023 and mes == 8)",
+"value": "408"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0189",
+"formula": "sum(internacoes where ano == 2023 and mes == 9)",
+"value": "265"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0190",
+"formula": "sum(internacoes where ano == 2023 and mes == 10)",
+"value": "362"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0191",
+"formula": "sum(internacoes where ano == 2023 and mes == 11)",
+"value": "298"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0192",
+"formula": "sum(internacoes where ano == 2023 and mes == 12)",
+"value": "405"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0193",
+"formula": "sum(internacoes where ano == 2024 and mes == 1)",
+"value": "366"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0194",
+"formula": "sum(internacoes where ano == 2024 and mes == 2)",
+"value": "327"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0195",
+"formula": "sum(internacoes where ano == 2024 and mes == 3)",
+"value": "365"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0196",
+"formula": "sum(internacoes where ano == 2024 and mes == 4)",
+"value": "347"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0197",
+"formula": "sum(internacoes where ano == 2024 and mes == 5)",
+"value": "478"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0198",
+"formula": "sum(internacoes where ano == 2024 and mes == 6)",
+"value": "299"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0199",
+"formula": "sum(internacoes where ano == 2024 and mes == 7)",
+"value": "368"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0200",
+"formula": "sum(internacoes where ano == 2024 and mes == 8)",
+"value": "371"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0201",
+"formula": "sum(internacoes where ano == 2024 and mes == 9)",
+"value": "531"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0202",
+"formula": "sum(internacoes where ano == 2024 and mes == 10)",
+"value": "471"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0203",
+"formula": "sum(internacoes where ano == 2024 and mes == 11)",
+"value": "256"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0204",
+"formula": "sum(internacoes where ano == 2024 and mes == 12)",
+"value": "365"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0205",
+"formula": "sum(internacoes where ano == 2025 and mes == 1)",
+"value": "408"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0206",
+"formula": "sum(internacoes where ano == 2025 and mes == 2)",
+"value": "314"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0207",
+"formula": "sum(internacoes where ano == 2025 and mes == 3)",
+"value": "309"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0208",
+"formula": "sum(internacoes where ano == 2025 and mes == 4)",
+"value": "344"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0209",
+"formula": "sum(internacoes where ano == 2025 and mes == 5)",
+"value": "396"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0210",
+"formula": "sum(internacoes where ano == 2025 and mes == 6)",
+"value": "406"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0211",
+"formula": "sum(internacoes where ano == 2025 and mes == 7)",
+"value": "352"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0212",
+"formula": "sum(internacoes where ano == 2025 and mes == 8)",
+"value": "341"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0213",
+"formula": "sum(internacoes where ano == 2025 and mes == 9)",
+"value": "370"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0214",
+"formula": "sum(internacoes where ano == 2025 and mes == 10)",
+"value": "371"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0215",
+"formula": "sum(internacoes where ano == 2025 and mes == 11)",
+"value": "374"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0216",
+"formula": "sum(internacoes where ano == 2025 and mes == 12)",
+"value": "316"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0217",
+"formula": "sum(internacoes where ano == 2008 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "35"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0218",
+"formula": "sum(internacoes where ano == 2008 and faixa_etaria == 15-19 (adolescente))",
+"value": "873"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0219",
+"formula": "sum(internacoes where ano == 2008 and faixa_etaria == 20-24)",
+"value": "1385"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0220",
+"formula": "sum(internacoes where ano == 2008 and faixa_etaria == 25-29)",
+"value": "1053"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0221",
+"formula": "sum(internacoes where ano == 2008 and faixa_etaria == 30-34)",
+"value": "566"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0222",
+"formula": "sum(internacoes where ano == 2008 and faixa_etaria == 35-39 (idade avançada))",
+"value": "166"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0223",
+"formula": "sum(internacoes where ano == 2008 and faixa_etaria == 40-49 (idade avançada))",
+"value": "49"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0224",
+"formula": "sum(internacoes where ano == 2008 and faixa_etaria == < 10)",
+"value": "1"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0225",
+"formula": "sum(internacoes where ano == 2008 and faixa_etaria == 50+)",
+"value": "2"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0226",
+"formula": "sum(internacoes where ano == 2009 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "44"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0227",
+"formula": "sum(internacoes where ano == 2009 and faixa_etaria == 15-19 (adolescente))",
+"value": "940"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0228",
+"formula": "sum(internacoes where ano == 2009 and faixa_etaria == 20-24)",
+"value": "1450"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0229",
+"formula": "sum(internacoes where ano == 2009 and faixa_etaria == 25-29)",
+"value": "1144"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0230",
+"formula": "sum(internacoes where ano == 2009 and faixa_etaria == 30-34)",
+"value": "634"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0231",
+"formula": "sum(internacoes where ano == 2009 and faixa_etaria == 35-39 (idade avançada))",
+"value": "271"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0232",
+"formula": "sum(internacoes where ano == 2009 and faixa_etaria == 40-49 (idade avançada))",
+"value": "60"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0233",
+"formula": "sum(internacoes where ano == 2010 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "38"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0234",
+"formula": "sum(internacoes where ano == 2010 and faixa_etaria == 15-19 (adolescente))",
+"value": "848"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0235",
+"formula": "sum(internacoes where ano == 2010 and faixa_etaria == 20-24)",
+"value": "1396"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0236",
+"formula": "sum(internacoes where ano == 2010 and faixa_etaria == 25-29)",
+"value": "1146"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0237",
+"formula": "sum(internacoes where ano == 2010 and faixa_etaria == 30-34)",
+"value": "670"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0238",
+"formula": "sum(internacoes where ano == 2010 and faixa_etaria == 35-39 (idade avançada))",
+"value": "275"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0239",
+"formula": "sum(internacoes where ano == 2010 and faixa_etaria == 40-49 (idade avançada))",
+"value": "64"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0240",
+"formula": "sum(internacoes where ano == 2011 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "55"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0241",
+"formula": "sum(internacoes where ano == 2011 and faixa_etaria == 15-19 (adolescente))",
+"value": "839"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0242",
+"formula": "sum(internacoes where ano == 2011 and faixa_etaria == 20-24)",
+"value": "1402"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0243",
+"formula": "sum(internacoes where ano == 2011 and faixa_etaria == 25-29)",
+"value": "1225"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0244",
+"formula": "sum(internacoes where ano == 2011 and faixa_etaria == 30-34)",
+"value": "717"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0245",
+"formula": "sum(internacoes where ano == 2011 and faixa_etaria == 35-39 (idade avançada))",
+"value": "264"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0246",
+"formula": "sum(internacoes where ano == 2011 and faixa_etaria == 40-49 (idade avançada))",
+"value": "96"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0247",
+"formula": "sum(internacoes where ano == 2011 and faixa_etaria == < 10)",
+"value": "2"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0248",
+"formula": "sum(internacoes where ano == 2012 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "51"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0249",
+"formula": "sum(internacoes where ano == 2012 and faixa_etaria == 15-19 (adolescente))",
+"value": "947"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0250",
+"formula": "sum(internacoes where ano == 2012 and faixa_etaria == 20-24)",
+"value": "1582"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0251",
+"formula": "sum(internacoes where ano == 2012 and faixa_etaria == 25-29)",
+"value": "1307"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0252",
+"formula": "sum(internacoes where ano == 2012 and faixa_etaria == 30-34)",
+"value": "780"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0253",
+"formula": "sum(internacoes where ano == 2012 and faixa_etaria == 35-39 (idade avançada))",
+"value": "392"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0254",
+"formula": "sum(internacoes where ano == 2012 and faixa_etaria == 40-49 (idade avançada))",
+"value": "83"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0255",
+"formula": "sum(internacoes where ano == 2012 and faixa_etaria == 50+)",
+"value": "2"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0256",
+"formula": "sum(internacoes where ano == 2012 and faixa_etaria == < 10)",
+"value": "1"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0257",
+"formula": "sum(internacoes where ano == 2013 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "44"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0258",
+"formula": "sum(internacoes where ano == 2013 and faixa_etaria == 15-19 (adolescente))",
+"value": "842"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0259",
+"formula": "sum(internacoes where ano == 2013 and faixa_etaria == 20-24)",
+"value": "1389"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0260",
+"formula": "sum(internacoes where ano == 2013 and faixa_etaria == 25-29)",
+"value": "1302"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0261",
+"formula": "sum(internacoes where ano == 2013 and faixa_etaria == 30-34)",
+"value": "835"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0262",
+"formula": "sum(internacoes where ano == 2013 and faixa_etaria == 35-39 (idade avançada))",
+"value": "363"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0263",
+"formula": "sum(internacoes where ano == 2013 and faixa_etaria == 40-49 (idade avançada))",
+"value": "102"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0264",
+"formula": "sum(internacoes where ano == 2013 and faixa_etaria == 50+)",
+"value": "1"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0265",
+"formula": "sum(internacoes where ano == 2014 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "41"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0266",
+"formula": "sum(internacoes where ano == 2014 and faixa_etaria == 15-19 (adolescente))",
+"value": "949"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0267",
+"formula": "sum(internacoes where ano == 2014 and faixa_etaria == 20-24)",
+"value": "1437"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0268",
+"formula": "sum(internacoes where ano == 2014 and faixa_etaria == 25-29)",
+"value": "1268"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0269",
+"formula": "sum(internacoes where ano == 2014 and faixa_etaria == 30-34)",
+"value": "924"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0270",
+"formula": "sum(internacoes where ano == 2014 and faixa_etaria == 35-39 (idade avançada))",
+"value": "450"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0271",
+"formula": "sum(internacoes where ano == 2014 and faixa_etaria == 40-49 (idade avançada))",
+"value": "110"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0272",
+"formula": "sum(internacoes where ano == 2014 and faixa_etaria == 50+)",
+"value": "4"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0273",
+"formula": "sum(internacoes where ano == 2014 and faixa_etaria == < 10)",
+"value": "1"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0274",
+"formula": "sum(internacoes where ano == 2015 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "37"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0275",
+"formula": "sum(internacoes where ano == 2015 and faixa_etaria == 15-19 (adolescente))",
+"value": "768"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0276",
+"formula": "sum(internacoes where ano == 2015 and faixa_etaria == 20-24)",
+"value": "1251"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0277",
+"formula": "sum(internacoes where ano == 2015 and faixa_etaria == 25-29)",
+"value": "1007"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0278",
+"formula": "sum(internacoes where ano == 2015 and faixa_etaria == 30-34)",
+"value": "709"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0279",
+"formula": "sum(internacoes where ano == 2015 and faixa_etaria == 35-39 (idade avançada))",
+"value": "358"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0280",
+"formula": "sum(internacoes where ano == 2015 and faixa_etaria == 40-49 (idade avançada))",
+"value": "90"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0281",
+"formula": "sum(internacoes where ano == 2015 and faixa_etaria == 50+)",
+"value": "8"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0282",
+"formula": "sum(internacoes where ano == 2016 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "35"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0283",
+"formula": "sum(internacoes where ano == 2016 and faixa_etaria == 15-19 (adolescente))",
+"value": "867"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0284",
+"formula": "sum(internacoes where ano == 2016 and faixa_etaria == 20-24)",
+"value": "1448"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0285",
+"formula": "sum(internacoes where ano == 2016 and faixa_etaria == 25-29)",
+"value": "1236"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0286",
+"formula": "sum(internacoes where ano == 2016 and faixa_etaria == 30-34)",
+"value": "862"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0287",
+"formula": "sum(internacoes where ano == 2016 and faixa_etaria == 35-39 (idade avançada))",
+"value": "488"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0288",
+"formula": "sum(internacoes where ano == 2016 and faixa_etaria == 40-49 (idade avançada))",
+"value": "127"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0289",
+"formula": "sum(internacoes where ano == 2016 and faixa_etaria == 50+)",
+"value": "2"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0290",
+"formula": "sum(internacoes where ano == 2017 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "24"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0291",
+"formula": "sum(internacoes where ano == 2017 and faixa_etaria == 15-19 (adolescente))",
+"value": "657"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0292",
+"formula": "sum(internacoes where ano == 2017 and faixa_etaria == 20-24)",
+"value": "1161"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0293",
+"formula": "sum(internacoes where ano == 2017 and faixa_etaria == 25-29)",
+"value": "1044"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0294",
+"formula": "sum(internacoes where ano == 2017 and faixa_etaria == 30-34)",
+"value": "736"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0295",
+"formula": "sum(internacoes where ano == 2017 and faixa_etaria == 35-39 (idade avançada))",
+"value": "369"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0296",
+"formula": "sum(internacoes where ano == 2017 and faixa_etaria == 40-49 (idade avançada))",
+"value": "114"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0297",
+"formula": "sum(internacoes where ano == 2017 and faixa_etaria == 50+)",
+"value": "6"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0298",
+"formula": "sum(internacoes where ano == 2018 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "19"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0299",
+"formula": "sum(internacoes where ano == 2018 and faixa_etaria == 15-19 (adolescente))",
+"value": "382"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0300",
+"formula": "sum(internacoes where ano == 2018 and faixa_etaria == 20-24)",
+"value": "755"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0301",
+"formula": "sum(internacoes where ano == 2018 and faixa_etaria == 25-29)",
+"value": "726"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0302",
+"formula": "sum(internacoes where ano == 2018 and faixa_etaria == 30-34)",
+"value": "490"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0303",
+"formula": "sum(internacoes where ano == 2018 and faixa_etaria == 35-39 (idade avançada))",
+"value": "282"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0304",
+"formula": "sum(internacoes where ano == 2018 and faixa_etaria == 40-49 (idade avançada))",
+"value": "74"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0305",
+"formula": "sum(internacoes where ano == 2018 and faixa_etaria == < 10)",
+"value": "1"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0306",
+"formula": "sum(internacoes where ano == 2019 and faixa_etaria == 15-19 (adolescente))",
+"value": "686"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0307",
+"formula": "sum(internacoes where ano == 2019 and faixa_etaria == 30-34)",
+"value": "932"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0308",
+"formula": "sum(internacoes where ano == 2019 and faixa_etaria == 35-39 (idade avançada))",
+"value": "529"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0309",
+"formula": "sum(internacoes where ano == 2019 and faixa_etaria == 40-49 (idade avançada))",
+"value": "156"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0310",
+"formula": "sum(internacoes where ano == 2019 and faixa_etaria == 20-24)",
+"value": "1434"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0311",
+"formula": "sum(internacoes where ano == 2019 and faixa_etaria == 25-29)",
+"value": "1258"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0312",
+"formula": "sum(internacoes where ano == 2019 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "36"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0313",
+"formula": "sum(internacoes where ano == 2019 and faixa_etaria == < 10)",
+"value": "8"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0314",
+"formula": "sum(internacoes where ano == 2019 and faixa_etaria == 50+)",
+"value": "3"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0315",
+"formula": "sum(internacoes where ano == 2020 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "37"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0316",
+"formula": "sum(internacoes where ano == 2020 and faixa_etaria == 15-19 (adolescente))",
+"value": "651"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0317",
+"formula": "sum(internacoes where ano == 2020 and faixa_etaria == 20-24)",
+"value": "1209"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0318",
+"formula": "sum(internacoes where ano == 2020 and faixa_etaria == 25-29)",
+"value": "1124"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0319",
+"formula": "sum(internacoes where ano == 2020 and faixa_etaria == 30-34)",
+"value": "765"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0320",
+"formula": "sum(internacoes where ano == 2020 and faixa_etaria == 35-39 (idade avançada))",
+"value": "393"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0321",
+"formula": "sum(internacoes where ano == 2020 and faixa_etaria == 40-49 (idade avançada))",
+"value": "110"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0322",
+"formula": "sum(internacoes where ano == 2020 and faixa_etaria == 50+)",
+"value": "2"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0323",
+"formula": "sum(internacoes where ano == 2020 and faixa_etaria == < 10)",
+"value": "2"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0324",
+"formula": "sum(internacoes where ano == 2021 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "23"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0325",
+"formula": "sum(internacoes where ano == 2021 and faixa_etaria == 15-19 (adolescente))",
+"value": "517"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0326",
+"formula": "sum(internacoes where ano == 2021 and faixa_etaria == 20-24)",
+"value": "1047"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0327",
+"formula": "sum(internacoes where ano == 2021 and faixa_etaria == 25-29)",
+"value": "899"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0328",
+"formula": "sum(internacoes where ano == 2021 and faixa_etaria == 30-34)",
+"value": "723"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0329",
+"formula": "sum(internacoes where ano == 2021 and faixa_etaria == 35-39 (idade avançada))",
+"value": "378"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0330",
+"formula": "sum(internacoes where ano == 2021 and faixa_etaria == 40-49 (idade avançada))",
+"value": "137"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0331",
+"formula": "sum(internacoes where ano == 2021 and faixa_etaria == < 10)",
+"value": "2"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0332",
+"formula": "sum(internacoes where ano == 2021 and faixa_etaria == 50+)",
+"value": "1"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0333",
+"formula": "sum(internacoes where ano == 2022 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "12"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0334",
+"formula": "sum(internacoes where ano == 2022 and faixa_etaria == 15-19 (adolescente))",
+"value": "351"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0335",
+"formula": "sum(internacoes where ano == 2022 and faixa_etaria == 20-24)",
+"value": "852"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0336",
+"formula": "sum(internacoes where ano == 2022 and faixa_etaria == 25-29)",
+"value": "853"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0337",
+"formula": "sum(internacoes where ano == 2022 and faixa_etaria == 30-34)",
+"value": "572"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0338",
+"formula": "sum(internacoes where ano == 2022 and faixa_etaria == 35-39 (idade avançada))",
+"value": "360"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0339",
+"formula": "sum(internacoes where ano == 2022 and faixa_etaria == 40-49 (idade avançada))",
+"value": "140"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0340",
+"formula": "sum(internacoes where ano == 2022 and faixa_etaria == 50+)",
+"value": "3"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0341",
+"formula": "sum(internacoes where ano == 2023 and faixa_etaria == 15-19 (adolescente))",
+"value": "519"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0342",
+"formula": "sum(internacoes where ano == 2023 and faixa_etaria == 20-24)",
+"value": "1203"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0343",
+"formula": "sum(internacoes where ano == 2023 and faixa_etaria == 25-29)",
+"value": "1174"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0344",
+"formula": "sum(internacoes where ano == 2023 and faixa_etaria == 30-34)",
+"value": "785"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0345",
+"formula": "sum(internacoes where ano == 2023 and faixa_etaria == 35-39 (idade avançada))",
+"value": "477"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0346",
+"formula": "sum(internacoes where ano == 2023 and faixa_etaria == 40-49 (idade avançada))",
+"value": "118"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0347",
+"formula": "sum(internacoes where ano == 2023 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "23"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0348",
+"formula": "sum(internacoes where ano == 2023 and faixa_etaria == < 10)",
+"value": "3"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0349",
+"formula": "sum(internacoes where ano == 2023 and faixa_etaria == 50+)",
+"value": "1"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0350",
+"formula": "sum(internacoes where ano == 2024 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "21"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0351",
+"formula": "sum(internacoes where ano == 2024 and faixa_etaria == 15-19 (adolescente))",
+"value": "573"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0352",
+"formula": "sum(internacoes where ano == 2024 and faixa_etaria == 20-24)",
+"value": "1277"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0353",
+"formula": "sum(internacoes where ano == 2024 and faixa_etaria == 25-29)",
+"value": "1282"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0354",
+"formula": "sum(internacoes where ano == 2024 and faixa_etaria == 30-34)",
+"value": "751"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0355",
+"formula": "sum(internacoes where ano == 2024 and faixa_etaria == 35-39 (idade avançada))",
+"value": "487"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0356",
+"formula": "sum(internacoes where ano == 2024 and faixa_etaria == 40-49 (idade avançada))",
+"value": "152"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0357",
+"formula": "sum(internacoes where ano == 2024 and faixa_etaria == < 10)",
+"value": "1"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0358",
+"formula": "sum(internacoes where ano == 2025 and faixa_etaria == 10-14 (adolesc. precoce))",
+"value": "16"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0359",
+"formula": "sum(internacoes where ano == 2025 and faixa_etaria == 15-19 (adolescente))",
+"value": "574"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0360",
+"formula": "sum(internacoes where ano == 2025 and faixa_etaria == 20-24)",
+"value": "1170"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0361",
+"formula": "sum(internacoes where ano == 2025 and faixa_etaria == 25-29)",
+"value": "1191"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0362",
+"formula": "sum(internacoes where ano == 2025 and faixa_etaria == 30-34)",
+"value": "765"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0363",
+"formula": "sum(internacoes where ano == 2025 and faixa_etaria == 35-39 (idade avançada))",
+"value": "439"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0364",
+"formula": "sum(internacoes where ano == 2025 and faixa_etaria == 40-49 (idade avançada))",
+"value": "145"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0365",
+"formula": "sum(internacoes where ano == 2025 and faixa_etaria == 50+)",
+"value": "1"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0366",
+"formula": "sum(internacoes where ano == 2008 and 1 <= mes <= 2)",
+"value": "703"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0367",
+"formula": "sum(internacoes where ano == 2008 and 1 <= mes <= 3)",
+"value": "1047"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0368",
+"formula": "sum(internacoes where ano == 2008 and 1 <= mes <= 4)",
+"value": "1396"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0369",
+"formula": "sum(internacoes where ano == 2008 and 1 <= mes <= 5)",
+"value": "1725"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0370",
+"formula": "sum(internacoes where ano == 2008 and 1 <= mes <= 6)",
+"value": "2054"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0371",
+"formula": "sum(internacoes where ano == 2008 and 1 <= mes <= 7)",
+"value": "2375"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0372",
+"formula": "sum(internacoes where ano == 2008 and 1 <= mes <= 8)",
+"value": "2712"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0373",
+"formula": "sum(internacoes where ano == 2008 and 1 <= mes <= 9)",
+"value": "3051"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0374",
+"formula": "sum(internacoes where ano == 2008 and 1 <= mes <= 10)",
+"value": "3401"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0375",
+"formula": "sum(internacoes where ano == 2008 and 1 <= mes <= 11)",
+"value": "3799"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0376",
+"formula": "sum(internacoes where ano == 2008 and 1 <= mes <= 12)",
+"value": "4130"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0377",
+"formula": "sum(internacoes where ano == 2009 and 1 <= mes <= 2)",
+"value": "773"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0378",
+"formula": "sum(internacoes where ano == 2009 and 1 <= mes <= 3)",
+"value": "1145"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0379",
+"formula": "sum(internacoes where ano == 2009 and 1 <= mes <= 4)",
+"value": "1494"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0380",
+"formula": "sum(internacoes where ano == 2009 and 1 <= mes <= 5)",
+"value": "1946"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0381",
+"formula": "sum(internacoes where ano == 2009 and 1 <= mes <= 6)",
+"value": "2331"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0382",
+"formula": "sum(internacoes where ano == 2009 and 1 <= mes <= 7)",
+"value": "2740"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0383",
+"formula": "sum(internacoes where ano == 2009 and 1 <= mes <= 8)",
+"value": "3113"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0384",
+"formula": "sum(internacoes where ano == 2009 and 1 <= mes <= 9)",
+"value": "3497"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0385",
+"formula": "sum(internacoes where ano == 2009 and 1 <= mes <= 10)",
+"value": "3826"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0386",
+"formula": "sum(internacoes where ano == 2009 and 1 <= mes <= 11)",
+"value": "4183"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0387",
+"formula": "sum(internacoes where ano == 2009 and 1 <= mes <= 12)",
+"value": "4543"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0388",
+"formula": "sum(internacoes where ano == 2010 and 1 <= mes <= 2)",
+"value": "711"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0389",
+"formula": "sum(internacoes where ano == 2010 and 1 <= mes <= 3)",
+"value": "1060"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0390",
+"formula": "sum(internacoes where ano == 2010 and 1 <= mes <= 4)",
+"value": "1409"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0391",
+"formula": "sum(internacoes where ano == 2010 and 1 <= mes <= 5)",
+"value": "1820"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0392",
+"formula": "sum(internacoes where ano == 2010 and 1 <= mes <= 6)",
+"value": "2214"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0393",
+"formula": "sum(internacoes where ano == 2010 and 1 <= mes <= 7)",
+"value": "2529"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0394",
+"formula": "sum(internacoes where ano == 2010 and 1 <= mes <= 8)",
+"value": "2883"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0395",
+"formula": "sum(internacoes where ano == 2010 and 1 <= mes <= 9)",
+"value": "3266"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0396",
+"formula": "sum(internacoes where ano == 2010 and 1 <= mes <= 10)",
+"value": "3675"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0397",
+"formula": "sum(internacoes where ano == 2010 and 1 <= mes <= 11)",
+"value": "4049"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0398",
+"formula": "sum(internacoes where ano == 2010 and 1 <= mes <= 12)",
+"value": "4437"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0399",
+"formula": "sum(internacoes where ano == 2011 and 1 <= mes <= 2)",
+"value": "750"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0400",
+"formula": "sum(internacoes where ano == 2011 and 1 <= mes <= 3)",
+"value": "1105"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0401",
+"formula": "sum(internacoes where ano == 2011 and 1 <= mes <= 4)",
+"value": "1324"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0402",
+"formula": "sum(internacoes where ano == 2011 and 1 <= mes <= 5)",
+"value": "1657"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0403",
+"formula": "sum(internacoes where ano == 2011 and 1 <= mes <= 6)",
+"value": "2101"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0404",
+"formula": "sum(internacoes where ano == 2011 and 1 <= mes <= 7)",
+"value": "2542"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0405",
+"formula": "sum(internacoes where ano == 2011 and 1 <= mes <= 8)",
+"value": "2953"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0406",
+"formula": "sum(internacoes where ano == 2011 and 1 <= mes <= 9)",
+"value": "3342"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0407",
+"formula": "sum(internacoes where ano == 2011 and 1 <= mes <= 10)",
+"value": "3672"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0408",
+"formula": "sum(internacoes where ano == 2011 and 1 <= mes <= 11)",
+"value": "4103"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0409",
+"formula": "sum(internacoes where ano == 2011 and 1 <= mes <= 12)",
+"value": "4600"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0410",
+"formula": "sum(internacoes where ano == 2012 and 1 <= mes <= 2)",
+"value": "1009"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0411",
+"formula": "sum(internacoes where ano == 2012 and 1 <= mes <= 3)",
+"value": "1462"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0412",
+"formula": "sum(internacoes where ano == 2012 and 1 <= mes <= 4)",
+"value": "1886"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0413",
+"formula": "sum(internacoes where ano == 2012 and 1 <= mes <= 5)",
+"value": "2297"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0414",
+"formula": "sum(internacoes where ano == 2012 and 1 <= mes <= 6)",
+"value": "2704"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0415",
+"formula": "sum(internacoes where ano == 2012 and 1 <= mes <= 7)",
+"value": "3155"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0416",
+"formula": "sum(internacoes where ano == 2012 and 1 <= mes <= 8)",
+"value": "3562"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0417",
+"formula": "sum(internacoes where ano == 2012 and 1 <= mes <= 9)",
+"value": "3934"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0418",
+"formula": "sum(internacoes where ano == 2012 and 1 <= mes <= 10)",
+"value": "4342"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0419",
+"formula": "sum(internacoes where ano == 2012 and 1 <= mes <= 11)",
+"value": "4760"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0420",
+"formula": "sum(internacoes where ano == 2012 and 1 <= mes <= 12)",
+"value": "5145"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0421",
+"formula": "sum(internacoes where ano == 2013 and 1 <= mes <= 2)",
+"value": "751"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0422",
+"formula": "sum(internacoes where ano == 2013 and 1 <= mes <= 3)",
+"value": "1172"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0423",
+"formula": "sum(internacoes where ano == 2013 and 1 <= mes <= 4)",
+"value": "1594"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0424",
+"formula": "sum(internacoes where ano == 2013 and 1 <= mes <= 5)",
+"value": "2004"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0425",
+"formula": "sum(internacoes where ano == 2013 and 1 <= mes <= 6)",
+"value": "2403"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0426",
+"formula": "sum(internacoes where ano == 2013 and 1 <= mes <= 7)",
+"value": "2802"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0427",
+"formula": "sum(internacoes where ano == 2013 and 1 <= mes <= 8)",
+"value": "3214"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0428",
+"formula": "sum(internacoes where ano == 2013 and 1 <= mes <= 9)",
+"value": "3652"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0429",
+"formula": "sum(internacoes where ano == 2013 and 1 <= mes <= 10)",
+"value": "4112"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0430",
+"formula": "sum(internacoes where ano == 2013 and 1 <= mes <= 11)",
+"value": "4494"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0431",
+"formula": "sum(internacoes where ano == 2013 and 1 <= mes <= 12)",
+"value": "4878"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0432",
+"formula": "sum(internacoes where ano == 2014 and 1 <= mes <= 2)",
+"value": "795"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0433",
+"formula": "sum(internacoes where ano == 2014 and 1 <= mes <= 3)",
+"value": "1213"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0434",
+"formula": "sum(internacoes where ano == 2014 and 1 <= mes <= 4)",
+"value": "1658"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0435",
+"formula": "sum(internacoes where ano == 2014 and 1 <= mes <= 5)",
+"value": "2068"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0436",
+"formula": "sum(internacoes where ano == 2014 and 1 <= mes <= 6)",
+"value": "2541"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0437",
+"formula": "sum(internacoes where ano == 2014 and 1 <= mes <= 7)",
+"value": "2942"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0438",
+"formula": "sum(internacoes where ano == 2014 and 1 <= mes <= 8)",
+"value": "3388"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0439",
+"formula": "sum(internacoes where ano == 2014 and 1 <= mes <= 9)",
+"value": "3843"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0440",
+"formula": "sum(internacoes where ano == 2014 and 1 <= mes <= 10)",
+"value": "4305"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0441",
+"formula": "sum(internacoes where ano == 2014 and 1 <= mes <= 11)",
+"value": "4740"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0442",
+"formula": "sum(internacoes where ano == 2014 and 1 <= mes <= 12)",
+"value": "5184"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0443",
+"formula": "sum(internacoes where ano == 2015 and 1 <= mes <= 2)",
+"value": "848"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0444",
+"formula": "sum(internacoes where ano == 2015 and 1 <= mes <= 3)",
+"value": "1264"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0445",
+"formula": "sum(internacoes where ano == 2015 and 1 <= mes <= 4)",
+"value": "1713"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0446",
+"formula": "sum(internacoes where ano == 2015 and 1 <= mes <= 5)",
+"value": "2102"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0447",
+"formula": "sum(internacoes where ano == 2015 and 1 <= mes <= 6)",
+"value": "2487"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0448",
+"formula": "sum(internacoes where ano == 2015 and 1 <= mes <= 7)",
+"value": "2884"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0449",
+"formula": "sum(internacoes where ano == 2015 and 1 <= mes <= 8)",
+"value": "3237"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0450",
+"formula": "sum(internacoes where ano == 2015 and 1 <= mes <= 9)",
+"value": "3483"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0451",
+"formula": "sum(internacoes where ano == 2015 and 1 <= mes <= 10)",
+"value": "3831"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0452",
+"formula": "sum(internacoes where ano == 2015 and 1 <= mes <= 11)",
+"value": "4173"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0453",
+"formula": "sum(internacoes where ano == 2015 and 1 <= mes <= 12)",
+"value": "4228"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0454",
+"formula": "sum(internacoes where ano == 2016 and 1 <= mes <= 2)",
+"value": "943"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0455",
+"formula": "sum(internacoes where ano == 2016 and 1 <= mes <= 3)",
+"value": "1434"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0456",
+"formula": "sum(internacoes where ano == 2016 and 1 <= mes <= 4)",
+"value": "1867"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0457",
+"formula": "sum(internacoes where ano == 2016 and 1 <= mes <= 5)",
+"value": "2280"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0458",
+"formula": "sum(internacoes where ano == 2016 and 1 <= mes <= 6)",
+"value": "2685"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0459",
+"formula": "sum(internacoes where ano == 2016 and 1 <= mes <= 7)",
+"value": "3093"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0460",
+"formula": "sum(internacoes where ano == 2016 and 1 <= mes <= 8)",
+"value": "3534"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0461",
+"formula": "sum(internacoes where ano == 2016 and 1 <= mes <= 9)",
+"value": "3936"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0462",
+"formula": "sum(internacoes where ano == 2016 and 1 <= mes <= 10)",
+"value": "4297"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0463",
+"formula": "sum(internacoes where ano == 2016 and 1 <= mes <= 11)",
+"value": "4679"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0464",
+"formula": "sum(internacoes where ano == 2016 and 1 <= mes <= 12)",
+"value": "5065"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0465",
+"formula": "sum(internacoes where ano == 2017 and 1 <= mes <= 2)",
+"value": "649"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0466",
+"formula": "sum(internacoes where ano == 2017 and 1 <= mes <= 3)",
+"value": "1075"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0467",
+"formula": "sum(internacoes where ano == 2017 and 1 <= mes <= 4)",
+"value": "1476"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0468",
+"formula": "sum(internacoes where ano == 2017 and 1 <= mes <= 5)",
+"value": "1897"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0469",
+"formula": "sum(internacoes where ano == 2017 and 1 <= mes <= 6)",
+"value": "2116"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0470",
+"formula": "sum(internacoes where ano == 2017 and 1 <= mes <= 7)",
+"value": "2468"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0471",
+"formula": "sum(internacoes where ano == 2017 and 1 <= mes <= 8)",
+"value": "2699"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0472",
+"formula": "sum(internacoes where ano == 2017 and 1 <= mes <= 9)",
+"value": "3295"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0473",
+"formula": "sum(internacoes where ano == 2017 and 1 <= mes <= 10)",
+"value": "3442"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0474",
+"formula": "sum(internacoes where ano == 2017 and 1 <= mes <= 11)",
+"value": "3760"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0475",
+"formula": "sum(internacoes where ano == 2017 and 1 <= mes <= 12)",
+"value": "4111"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0476",
+"formula": "sum(internacoes where ano == 2018 and 1 <= mes <= 2)",
+"value": "829"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0477",
+"formula": "sum(internacoes where ano == 2018 and 1 <= mes <= 3)",
+"value": "1227"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0478",
+"formula": "sum(internacoes where ano == 2018 and 1 <= mes <= 4)",
+"value": "1421"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0479",
+"formula": "sum(internacoes where ano == 2018 and 1 <= mes <= 5)",
+"value": "1620"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0480",
+"formula": "sum(internacoes where ano == 2018 and 1 <= mes <= 6)",
+"value": "1984"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0481",
+"formula": "sum(internacoes where ano == 2018 and 1 <= mes <= 7)",
+"value": "2272"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0482",
+"formula": "sum(internacoes where ano == 2018 and 1 <= mes <= 8)",
+"value": "2547"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0483",
+"formula": "sum(internacoes where ano == 2018 and 1 <= mes <= 9)",
+"value": "2637"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0484",
+"formula": "sum(internacoes where ano == 2018 and 1 <= mes <= 10)",
+"value": "2690"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0485",
+"formula": "sum(internacoes where ano == 2018 and 1 <= mes <= 11)",
+"value": "2714"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0486",
+"formula": "sum(internacoes where ano == 2018 and 1 <= mes <= 12)",
+"value": "2729"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0487",
+"formula": "sum(internacoes where ano == 2019 and 1 <= mes <= 2)",
+"value": "75"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0488",
+"formula": "sum(internacoes where ano == 2019 and 1 <= mes <= 3)",
+"value": "233"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0489",
+"formula": "sum(internacoes where ano == 2019 and 1 <= mes <= 4)",
+"value": "510"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0490",
+"formula": "sum(internacoes where ano == 2019 and 1 <= mes <= 5)",
+"value": "1010"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0491",
+"formula": "sum(internacoes where ano == 2019 and 1 <= mes <= 6)",
+"value": "1427"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0492",
+"formula": "sum(internacoes where ano == 2019 and 1 <= mes <= 7)",
+"value": "2184"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0493",
+"formula": "sum(internacoes where ano == 2019 and 1 <= mes <= 8)",
+"value": "2949"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0494",
+"formula": "sum(internacoes where ano == 2019 and 1 <= mes <= 9)",
+"value": "3797"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0495",
+"formula": "sum(internacoes where ano == 2019 and 1 <= mes <= 10)",
+"value": "4278"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0496",
+"formula": "sum(internacoes where ano == 2019 and 1 <= mes <= 11)",
+"value": "4572"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0497",
+"formula": "sum(internacoes where ano == 2019 and 1 <= mes <= 12)",
+"value": "5042"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0498",
+"formula": "sum(internacoes where ano == 2020 and 1 <= mes <= 2)",
+"value": "856"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0499",
+"formula": "sum(internacoes where ano == 2020 and 1 <= mes <= 3)",
+"value": "1131"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0500",
+"formula": "sum(internacoes where ano == 2020 and 1 <= mes <= 4)",
+"value": "1607"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0501",
+"formula": "sum(internacoes where ano == 2020 and 1 <= mes <= 5)",
+"value": "1936"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0502",
+"formula": "sum(internacoes where ano == 2020 and 1 <= mes <= 6)",
+"value": "2214"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0503",
+"formula": "sum(internacoes where ano == 2020 and 1 <= mes <= 7)",
+"value": "2621"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0504",
+"formula": "sum(internacoes where ano == 2020 and 1 <= mes <= 8)",
+"value": "3010"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0505",
+"formula": "sum(internacoes where ano == 2020 and 1 <= mes <= 9)",
+"value": "3426"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0506",
+"formula": "sum(internacoes where ano == 2020 and 1 <= mes <= 10)",
+"value": "3732"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0507",
+"formula": "sum(internacoes where ano == 2020 and 1 <= mes <= 11)",
+"value": "4019"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0508",
+"formula": "sum(internacoes where ano == 2020 and 1 <= mes <= 12)",
+"value": "4293"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0509",
+"formula": "sum(internacoes where ano == 2021 and 1 <= mes <= 2)",
+"value": "495"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0510",
+"formula": "sum(internacoes where ano == 2021 and 1 <= mes <= 3)",
+"value": "826"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0511",
+"formula": "sum(internacoes where ano == 2021 and 1 <= mes <= 4)",
+"value": "1173"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0512",
+"formula": "sum(internacoes where ano == 2021 and 1 <= mes <= 5)",
+"value": "1513"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0513",
+"formula": "sum(internacoes where ano == 2021 and 1 <= mes <= 6)",
+"value": "1865"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0514",
+"formula": "sum(internacoes where ano == 2021 and 1 <= mes <= 7)",
+"value": "2215"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0515",
+"formula": "sum(internacoes where ano == 2021 and 1 <= mes <= 8)",
+"value": "2616"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0516",
+"formula": "sum(internacoes where ano == 2021 and 1 <= mes <= 9)",
+"value": "2913"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0517",
+"formula": "sum(internacoes where ano == 2021 and 1 <= mes <= 10)",
+"value": "3243"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0518",
+"formula": "sum(internacoes where ano == 2021 and 1 <= mes <= 11)",
+"value": "3450"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0519",
+"formula": "sum(internacoes where ano == 2021 and 1 <= mes <= 12)",
+"value": "3727"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0520",
+"formula": "sum(internacoes where ano == 2022 and 1 <= mes <= 2)",
+"value": "638"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0521",
+"formula": "sum(internacoes where ano == 2022 and 1 <= mes <= 3)",
+"value": "863"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0522",
+"formula": "sum(internacoes where ano == 2022 and 1 <= mes <= 4)",
+"value": "1199"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0523",
+"formula": "sum(internacoes where ano == 2022 and 1 <= mes <= 5)",
+"value": "1501"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0524",
+"formula": "sum(internacoes where ano == 2022 and 1 <= mes <= 6)",
+"value": "1757"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0525",
+"formula": "sum(internacoes where ano == 2022 and 1 <= mes <= 7)",
+"value": "1943"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0526",
+"formula": "sum(internacoes where ano == 2022 and 1 <= mes <= 8)",
+"value": "2078"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0527",
+"formula": "sum(internacoes where ano == 2022 and 1 <= mes <= 9)",
+"value": "2264"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0528",
+"formula": "sum(internacoes where ano == 2022 and 1 <= mes <= 10)",
+"value": "2524"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0529",
+"formula": "sum(internacoes where ano == 2022 and 1 <= mes <= 11)",
+"value": "2772"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0530",
+"formula": "sum(internacoes where ano == 2022 and 1 <= mes <= 12)",
+"value": "3143"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0531",
+"formula": "sum(internacoes where ano == 2023 and 1 <= mes <= 2)",
+"value": "686"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0532",
+"formula": "sum(internacoes where ano == 2023 and 1 <= mes <= 3)",
+"value": "1052"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0533",
+"formula": "sum(internacoes where ano == 2023 and 1 <= mes <= 4)",
+"value": "1419"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0534",
+"formula": "sum(internacoes where ano == 2023 and 1 <= mes <= 5)",
+"value": "1738"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0535",
+"formula": "sum(internacoes where ano == 2023 and 1 <= mes <= 6)",
+"value": "2255"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0536",
+"formula": "sum(internacoes where ano == 2023 and 1 <= mes <= 7)",
+"value": "2565"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0537",
+"formula": "sum(internacoes where ano == 2023 and 1 <= mes <= 8)",
+"value": "2973"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0538",
+"formula": "sum(internacoes where ano == 2023 and 1 <= mes <= 9)",
+"value": "3238"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0539",
+"formula": "sum(internacoes where ano == 2023 and 1 <= mes <= 10)",
+"value": "3600"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0540",
+"formula": "sum(internacoes where ano == 2023 and 1 <= mes <= 11)",
+"value": "3898"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0541",
+"formula": "sum(internacoes where ano == 2023 and 1 <= mes <= 12)",
+"value": "4303"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0542",
+"formula": "sum(internacoes where ano == 2024 and 1 <= mes <= 2)",
+"value": "693"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0543",
+"formula": "sum(internacoes where ano == 2024 and 1 <= mes <= 3)",
+"value": "1058"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0544",
+"formula": "sum(internacoes where ano == 2024 and 1 <= mes <= 4)",
+"value": "1405"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0545",
+"formula": "sum(internacoes where ano == 2024 and 1 <= mes <= 5)",
+"value": "1883"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0546",
+"formula": "sum(internacoes where ano == 2024 and 1 <= mes <= 6)",
+"value": "2182"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0547",
+"formula": "sum(internacoes where ano == 2024 and 1 <= mes <= 7)",
+"value": "2550"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0548",
+"formula": "sum(internacoes where ano == 2024 and 1 <= mes <= 8)",
+"value": "2921"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0549",
+"formula": "sum(internacoes where ano == 2024 and 1 <= mes <= 9)",
+"value": "3452"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0550",
+"formula": "sum(internacoes where ano == 2024 and 1 <= mes <= 10)",
+"value": "3923"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0551",
+"formula": "sum(internacoes where ano == 2024 and 1 <= mes <= 11)",
+"value": "4179"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0552",
+"formula": "sum(internacoes where ano == 2024 and 1 <= mes <= 12)",
+"value": "4544"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0553",
+"formula": "sum(internacoes where ano == 2025 and 1 <= mes <= 2)",
+"value": "722"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0554",
+"formula": "sum(internacoes where ano == 2025 and 1 <= mes <= 3)",
+"value": "1031"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0555",
+"formula": "sum(internacoes where ano == 2025 and 1 <= mes <= 4)",
+"value": "1375"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0556",
+"formula": "sum(internacoes where ano == 2025 and 1 <= mes <= 5)",
+"value": "1771"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0557",
+"formula": "sum(internacoes where ano == 2025 and 1 <= mes <= 6)",
+"value": "2177"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0558",
+"formula": "sum(internacoes where ano == 2025 and 1 <= mes <= 7)",
+"value": "2529"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0559",
+"formula": "sum(internacoes where ano == 2025 and 1 <= mes <= 8)",
+"value": "2870"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0560",
+"formula": "sum(internacoes where ano == 2025 and 1 <= mes <= 9)",
+"value": "3240"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0561",
+"formula": "sum(internacoes where ano == 2025 and 1 <= mes <= 10)",
+"value": "3611"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0562",
+"formula": "sum(internacoes where ano == 2025 and 1 <= mes <= 11)",
+"value": "3985"
+},
+{
+"id": "ctx-internacoes-mensal-faixa-csv#D0563",
+"formula": "sum(internacoes where ano == 2025 and 1 <= mes <= 12)",
+"value": "4301"
+}
+]
